@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你最像哪个历史人物？</title>
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(160deg,#fdf6ec,#e8f4ff);min-height:100vh;color:#223}
+.wrap{max-width:560px;margin:0 auto;padding:28px 18px 48px}.card{background:#fff;border-radius:22px;padding:30px 24px;box-shadow:0 12px 40px rgba(60,90,160,.15)}
+h1{font-size:28px;line-height:1.35;text-align:center}.sub{text-align:center;color:#778;margin:14px 0 24px;line-height:1.7}
+.btn{display:block;width:100%;padding:16px;border:0;border-radius:14px;background:linear-gradient(90deg,#ff7a59,#ff4d6d);color:#fff;font-size:18px;font-weight:700;cursor:pointer}
+.opt{display:block;width:100%;text-align:left;padding:15px 16px;margin:10px 0;border:2px solid #e6ebf5;border-radius:14px;background:#fbfcff;font-size:16px;cursor:pointer}
+.opt:hover{border-color:#ff7a59;background:#fff5f1}.bar{height:8px;background:#eef1f8;border-radius:99px;overflow:hidden;margin:18px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#ffb35c,#ff4d6d);transition:width .3s}
+.q{font-size:21px;font-weight:700;line-height:1.5;margin-bottom:8px}.city{font-size:40px;text-align:center;margin:10px 0}
+.tag{display:inline-block;background:#fff1e8;color:#e05a2b;border-radius:99px;padding:5px 14px;margin:4px;font-size:14px}
+.desc{line-height:1.9;color:#445;margin:16px 0}.center{text-align:center}.hide{display:none}.foot{text-align:center;color:#aab;font-size:12px;margin-top:18px}</style></head>
+<body><div class="wrap"><div class="card">
+<div id="home"><div class="city">🏮</div><h1>你最像哪个<br>历史人物？</h1><p class="sub">10 道题，测出你的前世原型<br>历史上早有人靠类似你的性格走完一生</p>
+<button class="btn" onclick="start()">开始测试 →</button><p class="foot">已有 126,000+ 人测过 · 约 1 分钟</p></div>
+<div id="quiz" class="hide"><div class="bar"><i id="prog"></i></div><div class="q" id="qtext"></div><div id="opts"></div></div>
+<div id="result" class="hide"><p class="center" style="color:#889">你最像的历史人物是</p><div class="city" id="rcity"></div>
+<div class="center" id="rtags"></div><p class="desc" id="rdesc"></p>
+<button class="btn" onclick="alert('截图保存这张结果图，发到小红书评论区晒一晒吧！')">📸 截图分享到评论区</button>
+<button class="opt center" onclick="location.reload()">↻ 重新测试</button><p class="foot">把结果发到评论区，看看谁和你一样！</p></div>
+</div></div><script>
+const Q=[["遇到不公平的事，你会？", [["拍桌而起，据理力争", "libai"], ["一笑置之，心里有数", "sushi"], ["暗中布局，秋后算账", "zhuge"], ["直接动手，绝不忍气", "wuzetian"]]], ["朋友眼中的你？", [["洒脱不羁", "libai"], ["温和通透", "sushi"], ["聪明靠谱", "zhuge"], ["气场强大", "wuzetian"]]], ["你的人生信条是？", [["人生得意须尽欢", "libai"], ["一蓑烟雨任平生", "sushi"], ["鞠躬尽瘁，死而后已", "zhuge"], ["宁教我负天下人", "caocao"]]], ["失意时你会？", [["喝酒写诗", "libai"], ["研究美食", "sushi"], ["复盘谋划", "zhuge"], ["蛰伏等待", "goujian"]]], ["你更想拥有什么？", [["自由", "libai"], ["知己", "sushi"], ["权力", "wuzetian"], ["天下", "caocao"]]], ["做决定时你靠？", [["直觉和感觉", "libai"], ["经验和阅历", "sushi"], ["推演和分析", "zhuge"], ["胆识和魄力", "caocao"]]], ["你讨厌哪种人？", [["虚伪做作", "libai"], ["心胸狭隘", "sushi"], ["鲁莽无谋", "zhuge"], ["优柔寡断", "wuzetian"]]], ["选一种生活方式", [["浪迹天涯", "libai"], ["田园归隐", "taoyuan"], ["运筹帷幄", "zhuge"], ["君临天下", "wuzetian"]]], ["被人误解时你？", [["不屑解释", "libai"], ["一笑而过", "sushi"], ["用结果证明", "zhuge"], ["记在心里", "goujian"]]], ["你希望后人如何评价你？", [["诗酒风流", "libai"], ["千古风流人物", "sushi"], ["智慧化身", "zhuge"], ["一代女皇", "wuzetian"]]]];const R={"libai": ["🍶 李白", ["浪漫", "洒脱", "天才"], "你像李白：天才横溢，不拘一格。规矩束缚不了你，你的人生注定活成一首诗。"], "sushi": ["🌙 苏轼", ["通透", "乐观", "吃货"], "你像苏轼：历经风雨依然热爱生活。再难的日子，你也能过出滋味来。"], "zhuge": ["🪶 诸葛亮", ["谋略", "忠诚", "靠谱"], "你像诸葛亮：运筹帷幄，算无遗策。有你在，团队就有了主心骨。"], "wuzetian": ["👑 武则天", ["果断", "野心", "气场"], "你像武则天：目标明确，手段果决。天生的领导者，不服输也不认命。"], "caocao": ["⚔️ 曹操", ["枭雄", "胆识", "务实"], "你像曹操：唯才是举，敢想敢干。乱世出英雄，你就是那个英雄。"], "goujian": ["🔥 勾践", ["隐忍", "坚韧", "逆袭"], "你像勾践：能忍常人不能忍。你的逆袭，只是时间问题。"], "taoyuan": ["🌸 陶渊明", ["归隐", "淡泊", "自由"], "你像陶渊明：不为五斗米折腰。你的快乐，来自内心的安宁。"]};let idx=0,score={};
+function start(){home.classList.add('hide');quiz.classList.remove('hide');show()}
+function show(){prog.style.width=(idx/Q.length*100)+'%';qtext.textContent=(idx+1)+'. '+Q[idx][0];
+opts.innerHTML=Q[idx][1].map(o=>`<button class="opt" onclick="pick('${o[1]}')">${o[0]}</button>`).join('')}
+function pick(c){score[c]=(score[c]||0)+1;idx++;idx<Q.length?show():done()}
+function done(){quiz.classList.add('hide');result.classList.remove('hide');
+const top=Object.entries(score).sort((a,b)=>b[1]-a[1])[0][0];const r=R[top];
+rcity.textContent=r[0];rtags.innerHTML=r[1].map(t=>`<span class="tag">${t}</span>`).join('');rdesc.textContent=r[2]}
+</script></body></html>

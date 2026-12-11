@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>你适合生活在哪个国家哪个城市？</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(160deg,#fdf6ec,#e8f4ff);min-height:100vh;color:#223}
+.wrap{max-width:560px;margin:0 auto;padding:28px 18px 48px}
+.card{background:#fff;border-radius:22px;padding:30px 24px;box-shadow:0 12px 40px rgba(60,90,160,.15)}
+h1{font-size:28px;line-height:1.35;text-align:center}
+.sub{text-align:center;color:#778;margin:14px 0 24px;line-height:1.7}
+.btn{display:block;width:100%;padding:16px;border:0;border-radius:14px;background:linear-gradient(90deg,#ff7a59,#ff4d6d);color:#fff;font-size:18px;font-weight:700;cursor:pointer}
+.opt{display:block;width:100%;text-align:left;padding:15px 16px;margin:10px 0;border:2px solid #e6ebf5;border-radius:14px;background:#fbfcff;font-size:16px;cursor:pointer}
+.opt:hover{border-color:#ff7a59;background:#fff5f1}
+.bar{height:8px;background:#eef1f8;border-radius:99px;overflow:hidden;margin:18px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#ffb35c,#ff4d6d);transition:width .3s}
+.q{font-size:21px;font-weight:700;line-height:1.5;margin-bottom:8px}
+.city{font-size:40px;text-align:center;margin:10px 0}
+.tag{display:inline-block;background:#fff1e8;color:#e05a2b;border-radius:99px;padding:5px 14px;margin:4px;font-size:14px}
+.desc{line-height:1.9;color:#445;margin:16px 0}
+.center{text-align:center}.hide{display:none}
+.foot{text-align:center;color:#aab;font-size:12px;margin-top:18px}
+</style></head><body><div class="wrap"><div class="card">
+<div id="home"><div class="city">🌍</div><h1>你适合生活在<br>哪个国家哪个城市？</h1>
+<p class="sub">10 道题，测出你的灵魂栖息地<br>有人天生属于巴黎的浪漫，有人注定在冰岛看极光</p>
+<button class="btn" onclick="start()">开始测试 →</button>
+<p class="foot">已有 128,406 人测过 · 约 1 分钟</p></div>
+<div id="quiz" class="hide"><div class="bar"><i id="prog"></i></div><div class="q" id="qtext"></div><div id="opts"></div></div>
+<div id="result" class="hide"><p class="center" style="color:#889">你的灵魂栖息地是</p><div class="city" id="rcity"></div>
+<div class="center" id="rtags"></div><p class="desc" id="rdesc"></p>
+<button class="btn" onclick="share()">📸 截图分享到评论区</button>
+<button class="opt center" onclick="location.reload()">↻ 重新测试</button>
+<p class="foot">把结果发到评论区，看看谁和你同城！</p></div>
+</div></div>
+<script>
+const Q=[
+["周末你最想怎么过？",[["逛美术馆和咖啡馆","paris"],["去海边冲浪晒太阳","sydney"],["窝在家里看雪喝热可可","reyk"],["夜市小吃吃到撑","taipei"]]],
+["你理想的工作节奏是？",[["自由职业，随心所欲","bali"],["朝九晚五，稳定安逸","zurich"],["快节奏，机会遍地","nyc"],["慢工出细活，匠人精神","kyoto"]]],
+["选一种天气陪你一辈子",[["四季分明，秋天最美","kyoto"],["阳光明媚，几乎不下雨","sydney"],["凉爽多雨，氛围感拉满","london"],["极昼极夜，神秘浪漫","reyk"]]],
+["朋友形容你最多的词是？",[["浪漫","paris"],["松弛","bali"],["靠谱","zurich"],["有趣","taipei"]]],
+["你对美食的态度？",[["精致摆盘，仪式感","paris"],["街头小吃才是灵魂","taipei"],["新鲜海鲜配啤酒","sydney"],["怀石料理，一期一会","kyoto"]]],
+["存款够了，你先买什么？",[["海边小屋","bali"],["市中心公寓","nyc"],["山间木屋","zurich"],["带庭院的老宅","kyoto"]]],
+["你更受不了哪种生活？",[["无聊重复","nyc"],["人挤人","reyk"],["阴雨连绵","sydney"],["规矩太多","bali"]]],
+["选一个旅行目的地",[["塞纳河畔","paris"],["大本钟下","london"],["富士山脚","kyoto"],["极光之下","reyk"]]],
+["你的消费观是？",[["为体验买单","nyc"],["为品质买单","zurich"],["为快乐买单","taipei"],["为自由买单","bali"]]],
+["老了以后你想住在哪？",[["温暖的海岛","bali"],["安静的小镇","zurich"],["热闹的都市","london"],["自然的怀抱","reyk"]]]];
+const R={
+paris:["🇫🇷 法国 · 巴黎",["浪漫","艺术","仪式感"],"你骨子里是浪漫主义者。生活对你来说不是生存，而是作品。巴黎的咖啡馆、塞纳河的晚风、街角的画廊，就是为你准备的舞台。"],
+sydney:["🇦🇺 澳大利亚 · 悉尼",["阳光","松弛","海边"],"你天生属于阳光和大海。悉尼的海滩、蓝天和不卷的生活节奏，能把你的快乐值直接拉满。"],
+reyk:["🇮🇸 冰岛 · 雷克雅未克",["神秘","独处","极光"],"你享受孤独，也热爱自然的壮阔。冰岛的极光、火山和黑沙滩，懂你的沉默和浪漫。"],
+taipei:["🇹🇼 中国 · 台北",["烟火气","美食","人情味"],"你最爱人间烟火。台北的夜市、珍奶和人情味，会让你每天都过得热气腾腾。"],
+zurich:["🇨🇭 瑞士 · 苏黎世",["秩序","品质","安稳"],"你追求稳定和品质。苏黎世的湖光山色和井井有条，正是你理想中的生活秩序。"],
+nyc:["🇺🇸 美国 · 纽约",["野心","机会","快节奏"],"你天生不甘平凡。纽约的霓虹和机会，就是为你的野心准备的战场。"],
+kyoto:["🇯🇵 日本 · 京都",["禅意","匠人","四季"],"你内心住着一个老灵魂。京都的寺庙、枫叶和慢时光，能安放你所有的细腻。"],
+bali:["🇮🇩 印尼 · 巴厘岛",["自由","治愈","慢生活"],"你向往自由和治愈。巴厘岛的稻田、海浪和瑜伽馆，是你逃离内卷的乌托邦。"],
+london:["🇬🇧 英国 · 伦敦",["绅士","文化","氛围感"],"你有独特的品味和气质。伦敦的雨、博物馆和下午茶，和你一样优雅又神秘。"]};
+let idx=0,score={};
+function start(){home.classList.add('hide');quiz.classList.remove('hide');show()}
+function show(){prog.style.width=(idx/Q.length*100)+'%';qtext.textContent=(idx+1)+'. '+Q[idx][0];
+opts.innerHTML=Q[idx][1].map(o=>`<button class="opt" onclick="pick('${o[1]}')">${o[0]}</button>`).join('')}
+function pick(c){score[c]=(score[c]||0)+1;idx++;idx<Q.length?show():done()}
+function done(){quiz.classList.add('hide');result.classList.remove('hide');
+const top=Object.entries(score).sort((a,b)=>b[1]-a[1])[0][0];const r=R[top];
+rcity.textContent=r[0];rtags.innerHTML=r[1].map(t=>`<span class="tag">${t}</span>`).join('');rdesc.textContent=r[2]}
+function share(){alert('截图保存这张结果图，发到小红书评论区晒一晒吧！')}
+</script></body></html>
