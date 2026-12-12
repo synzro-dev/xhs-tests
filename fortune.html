@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>测测你接下来走什么运？财运大运测试</title>
+<meta name="description" content="10道题，测出你接下来走什么运：偏财运、正财运、贵人运、守财运……">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(160deg,#fff8e6,#ffeef2 55%,#e8f4ff);min-height:100vh;color:#223}
+.wrap{max-width:560px;margin:0 auto;padding:28px 18px 48px}.card{background:#fff;border-radius:22px;padding:30px 24px;box-shadow:0 12px 40px rgba(190,120,40,.16)}
+h1{font-size:28px;line-height:1.35;text-align:center}.sub{text-align:center;color:#778;margin:14px 0 24px;line-height:1.7}
+.btn{display:block;width:100%;padding:16px;border:0;border-radius:14px;background:linear-gradient(90deg,#ff9a3d,#ff4d6d);color:#fff;font-size:18px;font-weight:700;cursor:pointer;margin-top:12px}
+.btn:active{transform:scale(.98)}
+.opt{display:block;width:100%;text-align:left;padding:15px 16px;margin:10px 0;border:2px solid #f3e6d3;border-radius:14px;background:#fffdf8;font-size:16px;cursor:pointer;color:#223}
+.opt:hover{border-color:#ff9a3d;background:#fff5e8}.bar{height:8px;background:#f7ecdc;border-radius:99px;overflow:hidden;margin:18px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#ffb35c,#ff4d6d);transition:width.3s}
+.q{font-size:21px;font-weight:700;line-height:1.5;margin-bottom:8px}.big{font-size:44px;text-align:center;margin:10px 0;font-weight:800;line-height:1.3}
+.emoji{font-size:52px;text-align:center;margin:6px 0}
+.tag{display:inline-block;background:#fff1e0;color:#d96a12;border-radius:99px;padding:5px 14px;margin:4px;font-size:14px;font-weight:600}
+.desc{line-height:1.9;color:#445;margin:16px 0}
+.box{border-radius:16px;padding:16px 18px;margin:14px 0;line-height:1.85;font-size:15px}
+.box h3{font-size:16px;margin-bottom:6px}
+.do{background:#eefaf0;border:1px solid #cdeed4}.do h3{color:#1d8a45}
+.avoid{background:#fff2f2;border:1px solid #ffd9d9}.avoid h3{color:#d33}
+.box ul{padding-left:20px}
+.center{text-align:center}.hide{display:none}.foot{text-align:center;color:#aab;font-size:12px;margin-top:18px;line-height:1.7}
+.step{text-align:center;color:#c98a4b;font-size:13px;font-weight:600}</style></head>
+<body><div class="wrap"><div class="card">
+<div id="home"><div class="emoji">🧧</div><h1>测测你接下来<br>走什么运？</h1>
+<p class="sub">10 道题，测出你的财运大运类型<br>偏财运 · 正财运 · 贵人运 · 爆发运……<br>你是哪一种？</p>
+<button class="btn" onclick="start()">开始测试 →</button>
+<p class="foot">约 1 分钟 · 娱乐测试，结果仅供参考<br>测完把结果晒到评论区，看看谁和你同运！</p></div>
+
+<div id="quiz" class="hide"><div class="step" id="step"></div><div class="bar"><i id="prog"></i></div>
+<div class="q" id="qtext"></div><div id="opts"></div></div>
+
+<div id="result" class="hide"><p class="center" style="color:#889">你接下来走的是</p>
+<div class="emoji" id="remoji"></div><div class="big" id="rname"></div>
+<div class="center" id="rtags"></div><p class="desc" id="rdesc"></p>
+<div class="box do"><h3>✅ 这段时间适合做的事</h3><ul id="rdo"></ul></div>
+<div class="box avoid"><h3>⚠️ 避坑提醒</h3><ul id="ravoid"></ul></div>
+<button class="btn" id="shareBtn" onclick="copyShare()">📋 复制分享文案</button>
+<button class="opt center" onclick="location.reload()">↻ 重新测试</button>
+<p class="foot">截图保存结果图，发到小红书评论区晒一晒<br>看看谁和你走同一种运！</p></div>
+</div></div>
+<script>
+const Q=[
+["最近你的状态更像？",[["总有小惊喜，捡到便宜","pian"],["工作稳步推进，收入可预期","zheng"],["总有人主动帮我、介绍机会","guiren"],["想把钱守好，不想乱花","shou"]]],
+["突然多了一笔闲钱，你会？",[["试试新机会，说不定翻倍","baofa"],["存起来，落袋为安","shou"],["投自己，学个新技能","jineng"],["请朋友吃饭，维护人脉","renyuan"]]],
+["你赚钱最靠什么？",[["眼光和时机","pian"],["专业能力","jineng"],["人脉和口碑","renyuan"],["踏实肯干","zheng"]]],
+["面对一个新机会，你的反应是？",[["先冲了再说，机会不等人","baofa"],["仔细算账，稳了再上","wenjian"],["问问靠谱朋友的意见","guiren"],["看看能不能长期做","zheng"]]],
+["朋友眼中的你？",[["运气好，总能中奖","pian"],["靠谱，交给你放心","wenjian"],["人缘好，谁都聊得来","renyuan"],["有本事，专业过硬","jineng"]]],
+["你最想要哪种收入？",[["一笔大的，一次到位","baofa"],["每月稳定到账","zheng"],["越攒越多，细水长流","shou"],["副业开花，多点开花","pian"]]],
+["做决定时你最看重？",[["回报率","baofa"],["安全性","wenjian"],["有没有人带","guiren"],["能不能提升自己","jineng"]]],
+["最近哪件事最让你开心？",[["意外之财/中奖/捡漏","pian"],["升职加薪/业务增长","zheng"],["认识了厉害的人","guiren"],["存钱目标达成了","shou"]]],
+["你理想的工作状态是？",[["自己当老板，搏一把","baofa"],["大平台，稳稳发展","wenjian"],["靠手艺吃饭，越老越值钱","jineng"],["和一群人一起做事","renyuan"]]],
+["选一句你的财运信条",[["富贵险中求","baofa"],["积少成多，聚沙成塔","shou"],["千金易得，贵人难求","guiren"],["和气生财","renyuan"]]]
+];
+const R={
+"pian":{emoji:"🎰",name:"偏财运",tags:["意外之喜","捡漏体质","副业开花"],
+desc:"你接下来走偏财运！正财之外的钱更容易找上门：副业收入、意外红包、捡漏低价、随手买的东西升值……你的机会常常藏在「顺手一试」里。保持好奇心，多留意身边的小机会，说不定哪一下就中了。",
+do:["把闲置物品挂出去卖，容易出好价","试试小成本副业/兼职，广撒网","多参加抽奖、活动，运气正旺","留意限时优惠和捡漏机会"],
+avoid:["偏财来得快去得也快，别上头加大投入","警惕「稳赚不赔」的局，那是专坑偏财体质的","中了小奖就收手，别贪心追大"]},
+"zheng":{emoji:"💼",name:"正财运",tags:["升职加薪","业务增长","劳有所得"],
+desc:"你接下来走正财运！你的钱来自踏踏实实的能力和付出，工作上容易有回报：升职、加薪、绩效奖金、业务量增长都在路上。这段时间越努力越有收获，把主业做好就是最好的理财。",
+do:["主动争取重要项目，表现机会来了","谈加薪/晋升，时机正好","把工作成果整理出来，让领导看见","深耕主业，收入会稳步上台阶"],
+avoid:["别分心搞太多副业，主业才是你的金矿","别因为一时安逸躺平，势头要接住","注意劳逸结合，身体是正财的本钱"]},
+"guiren":{emoji:"🤝",name:"贵人运",tags:["有人提携","机会找上门","人脉变现"],
+desc:"你接下来走贵人运！会有比你厉害的人愿意拉你一把：介绍客户、推荐机会、指点迷津。你的财运藏在人际关系里，这段时间多走出去、多见人，贵人往往就出现在一次普通的饭局或聊天里。",
+do:["多参加聚会/行业活动，主动认识人","对帮过你的人及时感谢和回馈","有困难大胆开口求助，别自己扛","维护好老关系，贵人可能就是老朋友"],
+avoid:["别宅在家里，贵人不会敲门找你","分清真贵人和画饼的人，看行动不看嘴","受人帮助别理所当然，口碑是长期的"]},
+"shou":{emoji:"🏦",name:"守财运",tags:["落袋为安","积少成多","越守越有"],
+desc:"你接下来走守财运！这段时间不是冲锋的时候，而是把钱守住、攒起来的阶段。你的财运在于「不漏」：少冲动消费、少跟风投资，账户数字会稳稳往上走。守得住，才是真的有。",
+do:["设一个存钱目标，每月自动转入","清理订阅和闲置开支，堵住漏钱口","大额消费先冷静三天再决定","把散钱归拢到一个账户，看着它涨"],
+avoid:["别借钱给不熟的人，大概率回不来","别跟风买热门投资产品，容易接盘","警惕杀猪盘和刷单返利，专盯想赚钱的人"]},
+"baofa":{emoji:"🚀",name:"爆发运",tags:["一飞冲天","大单临门","时来运转"],
+desc:"你接下来走爆发运！压抑了很久的势能要释放了，可能迎来一个大机会：大单、爆款、跳槽涨薪、项目起飞。你的财运是「三年不开张，开张吃三年」型，关键时刻敢不敢all in，就是分水岭。",
+do:["把准备工作做足，机会来时接得住","敢于争取大目标，别自我设限","提前备好资源和人手，爆发需要弹药","相信直觉，该出手时就出手"],
+avoid:["爆发运最怕犹豫，机会窗口很短","别把所有鸡蛋放一个篮子，留条后路","起飞后别飘，守住成果比爆发更难"]},
+"wenjian":{emoji:"🌳",name:"稳健运",tags:["细水长流","步步为营","厚积薄发"],
+desc:"你接下来走稳健运！没有大起大落，但每一步都算数。你的财运像种树：现在浇的水，以后都会变成荫。这段时间适合打基础、做长期布局，时间会站在你这边，复利的力量超乎想象。",
+do:["坚持定投/固定储蓄，让复利滚起来","学一个能长期增值的技能","把生活节奏调稳，健康就是财富","做三年以上的长期规划"],
+avoid:["别眼红别人的暴富故事，乱了节奏","别频繁换方向，稳健最怕折腾","也别太保守，适当的进取还是要的"]},
+"jineng":{emoji:"🛠️",name:"技能变现运",tags:["手艺吃饭","越老越值钱","知识付费"],
+desc:"你接下来走技能变现运！你的专业能力就是印钞机：接私活、做咨询、开课、卖作品……以前学的东西要开始变现了。这段时间把技能展示出来，让市场知道你会什么，钱会顺着能力找过来。",
+do:["把作品/案例整理发布，打造个人品牌","尝试接单、咨询、授课等变现方式","给自己的技能明码标价，别免费打工","继续精进，技能越深单价越高"],
+avoid:["别低价内卷，你的经验值得好价钱","别只学不卖，变现才是检验标准","注意合同和定金，防白嫖"]},
+"renyuan":{emoji:"🌸",name:"人缘财运",tags:["和气生财","口碑赚钱","粉丝经济"],
+desc:"你接下来走人缘财运！你的好人缘就是摇钱树：朋友介绍生意、粉丝愿意买单、合作方主动找上门。这段时间你越受欢迎，财运越旺。把真诚和口碑经营好，钱会跟着人气一起来。",
+do:["多分享、多互动，经营你的圈子/账号","对客户和朋友用心，口碑会裂变","尝试带货、团购、合作分成","保持好状态，你的能量场招财"],
+avoid:["别为了赚钱消耗人品，口碑塌了全没","分清朋友和客户的边界","别什么忙都帮，学会拒绝消耗你的人"]}
+};
+let idx=0,score={},resultKey=null;
+const $=id=>document.getElementById(id);
+function start(){$('home').classList.add('hide');$('quiz').classList.remove('hide');show()}
+function show(){$('prog').style.width=(idx/Q.length*100)+'%';
+$('step').textContent='第 '+(idx+1)+' / '+Q.length+' 题';
+$('qtext').textContent=Q[idx][0];
+$('opts').innerHTML=Q[idx][1].map(o=>'<button class="opt" onclick="pick(\''+o[1]+'\')">'+o[0]+'</button>').join('')}
+function pick(c){score[c]=(score[c]||0)+1;idx++;idx<Q.length?show():done()}
+function done(){$('quiz').classList.add('hide');$('result').classList.remove('hide');
+resultKey=Object.entries(score).sort((a,b)=>b[1]-a[1])[0][0];const r=R[resultKey];
+$('remoji').textContent=r.emoji;$('rname').textContent=r.name;
+$('rtags').innerHTML=r.tags.map(t=>'<span class="tag">'+t+'</span>').join('');
+$('rdesc').textContent=r.desc;
+$('rdo').innerHTML=r.do.map(x=>'<li>'+x+'</li>').join('');
+$('ravoid').innerHTML=r.avoid.map(x=>'<li>'+x+'</li>').join('');
+window.scrollTo(0,0)}
+function copyShare(){const r=R[resultKey];
+const text='🧧 我测出来接下来走！'+r.tags.join(' · ')+'\n'+r.desc.split('。')[0]+'。\n你也来测测你走什么运👇 评论区晒出你的结果，看看谁和你同运！\n#财运测试 #大运 #接好运 #运势测试';
+const btn=$('shareBtn');
+function ok(){btn.textContent='✅ 已复制，去小红书粘贴吧！';setTimeout(()=>btn.textContent='📋 复制分享文案',2500)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(ok).catch(()=>fallback())}else{fallback()}
+function fallback(){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+try{document.execCommand('copy');ok()}catch(e){prompt('长按复制下面的文案：',text)}document.body.removeChild(ta)}}
+</script></body></html>
