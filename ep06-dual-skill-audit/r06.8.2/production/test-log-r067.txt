@@ -1,0 +1,29 @@
+CMD /usr/bin/python3 /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/production/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 0
+STATUS: NOT_INTEGRATED
+QUEUED: 测试队列
+ASSERT 正常H3入队 PASS
+CMD /usr/bin/python3 /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/production/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/production/shot_card_structured.json /tmp/tmpltj1t9md/bad.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 非零 {"gate": "adapter_gate_h3", "status": "FAIL", "checks": {"six_part": false, "words": 0, "fails": ["六段顺序", "词数0", "VOICE_LOCK", "music"]}, "bindings": {"output": "83566235c204bc7ed94a8bf2d1fcd716999470169301c1d0e8f46b2c77d30db9", "adapter_config": "eb69a579b5c8930bd98dfb4c051fdd1774143a54726218e7fc6675154eb4e737"}, "version": "PROPOSED-R06.7"}
+ASSERT 无六段文本BLOCK PASS
+CMD /usr/bin/python3 /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/production/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/production/shot_card_structured.json /tmp/tmpltj1t9md/mix.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 非零 {"gate": "universal_gate", "status": "FAIL", "checks": {"asset_auth": false, "fails": ["疑似资产ID格式异常ast-char-azhi"]}, "bindings": {"card": "323827f654f6939ad88bc81e1defcee025f07a948c184f23cd779622a35741e4", "registry": "46f7655d9cd705acf2a92c32107991ad38fb0b3e97bacc9dd9e0c65ff1972190", "output": "72bd0c86462dbc9d9997df6cfd1bfaffe50b072bafa0ae24796e630daf1b8e1d"}, "version": "PROPOSED-R06.7"}
+ASSERT 合法+小写前缀BLOCK PASS
+CMD /usr/bin/python3 /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/production/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/production/shot_card_structured.json /tmp/tmpltj1t9md/mix2.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 非零 {"gate": "universal_gate", "status": "FAIL", "checks": {"asset_auth": false, "fails": ["未授权新增AST-PROP-UNAUTH"]}, "bindings": {"card": "323827f654f6939ad88bc81e1defcee025f07a948c184f23cd779622a35741e4", "registry": "46f7655d9cd705acf2a92c32107991ad38fb0b3e97bacc9dd9e0c65ff1972190", "output": "a94c4bbbdecd8d8d59721904b9f58b307e0b5ccf7614dddbbc7888ab77670b4c"}, "version": "PROPOSED-R06.7"}
+ASSERT 合法+未授权BLOCK PASS
+CMD /usr/bin/python3 /tmp/tmpltj1t9md/prod/generate_entry.py /tmp/tmpltj1t9md/card2.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 非零 {"gate": "universal_gate", "status": "FAIL", "checks": {"asset_auth": false, "fails": ["类别与type交叉错误AST-CHAR-AZHI", "注册表类别交叉错误AST-CHAR-AZHI"]}, "bindings": {"card": "bc75873aa3988eb6cc73b3ecbc453b94aa6491c78aadb8ee7073b6dd3391da24", "registry": "ee4111cb848d9f512309db492af9ee8945cb09a77204a0c74af18bca6020fdd6", "output": "7578ced5ce26593f0d6b6a29d4129c3ddc13abdd6976727de78f1dc8992e8f0b"}, "version": "PROPOSED-R06.7"}
+ASSERT 源卡注册表同错类别BLOCK PASS
+CMD /usr/bin/python3 /tmp/tmpltj1t9md/prod3/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: Gate程序身份不匹配 adapter_gate_h3
+ASSERT 替换Gate程序身份BLOCK PASS
+CMD /usr/bin/python3 /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/production/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.7/production/shot_card_structured.json /tmp/tmpltj1t9md/mod.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 非零 {"gate": "universal_gate", "status": "FAIL", "checks": {"asset_auth": false, "fails": ["未授权新增AST-ANIMAL-CAT", "输出遗漏AST-ANIMAL-HEN"]}, "bindings": {"card": "323827f654f6939ad88bc81e1defcee025f07a948c184f23cd779622a35741e4", "registry": "46f7655d9cd705acf2a92c32107991ad38fb0b3e97bacc9dd9e0c65ff1972190", "output": "ac1ccec31373fd61914592c69871e58e0ed00c5bafdeab229c3602b973f7a411"}, "version": "PROPOSED-R06.7"}
+ASSERT 修改输出资产BLOCK PASS
+SUMMARY 7 / 7
