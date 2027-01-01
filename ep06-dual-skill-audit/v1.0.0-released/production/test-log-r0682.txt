@@ -1,0 +1,14 @@
+CMD /usr/bin/python3 /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.2/trusted-launcher/launcher.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.2/production/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.2/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.2/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 0
+STATUS: NOT_INTEGRATED
+QUEUED: 测试队列
+LAUNCHER: 入口身份验证通过
+ASSERT C正常注册表通过 PASS
+CMD /usr/bin/python3 /tmp/tmp0_zo956p/pa/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.2/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.2/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 入口独立资产验证失败
+ASSERT A重复registered_id恶意PASS BLOCK PASS
+CMD /usr/bin/python3 /tmp/tmp0_zo956p/pb/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.2/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.2/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 入口独立资产验证失败
+ASSERT B重复source_id恶意PASS BLOCK PASS
+SUMMARY 3 / 3

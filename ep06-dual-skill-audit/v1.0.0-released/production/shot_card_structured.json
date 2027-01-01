@@ -1,0 +1,47 @@
+{
+ "shot": "S03",
+ "assets": [
+  {
+   "source_id": "AST-CHAR-阿智",
+   "registered_id": "AST-CHAR-AZHI",
+   "type": "character",
+   "level": "L1"
+  },
+  {
+   "source_id": "AST-CHAR-巴蒂",
+   "registered_id": "AST-CHAR-BATI",
+   "type": "character",
+   "level": "L1"
+  },
+  {
+   "source_id": "AST-CHAR-守卫",
+   "registered_id": "AST-CHAR-GUARD",
+   "type": "character",
+   "level": "L1"
+  },
+  {
+   "source_id": "AST-PROP-篮鸡蛋",
+   "registered_id": "AST-PROP-BASKET",
+   "type": "prop",
+   "level": "L1"
+  },
+  {
+   "source_id": "AST-PROP-矛",
+   "registered_id": "AST-PROP-SPEAR",
+   "type": "prop",
+   "level": "L1"
+  },
+  {
+   "source_id": "AST-ANIMAL-母鸡",
+   "registered_id": "AST-ANIMAL-HEN",
+   "type": "animal",
+   "level": "L1"
+  },
+  {
+   "source_id": "AST-SCENE-城门",
+   "registered_id": "AST-SCENE-GATE",
+   "type": "scene",
+   "level": "L2"
+  }
+ ]
+}
