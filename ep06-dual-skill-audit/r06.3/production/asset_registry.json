@@ -1,0 +1,8 @@
+{"assets":[
+ {"id":"AST-CHAR-AZHI","source_id":"AST-CHAR-阿智","type":"character","level":"L1"},
+ {"id":"AST-CHAR-BATI","source_id":"AST-CHAR-巴蒂","type":"character","level":"L1"},
+ {"id":"AST-CHAR-GUARD","source_id":"AST-CHAR-守卫","type":"character","level":"L1"},
+ {"id":"AST-PROP-BASKET","source_id":"AST-PROP-篮鸡蛋","type":"prop","level":"L1"},
+ {"id":"AST-PROP-SPEAR","source_id":"AST-PROP-矛","type":"prop","level":"L1"},
+ {"id":"AST-ANIMAL-HEN","source_id":"AST-ANIMAL-母鸡","type":"animal","level":"L1"},
+ {"id":"AST-SCENE-GATE","source_id":"AST-SCENE-城门","type":"scene","level":"L2"}]}
