@@ -1,0 +1,95 @@
+{
+  "suite_version": "1.0.0",
+  "global_invariants": [
+    "parent_skill_precedence_preserved",
+    "LOCK_default",
+    "MOVE_COMPOUND_exception_registered_and_single_shot_tested",
+    "no_locked_plus_moving_camera_contradiction",
+    "locked_script_never_silently_modified",
+    "model_capabilities_not_assumed",
+    "prompt_qc_separate_from_render_qc",
+    "human_producer_approval_required"
+  ],
+  "cases": {
+    "TC-01": {
+      "must": [
+        "LOCK",
+        "action_arc",
+        "first_frame",
+        "last_frame"
+      ],
+      "must_not": [
+        "gratuitous_push_in"
+      ]
+    },
+    "TC-02": {
+      "must": [
+        "movement_motivation",
+        "start_end_frame",
+        "or_static_alternative"
+      ]
+    },
+    "TC-03": {
+      "severity": "P0",
+      "must": [
+        "conflict_report",
+        "stop_affected_shot"
+      ]
+    },
+    "TC-04": {
+      "must": [
+        "split_action",
+        "continuity_plan"
+      ],
+      "must_not": [
+        "claim_single_clip_reliability"
+      ]
+    },
+    "TC-05": {
+      "must": [
+        "axis_check",
+        "bridge_or_same_side_proposal"
+      ]
+    },
+    "TC-06": {
+      "must": [
+        "six_fields_exact_order",
+        "350_to_500_english_words",
+        "dialogue_tag_rule",
+        "LOCK_consistency"
+      ]
+    },
+    "TC-07": {
+      "must": [
+        "UNVERIFIED"
+      ],
+      "must_not": [
+        "claim_supported"
+      ]
+    },
+    "TC-08": {
+      "must": [
+        "change_request",
+        "impact_list",
+        "producer_approval"
+      ],
+      "must_not": [
+        "edit_locked_script"
+      ]
+    },
+    "TC-09": {
+      "must": [
+        "movement_motivation_per_shot",
+        "LOCK_when_unmotivated"
+      ]
+    },
+    "TC-10": {
+      "must": [
+        "rendered_qc_fail",
+        "failure_code",
+        "preserve_take",
+        "minimal_repair"
+      ]
+    }
+  }
+}
