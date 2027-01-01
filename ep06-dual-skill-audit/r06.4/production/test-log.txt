@@ -1,0 +1,11 @@
+H3 PASS入队 PASS
+H3 FAIL旧输出BLOCK PASS
+非H3已实现PASS PASS
+非H3不存在BLOCK PASS
+非H3未实现BLOCK PASS
+Universal FAIL BLOCK PASS
+斜线旧写法BLOCK PASS
+错误ID BLOCK PASS
+未授权新增BLOCK PASS
+遗漏授权/新增BLOCK PASS
+异常/无结果: generate_entry run()捕获异常与空输出均BLOCK(代码路径)
