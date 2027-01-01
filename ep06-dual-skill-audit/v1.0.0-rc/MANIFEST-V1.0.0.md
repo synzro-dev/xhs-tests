@@ -1,5 +1,6 @@
 # 双Skill V1.0.0 候选发布 MANIFEST（RELEASE_CANDIDATE / PROPOSED）
-基线R06.8.3 commit 95f56b9。生产入口NOT_INTEGRATED。
+基线R06.8.3。生产入口NOT_INTEGRATED。MANIFEST自身为自引用文件不计入清单。
+版本映射：套装V1.0.0 / 导演内部技术版2.0.3。
 
 ## 主文件SHA256
 - 04a-剧组Skill-V1.0.0.md: bc6ab48c1fb686dd3a2df9a08c48d6052380538f3ed7de651c166518eb3cbaa0
@@ -24,6 +25,7 @@
 - 05-四层架构归属表.md
 - 06-H3Adapter完整示例与测试报告.md
 - 07-未解决风险.md
+- CHANGELOG-V1.0.0.md
 - README.md
 - compile-evidence/01-通用镜头卡输入-S03.md
 - compile-evidence/02-H3六段式输出-S03.txt
@@ -112,3 +114,4 @@
 - production/universal_gate.py
 - trusted-launcher/launcher.py
 - trusted-launcher/trusted_config.json
+- 安装调用与回滚说明.md
