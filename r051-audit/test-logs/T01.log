@@ -1,0 +1,8 @@
+TEST T01
+EXPECTED PASS exit=0 fail_code=None gen_invoked=False
+ASSERTIONS {'exit': True, 'status': True, 'failure_code': True, 'generator_invoked': True}
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r051work/T01/manifest.json
+EXIT 0
+--- STDOUT ---
+PASS gate R05.1-1.1.0 /tmp/r051work/T01/manifest.json
+--- STDERR ---

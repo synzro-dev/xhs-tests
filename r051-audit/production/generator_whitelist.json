@@ -1,0 +1,19 @@
+{
+ "version": "R05.1-1.1.0",
+ "generators": [
+  {
+   "name": "generator_stub",
+   "path": "generator_stub.py",
+   "sha256": "ea63f38a6b0e50ee756ec22598522395b063bcb831e9850fb256328949780e34",
+   "version": "R05.1-1.1.0",
+   "project": "EP06",
+   "allowed_params": [
+    "--shot",
+    "S[0-9]+[A-Z]?",
+    "--task",
+    "[A-Za-z0-9_-]+"
+   ],
+   "allowed_cwd": "snapshot"
+  }
+ ]
+}

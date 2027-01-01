@@ -1,0 +1,5 @@
+TEST T88 POST /workstation/generate
+EXPECTED PASS
+HTTP 200
+{"status": "AUTHORIZED task_created generated_stub", "endpoint": "/workstation/generate"}
+NOTE local integration server; real cloud/workstation not verified

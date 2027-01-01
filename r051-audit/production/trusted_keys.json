@@ -1,0 +1,9 @@
+{
+ "version": "R05.1-1.1.0",
+ "schema_sha256": "f67454b989abb726f7365e873c75d476bd5513819cf3194572499f5d58456141",
+ "approver_keys": {},
+ "executor_keys": {},
+ "note": "Production: producer registers approver/executor PUBLIC keys here (key_id -> {approver|identity, public_key_hex}). Empty = fail-closed. Private keys never in project.",
+ "scope": "production",
+ "nonce_installation_id": "prod-installation-pending-producer-registration"
+}

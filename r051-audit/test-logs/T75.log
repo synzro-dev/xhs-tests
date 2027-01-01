@@ -1,0 +1,9 @@
+TEST T75
+EXPECTED BLOCK exit=2 fail_code=APPROVAL_KEY_REVOKED gen_invoked=False
+ASSERTIONS {'exit': True, 'status': True, 'failure_code': True, 'generator_invoked': True}
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r051work/T75/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [APPROVAL_KEY_REVOKED] S01 approver-1
+BLOCK [APPROVAL_KEY_REVOKED] S02 approver-1
+--- STDERR ---

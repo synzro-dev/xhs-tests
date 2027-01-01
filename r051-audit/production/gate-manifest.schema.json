@@ -1,0 +1,410 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "additionalProperties": false,
+ "definitions": {
+  "image": {
+   "additionalProperties": false,
+   "properties": {
+    "height": {
+     "minimum": 1,
+     "type": "integer"
+    },
+    "path": {
+     "minLength": 1,
+     "type": "string"
+    },
+    "sha256": {
+     "pattern": "^[0-9a-f]{64}$",
+     "type": "string"
+    },
+    "shot_id": {
+     "minLength": 1,
+     "type": "string"
+    },
+    "width": {
+     "minimum": 1,
+     "type": "integer"
+    }
+   },
+   "required": [
+    "path",
+    "sha256",
+    "width",
+    "height",
+    "shot_id"
+   ],
+   "type": "object"
+  }
+ },
+ "properties": {
+  "authorized_root": {
+   "minLength": 1,
+   "type": "string"
+  },
+  "dependency_registry": {
+   "additionalProperties": {
+    "items": {
+     "type": "string"
+    },
+    "type": "array"
+   },
+   "type": "object"
+  },
+  "episode_id": {
+   "minLength": 1,
+   "type": "string"
+  },
+  "manifest_digest": {
+   "pattern": "^[0-9a-f]{64}$",
+   "type": "string"
+  },
+  "manifest_version": {
+   "const": "R05"
+  },
+  "project_aspect_ratio": {
+   "items": {
+    "exclusiveMinimum": 0,
+    "type": "number"
+   },
+   "maxItems": 2,
+   "minItems": 2,
+   "type": "array"
+  },
+  "shots": {
+   "items": {
+    "additionalProperties": false,
+    "properties": {
+     "approval": {
+      "additionalProperties": false,
+      "properties": {
+       "D07_version": {
+        "type": "string"
+       },
+       "approval_time": {
+        "type": "string"
+       },
+       "approved_file_hashes": {
+        "type": "object"
+       },
+       "approver": {
+        "type": "string"
+       },
+       "manifest_digest": {
+        "pattern": "^[0-9a-f]{64}$",
+        "type": "string"
+       },
+       "manifest_version": {
+        "type": "string"
+       },
+       "status": {
+        "enum": [
+         "APPROVED",
+         "PENDING_APPROVAL",
+         "REJECTED",
+         "STALE"
+        ]
+       }
+      },
+      "required": [
+       "status",
+       "approver",
+       "approval_time",
+       "manifest_version",
+       "D07_version",
+       "manifest_digest",
+       "approved_file_hashes"
+      ],
+      "type": "object"
+     },
+     "approval_signature": {
+      "additionalProperties": false,
+      "properties": {
+       "D07_version": {
+        "type": "string"
+       },
+       "approval_time": {
+        "type": "string"
+       },
+       "approver": {
+        "type": "string"
+       },
+       "aspect_ratio": {
+        "type": "array"
+       },
+       "character_position": {
+        "type": "string"
+       },
+       "crowd_plan": {
+        "type": "string"
+       },
+       "episode_id": {
+        "type": "string"
+       },
+       "image_hashes": {
+        "type": "object"
+       },
+       "key_id": {
+        "type": "string"
+       },
+       "manifest_digest": {
+        "pattern": "^[0-9a-f]{64}$",
+        "type": "string"
+       },
+       "shot_id": {
+        "type": "string"
+       },
+       "signature": {
+        "pattern": "^[0-9a-f]{128}$",
+        "type": "string"
+       },
+       "sizes": {
+        "type": "object"
+       },
+       "status": {
+        "enum": [
+         "APPROVED",
+         "PENDING_APPROVAL",
+         "REJECTED",
+         "STALE"
+        ]
+       }
+      },
+      "required": [
+       "key_id",
+       "approver",
+       "approval_time",
+       "status",
+       "episode_id",
+       "shot_id",
+       "manifest_digest",
+       "D07_version",
+       "image_hashes",
+       "sizes",
+       "aspect_ratio",
+       "character_position",
+       "crowd_plan",
+       "signature"
+      ],
+      "type": "object"
+     },
+     "camera_mode": {
+      "enum": [
+       "LOCK",
+       "MOVE",
+       "COMPOUND"
+      ]
+     },
+     "complexity": {
+      "additionalProperties": false,
+      "properties": {
+       "actions": {
+        "minimum": 0,
+        "type": "number"
+       },
+       "characters": {
+        "minimum": 0,
+        "type": "number"
+       },
+       "dialogue_cps": {
+        "minimum": 0,
+        "type": "number"
+       },
+       "effects": {
+        "minimum": 0,
+        "type": "number"
+       },
+       "prop_interactions": {
+        "minimum": 0,
+        "type": "number"
+       },
+       "scene_changes": {
+        "minimum": 0,
+        "type": "number"
+       }
+      },
+      "required": [
+       "actions",
+       "characters",
+       "scene_changes",
+       "prop_interactions",
+       "effects",
+       "dialogue_cps"
+      ],
+      "type": "object"
+     },
+     "composition": {
+      "additionalProperties": false,
+      "properties": {
+       "aspect_ratio": {
+        "items": {
+         "type": "number"
+        },
+        "maxItems": 2,
+        "minItems": 2,
+        "type": "array"
+       },
+       "character_position": {
+        "minLength": 1,
+        "type": "string"
+       }
+      },
+      "required": [
+       "aspect_ratio",
+       "character_position"
+      ],
+      "type": "object"
+     },
+     "composition_anchor": {
+      "minLength": 1,
+      "type": "string"
+     },
+     "crowd_plan": {
+      "minLength": 1,
+      "type": "string"
+     },
+     "dependency_hashes": {
+      "additionalProperties": {
+       "pattern": "^[0-9a-f]{64}$",
+       "type": "string"
+      },
+      "type": "object"
+     },
+     "depends_on": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "dialogue_lines": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "dialogue_window_seconds": {
+      "exclusiveMinimum": 0,
+      "type": "number"
+     },
+     "images": {
+      "additionalProperties": false,
+      "properties": {
+       "camera_map": {
+        "$ref": "#/definitions/image"
+       },
+       "first_frame": {
+        "$ref": "#/definitions/image"
+       },
+       "key_frame": {
+        "$ref": "#/definitions/image"
+       },
+       "last_frame": {
+        "$ref": "#/definitions/image"
+       },
+       "storyboard": {
+        "$ref": "#/definitions/image"
+       }
+      },
+      "required": [
+       "first_frame",
+       "key_frame",
+       "last_frame",
+       "storyboard",
+       "camera_map"
+      ],
+      "type": "object"
+     },
+     "movement_exception_id": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "no_dialogue": {
+      "type": "boolean"
+     },
+     "prompt_path": {
+      "minLength": 1,
+      "type": "string"
+     },
+     "prompt_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+     },
+     "shot_id": {
+      "minLength": 1,
+      "type": "string"
+     }
+    },
+    "required": [
+     "shot_id",
+     "images",
+     "composition",
+     "crowd_plan",
+     "composition_anchor",
+     "camera_mode",
+     "complexity",
+     "prompt_path",
+     "prompt_sha256",
+     "depends_on",
+     "dependency_hashes",
+     "approval",
+     "approval_signature"
+    ],
+    "type": "object"
+   },
+   "minItems": 1,
+   "type": "array"
+  },
+  "upstream_assets": {
+   "items": {
+    "additionalProperties": false,
+    "properties": {
+     "asset_id": {
+      "minLength": 1,
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "script",
+       "character",
+       "prop",
+       "scene",
+       "storyboard",
+       "camera_map",
+       "other"
+      ]
+     },
+     "path": {
+      "minLength": 1,
+      "type": "string"
+     },
+     "sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+     }
+    },
+    "required": [
+     "asset_id",
+     "kind",
+     "path",
+     "sha256"
+    ],
+    "type": "object"
+   },
+   "type": "array"
+  }
+ },
+ "required": [
+  "manifest_version",
+  "episode_id",
+  "project_aspect_ratio",
+  "authorized_root",
+  "upstream_assets",
+  "dependency_registry",
+  "shots",
+  "manifest_digest"
+ ],
+ "title": "gate-manifest R05",
+ "type": "object",
+ "version": "R05.1-1.1.0"
+}

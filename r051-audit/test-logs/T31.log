@@ -1,0 +1,10 @@
+TEST T31
+EXPECTED BLOCK exit=2 fail_code=None gen_invoked=False
+ASSERTIONS {'exit': True, 'status': True, 'failure_code': True, 'generator_invoked': True}
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r051work/T31/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [APPROVAL_IDENTITY_MISMATCH] S01
+BLOCK [APPROVAL_SCOPE_MISMATCH] S01 approver
+BLOCK [APPROVAL_SIGNATURE_INVALID] S01
+--- STDERR ---

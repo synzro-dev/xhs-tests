@@ -1,0 +1,5 @@
+TEST T92 POST /queue/submit
+EXPECTED BLOCK
+HTTP 403
+{"status": "EXEC_NO_CREDENTIAL", "endpoint": "/queue/submit"}
+NOTE local integration server; real cloud/workstation not verified

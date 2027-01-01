@@ -1,0 +1,8 @@
+TEST T78
+EXPECTED PASS exit=0 fail_code=None gen_invoked=True
+ASSERTIONS {'exit': True, 'status': True, 'failure_code': True, 'generator_invoked': True}
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/generator_stub.py --shot S01
+EXIT 0
+--- STDOUT ---
+GENERATOR RAN task=t1 snapshot=t1-21ee64d8 params=['--shot', 'S01']
+--- STDERR ---

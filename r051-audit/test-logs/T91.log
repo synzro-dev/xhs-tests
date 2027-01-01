@@ -1,0 +1,5 @@
+TEST T91 POST /batch/generate
+EXPECTED BLOCK
+HTTP 403
+{"status": "EXEC_SIGNATURE_INVALID", "endpoint": "/batch/generate"}
+NOTE local integration server; real cloud/workstation not verified

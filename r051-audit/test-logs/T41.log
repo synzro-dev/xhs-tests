@@ -1,0 +1,8 @@
+TEST T41
+EXPECTED BLOCK exit=2 fail_code=None gen_invoked=False
+ASSERTIONS {'exit': True, 'status': True, 'failure_code': True, 'generator_invoked': True}
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r051work/T41/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [SCHEMA_INVALID] shots/0/approval/status: 'MAYBE' is not one of ['APPROVED', 'PENDING_APPROVAL', 'REJECTED', 'STALE']
+--- STDERR ---

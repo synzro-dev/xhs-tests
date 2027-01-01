@@ -1,0 +1,5 @@
+TEST T86 POST /workstation/generate
+EXPECTED BLOCK
+HTTP 403
+{"status": "EXEC_NO_CREDENTIAL", "endpoint": "/workstation/generate"}
+NOTE local integration server; real cloud/workstation not verified

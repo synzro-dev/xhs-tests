@@ -1,0 +1,8 @@
+TEST T72
+EXPECTED BLOCK exit=2 fail_code=TRUST_CONFIG_TAMPERED gen_invoked=False
+ASSERTIONS {'exit': True, 'status': True, 'failure_code': True, 'generator_invoked': True}
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r051work/T72/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [TRUST_CONFIG_TAMPERED] TRUST_CONFIG_TAMPERED trusted_keys sha != pin
+--- STDERR ---

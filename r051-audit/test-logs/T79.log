@@ -1,0 +1,8 @@
+TEST T79
+EXPECTED BLOCK exit=2 fail_code=EXEC_NONCE_REUSED gen_invoked=False
+ASSERTIONS {'exit': True, 'status': True, 'failure_code': True, 'generator_invoked': True}
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/generator_stub.py --shot S01
+EXIT 2
+--- STDOUT ---
+BLOCK [EXEC_NONCE_REUSED] EXEC_NONCE_REUSED 7a9d8796
+--- STDERR ---

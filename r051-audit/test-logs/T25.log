@@ -1,0 +1,8 @@
+TEST T25
+EXPECTED BLOCK exit=2 fail_code=None gen_invoked=False
+ASSERTIONS {'exit': True, 'status': True, 'failure_code': True, 'generator_invoked': True}
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/generator_stub.py --shot S01
+EXIT 2
+--- STDOUT ---
+BLOCK [EXEC_CREDENTIAL_EXPIRED] 2027-01-01T09:04:55.712598+00:00
+--- STDERR ---

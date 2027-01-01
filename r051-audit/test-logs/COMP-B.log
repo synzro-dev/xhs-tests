@@ -1,0 +1,8 @@
+TEST COMP-B
+EXPECTED BLOCK exit=2 fail_code=None gen_invoked=False
+ASSERTIONS {'exit': True, 'status': True, 'failure_code': True, 'generator_invoked': True}
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/generator_stub.py --shot S01
+EXIT 2
+--- STDOUT ---
+BLOCK [EXEC_NO_CREDENTIAL] direct generator call without signed credential
+--- STDERR ---

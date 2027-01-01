@@ -1,0 +1,3 @@
+TEST T71 production env override
+EXIT 2
+BLOCK [TRUST_ROOT_OVERRIDE] TRUST_ROOT_OVERRIDE env GATE_TRUSTED_KEYS cannot replace production trust root

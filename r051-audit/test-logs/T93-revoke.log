@@ -1,0 +1,5 @@
+TEST T93-revoke POST /revoke
+EXPECTED PASS
+HTTP 200
+{"status": "REVOKED", "endpoint": "/revoke"}
+NOTE local integration server; real cloud/workstation not verified

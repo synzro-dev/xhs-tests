@@ -1,0 +1,8 @@
+TEST T44
+EXPECTED BLOCK exit=2 fail_code=None gen_invoked=False
+ASSERTIONS {'exit': True, 'status': True, 'failure_code': True, 'generator_invoked': True}
+CMD /usr/bin/python3 /tmp/r051work/T44prod/gate_executor.py /tmp/r051work/T44/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [SCHEMA_TAMPERED] schema sha != trusted config
+--- STDERR ---

@@ -1,0 +1,5 @@
+TEST T93 POST /workstation/generate
+EXPECTED BLOCK
+HTTP 403
+{"status": "EXEC_CREDENTIAL_REVOKED", "endpoint": "/workstation/generate"}
+NOTE local integration server; real cloud/workstation not verified

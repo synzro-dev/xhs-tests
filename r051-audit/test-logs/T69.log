@@ -1,0 +1,10 @@
+TEST T69
+EXPECTED PASS exit=0 fail_code=None gen_invoked=True
+ASSERTIONS {'exit': True, 'status': True, 'failure_code': True, 'generator_invoked': True}
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r051work/T69/manifest.json --exec --task-id t1 --authorized-by 甲方爸爸（制作人） -- /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/generator_stub.py --shot S01
+EXIT 0
+--- STDOUT ---
+GENERATOR RAN task=t1 snapshot=t1-af97339d params=['--shot', 'S01']
+PASS gate R05.1-1.1.0 prepare snapshot=/tmp/r051work/T69/.gate_snapshots/t1-af97339d task=t1
+EXEC snapshot /tmp/r051work/T69/.gate_snapshots/t1-af97339d cmd ['/usr/bin/python3', '<workspace>/your_files/短剧生产系统V2/production/generator_stub.py', '--shot', 'S01']
+--- STDERR ---

@@ -1,0 +1,5 @@
+TEST T80 concurrent nonce
+EXIT CODES [0, 2]
+BLOCK [EXEC_NONCE_REUSED] EXEC_NONCE_REUSED 20297b97
+
+GENERATOR RAN task=t1 snapshot=t1-116ecd2c params=['--shot', 'S01']

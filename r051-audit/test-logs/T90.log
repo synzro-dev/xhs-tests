@@ -1,0 +1,5 @@
+TEST T90 POST /cloud/generate
+EXPECTED BLOCK
+HTTP 403
+{"status": "EXEC_SIGNATURE_INVALID", "endpoint": "/cloud/generate"}
+NOTE local integration server; real cloud/workstation not verified

@@ -1,0 +1,8 @@
+TEST T64
+EXPECTED BLOCK exit=2 fail_code=GEN_SHA_MISMATCH gen_invoked=False
+ASSERTIONS {'exit': True, 'status': True, 'failure_code': True, 'generator_invoked': True}
+CMD /usr/bin/python3 /tmp/r051work/T64prod/gate_executor.py /tmp/r051work/T64/manifest.json --exec --task-id t1 --authorized-by 甲方爸爸（制作人） -- /usr/bin/python3 /tmp/r051work/T64prod/generator_stub.py --shot S01
+EXIT 2
+--- STDOUT ---
+BLOCK [GEN_SHA_MISMATCH] GEN_SHA_MISMATCH generator_stub
+--- STDERR ---
