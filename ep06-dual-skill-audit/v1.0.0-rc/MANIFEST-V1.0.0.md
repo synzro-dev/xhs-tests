@@ -1,6 +1,5 @@
-# 双Skill V1.0.0 候选发布 MANIFEST（RELEASE_CANDIDATE / PROPOSED）
-基线R06.8.3。生产入口NOT_INTEGRATED。MANIFEST自身为自引用文件不计入清单。
-版本映射：套装V1.0.0 / 导演内部技术版2.0.3。
+# 导演 Skill + 小也剧组 Skill V1.0.0 候选发布 MANIFEST（RELEASE_CANDIDATE / PROPOSED）
+基线R06.8.3。NOT_INTEGRATED。MANIFEST自引用不计入。版本映射：套装V1.0.0/导演内部2.0.3。
 
 ## 主文件SHA256
 - 04a-剧组Skill-V1.0.0.md: bc6ab48c1fb686dd3a2df9a08c48d6052380538f3ed7de651c166518eb3cbaa0
@@ -114,4 +113,5 @@
 - production/universal_gate.py
 - trusted-launcher/launcher.py
 - trusted-launcher/trusted_config.json
+- 名称与身份一致性核验报告.md
 - 安装调用与回滚说明.md
