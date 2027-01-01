@@ -1,0 +1,16 @@
+CMD /usr/bin/python3 /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.1/trusted-launcher/launcher.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.1/production/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.1/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.1/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 0
+STATUS: NOT_INTEGRATED
+QUEUED: 测试队列
+LAUNCHER: 入口身份验证通过
+ASSERT 正常入口启动器通过 PASS
+CMD /usr/bin/python3 /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.1/trusted-launcher/launcher.py /tmp/tmpxaiyy86p/p1/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.1/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.1/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 1
+BLOCKED: 入口SHA与外部固定值不匹配
+ASSERT 只替换入口BLOCK PASS
+CMD /usr/bin/python3 /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.1/trusted-launcher/launcher.py /tmp/tmpxaiyy86p/p2/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.1/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.1/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 1
+BLOCKED: 入口SHA与外部固定值不匹配
+ASSERT 同换入口Gate清单BLOCK PASS
+CMD /usr/bin/python3 /tmp/tmpxaiyy86p/p3/generate_entry.py /tmp/tmpxaiyy86p/card2.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8.1/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 入口独立资产验证失败
+ASSERT 恶意Gate+双错类别入口独立BLOCK PASS
+SUMMARY 4 / 4

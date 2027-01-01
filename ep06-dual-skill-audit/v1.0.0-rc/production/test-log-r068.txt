@@ -1,0 +1,33 @@
+CMD /usr/bin/python3 /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/production/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 0
+STATUS: NOT_INTEGRATED
+QUEUED: 测试队列
+ASSERT 正常入队 PASS
+CMD /usr/bin/python3 /tmp/tmplirobg__/p1/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: Gate程序身份不匹配 adapter_gate_h3
+ASSERT 只替换Gate BLOCK PASS
+CMD /usr/bin/python3 /tmp/tmplirobg__/p2/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 身份清单可信根校验失败
+ASSERT 只替换身份清单 BLOCK PASS
+CMD /usr/bin/python3 /tmp/tmplirobg__/p3/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 身份清单可信根校验失败
+ASSERT 同时替换Gate与清单 BLOCK PASS
+CMD /usr/bin/python3 /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/production/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/production/shot_card_structured.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 测试身份进入生产配置
+ASSERT 测试身份进生产 BLOCK PASS
+CMD /usr/bin/python3 /tmp/tmplirobg__/pa/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/production/shot_card_structured.json /tmp/tmplirobg__/bad.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 入口独立H3验证失败
+ASSERT A恶意H3伪造PASS入口独立BLOCK PASS
+CMD /usr/bin/python3 /tmp/tmplirobg__/pb/generate_entry.py /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/production/shot_card_structured.json /tmp/tmplirobg__/unauth.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 入口独立资产验证失败
+ASSERT B恶意Universal伪造PASS入口独立BLOCK PASS
+CMD /usr/bin/python3 /tmp/tmplirobg__/pb/generate_entry.py /tmp/tmplirobg__/card2.json /home/hatch/workspace/your_files/EP06成片失败复盘-双Skill专项审计/R06.8/compile-evidence/04-H3六段式输出-S03-重编译v2.txt H3 EXIT 1
+STATUS: NOT_INTEGRATED
+BLOCKED: 入口独立资产验证失败
+ASSERT C类别错误恶意PASS入口独立BLOCK PASS
+SUMMARY 8 / 8

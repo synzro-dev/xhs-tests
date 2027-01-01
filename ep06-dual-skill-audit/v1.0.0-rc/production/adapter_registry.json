@@ -1,0 +1,22 @@
+{
+ "adapters": [
+  {
+   "name": "H3",
+   "gate": "adapter_gate_h3.py",
+   "enabled": true,
+   "implemented": true
+  },
+  {
+   "name": "OTHER",
+   "gate": "adapter_gate_other.py",
+   "enabled": true,
+   "implemented": false
+  },
+  {
+   "name": "STUB",
+   "gate": "adapter_gate_stub.py",
+   "enabled": true,
+   "implemented": false
+  }
+ ]
+}

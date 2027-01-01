@@ -1,0 +1,11 @@
+UNIVERSAL GATE ['输出遗漏资产AST-CHAR-AZHI(源AST-CHAR-阿智)', '输出遗漏资产AST-PROP-BASKET(源AST-PROP-篮鸡蛋)', '输出遗漏资产AST-ANIMAL-HEN(源AST-ANIMAL-母鸡)', '主体打包', '双手推篮与持矛矛盾']
+BLOCKED: universal gate fail, 不入生成队列
+old_exit=1
+UNIVERSAL GATE PASS
+H3 ADAPTER GATE PASS
+QUEUED: 门禁通过, 入批量生成队列(本演示不启动实际生成)
+v2_exit=0
+UNIVERSAL GATE PASS
+adapter=OTHER: 跳过H3专属检查, 执行该Adapter自身检查(此处略)
+QUEUED: 门禁通过, 入批量生成队列(本演示不启动实际生成)
+nonh3_exit=0
