@@ -1,0 +1,4 @@
+- 版本：CORE PROPOSED-R06.7，批准后定版绑定SHA；PROFILE登记版本/审批/继承CORE版本；冲突CORE硬规则优先，PROFILE只能收紧并审批。
+> 四层架构CORE/PROJECT PROFILE/EPISODE-SHOT/MODEL ADAPTER；G0-G4唯一定义在剧组Skill §45.1，本Skill只同步接口。通用镜头动作描述为CORE，H3六段式为MODEL ADAPTER。CORE版本：PROPOSED-R06.7，批准后绑定SHA。数值属PROFILE EXPERIMENTAL。三指标独立验收：结构通用性/Agent执行一致性/成片实现可靠性。
+> 四层架构：CORE通用核心 / PROJECT PROFILE项目配置 / EPISODE-SHOT单集执行 / MODEL ADAPTER模型适配（当前默认H3）。CORE不含单项目人物镜号道具场景或实验数值；数值属PROFILE的EXPERIMENTAL参数。G0-G4唯一主定义§45.1。CORE版本：PROPOSED-R06.7（批准后定版并绑定SHA，见SHA核对报告）；PROFILE须登记版本/审批状态/继承的CORE版本，冲突裁决：CORE硬规则（门禁/P0/职责）优先，PROFILE只能收紧不能放宽，收紧须审批登记，放宽CORE须走CORE修订审批。
+四层统一：CORE / PROJECT PROFILE / EPISODE-SHOT / MODEL ADAPTER；CORE版本：PROPOSED-R06.7批准后SHA绑定，PROFILE登记版本/审批/继承，冲突CORE优先PROFILE只能收紧。
