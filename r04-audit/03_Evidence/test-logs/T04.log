@@ -1,0 +1,6 @@
+CMD: python3 ./R04_DELIVERY/02_Deploy_Package/production/gate_executor.py ./R04_DELIVERY/01_Audit_Package/tests/T04/manifest.json
+EXIT: 2
+STDOUT:
+BLOCK [IMG_SHA_MISMATCH] S01 camera_map
+
+STDERR:

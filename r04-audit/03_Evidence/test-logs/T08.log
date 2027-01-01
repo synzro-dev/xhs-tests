@@ -1,0 +1,7 @@
+CMD: python3 ./R04_DELIVERY/02_Deploy_Package/production/gate_executor.py ./R04_DELIVERY/01_Audit_Package/tests/T08/manifest.json
+EXIT: 2
+STDOUT:
+BLOCK [IMG_MISSING_FIRST_FRAME] S01 missing first_frame
+BLOCK [APPROVAL_SHA_UNBOUND] S01 first_frame
+
+STDERR:

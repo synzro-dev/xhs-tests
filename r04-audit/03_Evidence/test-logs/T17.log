@@ -1,0 +1,6 @@
+CMD: python3 ./R04_DELIVERY/02_Deploy_Package/production/generator_stub.py
+EXIT: 2
+STDOUT:
+BLOCK [EXEC_BYPASS] direct generator call without gate token
+
+STDERR:

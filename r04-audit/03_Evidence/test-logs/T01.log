@@ -1,0 +1,6 @@
+CMD: python3 ./R04_DELIVERY/02_Deploy_Package/production/gate_executor.py ./R04_DELIVERY/01_Audit_Package/tests/T01/manifest.json
+EXIT: 0
+STDOUT:
+PASS gate R04-1.0.0 ./R04_DELIVERY/01_Audit_Package/tests/T01/manifest.json
+
+STDERR:

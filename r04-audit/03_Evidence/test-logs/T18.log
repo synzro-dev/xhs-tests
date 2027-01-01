@@ -1,0 +1,7 @@
+CMD: python3 ./R04_DELIVERY/02_Deploy_Package/production/gate_executor.py ./R04_DELIVERY/01_Audit_Package/tests/T18/manifest.json --exec --authorized-by 路人 -- python3 ./R04_DELIVERY/02_Deploy_Package/production/generator_stub.py
+EXIT: 2
+STDOUT:
+PASS gate R04-1.0.0 ./R04_DELIVERY/01_Audit_Package/tests/T18/manifest.json
+BLOCK [EXEC_UNAUTHORIZED] 路人
+
+STDERR:

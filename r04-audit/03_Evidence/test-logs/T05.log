@@ -1,0 +1,6 @@
+CMD: python3 ./R04_DELIVERY/02_Deploy_Package/production/gate_executor.py ./R04_DELIVERY/01_Audit_Package/tests/T05/manifest.json
+EXIT: 2
+STDOUT:
+BLOCK [APPROVAL_SHA_UNBOUND] S01 storyboard
+
+STDERR:

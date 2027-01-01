@@ -1,0 +1,89 @@
+{
+ "manifest_version": "R04",
+ "episode_id": "TEST",
+ "project_aspect_ratio": [
+  16,
+  9
+ ],
+ "authorized_approvers": [
+  "甲方爸爸（制作人）"
+ ],
+ "shots": [
+  {
+   "shot_id": "S01",
+   "images": {
+    "first_frame": {
+     "path": "first_frame.jpg",
+     "sha256": "b4033befd30e2c530959d91c4eca8fd95106fd217eb6fe5fbc14773b78be6099",
+     "width": 1344,
+     "height": 768,
+     "shot_id": "S01"
+    },
+    "key_frame": {
+     "path": "key_frame.jpg",
+     "sha256": "cb625f1de5b719e746dd5f7121c1d434f373b1044bb08ad666965904571bb677",
+     "width": 1344,
+     "height": 768,
+     "shot_id": "S01"
+    },
+    "last_frame": {
+     "path": "last_frame.jpg",
+     "sha256": "268488fbeb836ca697930628ff502ae18a5221643e6763c24cacb6c0bd763171",
+     "width": 1344,
+     "height": 768,
+     "shot_id": "S01"
+    },
+    "storyboard": {
+     "path": "storyboard.jpg",
+     "sha256": "10cf33a415f4779e35d4bd468341586597e24d2f1f1583d3fec1cc2fbe463abe",
+     "width": 1344,
+     "height": 768,
+     "shot_id": "S01"
+    },
+    "camera_map": {
+     "path": "camera_map.jpg",
+     "sha256": "b09edf19e9d3f148b0c7d9f9940b710b387a7a72efd934547d42e9045304c98a",
+     "width": 1344,
+     "height": 768,
+     "shot_id": "S01"
+    }
+   },
+   "composition": {
+    "aspect_ratio": [
+     16,
+     9
+    ],
+    "character_position": "left 38% height"
+   },
+   "approval": {
+    "status": "APPROVED",
+    "approver": "甲方爸爸（制作人）",
+    "approval_time": "",
+    "manifest_version": "R04",
+    "approved_file_hashes": {
+     "first_frame": "b4033befd30e2c530959d91c4eca8fd95106fd217eb6fe5fbc14773b78be6099",
+     "key_frame": "cb625f1de5b719e746dd5f7121c1d434f373b1044bb08ad666965904571bb677",
+     "last_frame": "268488fbeb836ca697930628ff502ae18a5221643e6763c24cacb6c0bd763171",
+     "storyboard": "10cf33a415f4779e35d4bd468341586597e24d2f1f1583d3fec1cc2fbe463abe",
+     "camera_map": "b09edf19e9d3f148b0c7d9f9940b710b387a7a72efd934547d42e9045304c98a"
+    },
+    "manifest_digest": "31a5a060204f09d49f7706d7742896e49a50f3006151ebe15bc7631408973fe8"
+   },
+   "prompt_path": "prompt.txt",
+   "prompt_sha256": "b19e47d8c088200592aaf4af02843df4d245af5980aab5554751f44b319696f6",
+   "no_dialogue": true,
+   "camera_mode": "LOCK",
+   "composition_anchor": "38%",
+   "crowd_plan": "blurred",
+   "complexity": {
+    "actions": 2,
+    "characters": 2,
+    "scene_changes": 0,
+    "prop_interactions": 1,
+    "effects": 1,
+    "dialogue_cps": 3.0
+   }
+  }
+ ],
+ "manifest_digest": "31a5a060204f09d49f7706d7742896e49a50f3006151ebe15bc7631408973fe8"
+}

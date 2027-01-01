@@ -1,0 +1,6 @@
+CMD: python3 ./R04_DELIVERY/02_Deploy_Package/production/gate_executor.py ./R04_DELIVERY/01_Audit_Package/tests/T13/manifest.json
+EXIT: 2
+STDOUT:
+BLOCK [MANIFEST_TAMPERED] manifest_digest mismatch
+
+STDERR:

@@ -1,0 +1,77 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "gate-manifest R04",
+ "type": "object",
+ "required": [
+  "manifest_version",
+  "episode_id",
+  "project_aspect_ratio",
+  "manifest_digest",
+  "shots"
+ ],
+ "properties": {
+  "manifest_version": {
+   "const": "R04"
+  },
+  "shots": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "shot_id",
+     "images",
+     "composition",
+     "approval",
+     "prompt_path",
+     "prompt_sha256",
+     "camera_mode",
+     "complexity"
+    ],
+    "properties": {
+     "images": {
+      "type": "object",
+      "required": [
+       "first_frame",
+       "key_frame",
+       "last_frame",
+       "storyboard",
+       "camera_map"
+      ],
+      "additionalProperties": {
+       "type": "object",
+       "required": [
+        "path",
+        "sha256",
+        "width",
+        "height",
+        "shot_id"
+       ]
+      }
+     },
+     "approval": {
+      "type": "object",
+      "required": [
+       "status",
+       "approver",
+       "approval_time",
+       "manifest_version",
+       "manifest_digest",
+       "approved_file_hashes"
+      ]
+     },
+     "complexity": {
+      "type": "object",
+      "required": [
+       "actions",
+       "characters",
+       "scene_changes",
+       "prop_interactions",
+       "effects",
+       "dialogue_cps"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

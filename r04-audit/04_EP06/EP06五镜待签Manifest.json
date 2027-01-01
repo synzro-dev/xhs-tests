@@ -1,0 +1,92 @@
+{
+ "manifest_version": "R04",
+ "episode_id": "EP06",
+ "status": "PENDING_APPROVAL",
+ "shots": [
+  {
+   "shot_id": "S02",
+   "status": "PENDING_APPROVAL",
+   "storyboard": {
+    "path": "./我的五位AI姐姐们-EP06试片/导演D07-G3待批/分镜图/S02-分镜图.jpg",
+    "sha256": "3ff2531a1e36ccc45c5a21a4c3fb3db997c00afa5a59b62da69fa61fff9da287"
+   },
+   "camera_map": {
+    "path": "./我的五位AI姐姐们-EP06试片/导演D07-G3待批/机位图/S02-机位图.png",
+    "sha256": "9cf95adc342b46ff3e1079019b785b8ba44490b5f1b4c85c8cac8f97ecad42c3"
+   },
+   "first_frame": "MISSING_待生成",
+   "key_frame": "MISSING_待生成",
+   "last_frame": "MISSING_待生成",
+   "approver": null,
+   "approval_time": null
+  },
+  {
+   "shot_id": "S03",
+   "status": "PENDING_APPROVAL",
+   "storyboard": {
+    "path": "./我的五位AI姐姐们-EP06试片/导演D07-G3待批/分镜图/S03-分镜图.jpg",
+    "sha256": "457d5a2a64a5ea8faf82f273758a95abbf69396afb262592450e13ef3dca098c"
+   },
+   "camera_map": {
+    "path": "./我的五位AI姐姐们-EP06试片/导演D07-G3待批/机位图/S03-机位图.png",
+    "sha256": "b8039af76ed4d7f2501a5265ad1ad2f25cd4afd630d9810f4b7a672c925a2e9f"
+   },
+   "first_frame": "MISSING_待生成",
+   "key_frame": "MISSING_待生成",
+   "last_frame": "MISSING_待生成",
+   "approver": null,
+   "approval_time": null
+  },
+  {
+   "shot_id": "S05",
+   "status": "PENDING_APPROVAL",
+   "storyboard": {
+    "path": "./我的五位AI姐姐们-EP06试片/导演D07-G3待批/分镜图/S05-分镜图.jpg",
+    "sha256": "2ff77f9c6b079ded6042ff3eda113ea5105586f4a15d0199dac9af60bbeef676"
+   },
+   "camera_map": {
+    "path": "./我的五位AI姐姐们-EP06试片/导演D07-G3待批/机位图/S05-机位图.png",
+    "sha256": "010619735d1bf1a17dd55f17cf7f585f0af39bfc272d8197c735374f369a7e9c"
+   },
+   "first_frame": "MISSING_待生成",
+   "key_frame": "MISSING_待生成",
+   "last_frame": "MISSING_待生成",
+   "approver": null,
+   "approval_time": null
+  },
+  {
+   "shot_id": "S07A/S07B",
+   "status": "PENDING_APPROVAL",
+   "storyboard": {
+    "path": "./我的五位AI姐姐们-EP06试片/导演D07-G3待批/分镜图/S07A-分镜图.jpg",
+    "sha256": "25c3f0026cc1e5c5f32108e0a83c04d8bda2c215474fe8c1cb0e4e54aea16084"
+   },
+   "camera_map": {
+    "path": "./我的五位AI姐姐们-EP06试片/导演D07-G3待批/机位图/S07A-机位图.png",
+    "sha256": "7c8ed3158f75c95d29084d67fa187f44887a4579f75087b504dd5587d148f0f4"
+   },
+   "first_frame": "MISSING_待生成",
+   "key_frame": "MISSING_待生成",
+   "last_frame": "MISSING_待生成",
+   "approver": null,
+   "approval_time": null
+  },
+  {
+   "shot_id": "S08",
+   "status": "PENDING_APPROVAL",
+   "storyboard": {
+    "path": "./我的五位AI姐姐们-EP06试片/导演D07-G3待批/分镜图/S08-分镜图.jpg",
+    "sha256": "afad35a9221971c02066e2c09e3008391e056d0398099f58fb47531becf4c070"
+   },
+   "camera_map": {
+    "path": "./我的五位AI姐姐们-EP06试片/导演D07-G3待批/机位图/S08-机位图.png",
+    "sha256": "f1d700acb82b48e0e18deff755be9d66c8673ca9e166eb7f8dc5fdb5e53c1f13"
+   },
+   "first_frame": "MISSING_待生成",
+   "key_frame": "MISSING_待生成",
+   "last_frame": "MISSING_待生成",
+   "approver": null,
+   "approval_time": null
+  }
+ ]
+}

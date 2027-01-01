@@ -1,0 +1,8 @@
+CMD: python3 ./R04_DELIVERY/02_Deploy_Package/production/gate_executor.py ./R04_DELIVERY/01_Audit_Package/tests/T21/manifest.json --exec --authorized-by 甲方爸爸（制作人） -- python3 ./R04_DELIVERY/02_Deploy_Package/production/generator_stub.py
+EXIT: 0
+STDOUT:
+GENERATOR RAN via gate
+PASS gate R04-1.0.0 ./R04_DELIVERY/01_Audit_Package/tests/T21/manifest.json
+EXEC authorized, running: ['python3', './R04_DELIVERY/02_Deploy_Package/production/generator_stub.py']
+
+STDERR:
