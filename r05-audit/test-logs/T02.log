@@ -1,0 +1,8 @@
+TEST T02
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T02/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [IMG_DUPLICATE_CONTENT] S01 camera_map=storyboard
+BLOCK [STALE_DOWNSTREAM] S02 upstream changed: S01
+--- STDERR ---

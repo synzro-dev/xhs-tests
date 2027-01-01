@@ -1,0 +1,7 @@
+TEST T03
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T03/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [IMG_SHA_MISMATCH] S01 storyboard
+--- STDERR ---

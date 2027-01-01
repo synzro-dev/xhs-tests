@@ -1,0 +1,7 @@
+{
+ "version": "R05-1.0.0",
+ "schema_sha256": "862029a4eab1fac31819bc560f1c5e2407d29b0db1e3ea77db4df04e22d9af36",
+ "approver_keys": {},
+ "executor_keys": {},
+ "note": "Production: producer registers approver/executor PUBLIC keys here (key_id -> {approver|identity, public_key_hex}). Empty = fail-closed. Private keys never in project."
+}

@@ -1,0 +1,7 @@
+TEST T38
+EXPECTED PASS
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T38/manifest.json
+EXIT 0
+--- STDOUT ---
+PASS gate R05-1.0.0 /tmp/r05work/T38/manifest.json
+--- STDERR ---

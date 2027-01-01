@@ -1,0 +1,13 @@
+TEST COMP-A
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/COMP-A/manifest.json --exec --task-id t1 --authorized-by 甲方爸爸（制作人） -- /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/generator_stub.py --shot S01
+EXIT 2
+--- STDOUT ---
+BLOCK [APPROVAL_MANIFEST_UNBOUND] S01
+BLOCK [APPROVAL_SHA_UNBOUND] S01 storyboard
+BLOCK [APPROVAL_SCOPE_MISMATCH] S01 manifest_digest
+BLOCK [APPROVAL_SCOPE_MISMATCH] S01 image_hashes
+BLOCK [APPROVAL_MANIFEST_UNBOUND] S02
+BLOCK [APPROVAL_SCOPE_MISMATCH] S02 manifest_digest
+BLOCK [STALE_DOWNSTREAM] S02 upstream changed: S01
+--- STDERR ---

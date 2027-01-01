@@ -1,0 +1,9 @@
+TEST T12
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T12/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [IMG_SIZE_MISMATCH] S01 first_frame (100, 100)
+BLOCK [IMG_ASPECT_MISMATCH] S01 first_frame (100, 100) vs [16, 9]
+BLOCK [STALE_DOWNSTREAM] S02 upstream changed: S01
+--- STDERR ---

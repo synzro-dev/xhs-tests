@@ -1,0 +1,8 @@
+TEST T11
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T11/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [IMG_UNREADABLE] S01 first_frame
+BLOCK [STALE_DOWNSTREAM] S02 upstream changed: S01
+--- STDERR ---

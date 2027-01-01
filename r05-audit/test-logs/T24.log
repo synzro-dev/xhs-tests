@@ -1,0 +1,7 @@
+TEST T24
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/generator_stub.py --shot S01
+EXIT 2
+--- STDOUT ---
+BLOCK [EXEC_SIGNATURE_INVALID] 
+--- STDERR ---

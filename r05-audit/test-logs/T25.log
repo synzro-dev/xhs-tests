@@ -1,0 +1,7 @@
+TEST T25
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/generator_stub.py --shot S01
+EXIT 2
+--- STDOUT ---
+BLOCK [EXEC_CREDENTIAL_EXPIRED] 2027-01-01T08:26:39.846693+00:00
+--- STDERR ---

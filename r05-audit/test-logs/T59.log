@@ -1,0 +1,7 @@
+TEST T59
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T59/manifest.json --run-snapshot /tmp/r05work/T59/.gate_snapshots/t1-c0238138 -- /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/generator_stub.py --shot S01
+EXIT 2
+--- STDOUT ---
+BLOCK [PROMPT_SHA_MISMATCH] S01
+--- STDERR ---

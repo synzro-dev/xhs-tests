@@ -1,0 +1,11 @@
+TEST T35
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T35/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [APPROVAL_MANIFEST_UNBOUND] S01
+BLOCK [APPROVAL_SCOPE_MISMATCH] S01 manifest_digest
+BLOCK [APPROVAL_SCOPE_MISMATCH] S01 crowd_plan
+BLOCK [APPROVAL_MANIFEST_UNBOUND] S02
+BLOCK [APPROVAL_SCOPE_MISMATCH] S02 manifest_digest
+--- STDERR ---

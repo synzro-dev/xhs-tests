@@ -1,0 +1,7 @@
+TEST T09
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T09/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [SCHEMA_INVALID] shots/0/images: 'key_frame' is a required property
+--- STDERR ---

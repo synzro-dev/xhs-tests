@@ -1,0 +1,8 @@
+TEST T61
+EXPECTED PASS
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T61/manifest.json --run-snapshot /tmp/r05work/T61/.gate_snapshots/t1-003a2f52 -- /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/generator_stub.py --shot S01
+EXIT 0
+--- STDOUT ---
+GENERATOR RAN task=t1 snapshot=t1-003a2f52 params=['--shot', 'S01']
+EXEC snapshot /tmp/r05work/T61/.gate_snapshots/t1-003a2f52 cmd ['/usr/bin/python3', '<workspace>/your_files/短剧生产系统V2/production/generator_stub.py', '--shot', 'S01']
+--- STDERR ---

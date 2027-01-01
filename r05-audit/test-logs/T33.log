@@ -1,0 +1,14 @@
+TEST T33
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T33/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [IMG_SHA_MISMATCH] S01 storyboard
+BLOCK [APPROVAL_MANIFEST_UNBOUND] S01
+BLOCK [APPROVAL_SHA_UNBOUND] S01 storyboard
+BLOCK [APPROVAL_SCOPE_MISMATCH] S01 manifest_digest
+BLOCK [APPROVAL_SCOPE_MISMATCH] S01 image_hashes
+BLOCK [APPROVAL_MANIFEST_UNBOUND] S02
+BLOCK [APPROVAL_SCOPE_MISMATCH] S02 manifest_digest
+BLOCK [STALE_DOWNSTREAM] S02 upstream changed: S01
+--- STDERR ---

@@ -1,0 +1,7 @@
+TEST T46
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T46/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [STALE_DOWNSTREAM] S01 upstream changed: character
+--- STDERR ---

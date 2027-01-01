@@ -1,0 +1,7 @@
+TEST T07
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T07/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [SCHEMA_INVALID] shots/0/approval: 'approval_time' is a required property
+--- STDERR ---

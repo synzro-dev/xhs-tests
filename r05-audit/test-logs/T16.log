@@ -1,0 +1,7 @@
+TEST T16
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T16/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [COMPLEXITY_ACTIONS] S01 actions=99>3
+--- STDERR ---

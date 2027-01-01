@@ -1,0 +1,9 @@
+TEST T60
+EXPECTED BLOCK
+EXIT 2
+--- STDOUT ---
+BLOCK [EXEC_PARAMS_MISMATCH] parameters changed after authorization
+PASS gate R05-1.0.0 prepare snapshot=/tmp/r05work/T60/.gate_snapshots/t1-b628512f task=t1
+EXEC snapshot /tmp/r05work/T60/.gate_snapshots/t1-b628512f cmd ['/usr/bin/python3', '/tmp/r05work/T60/tamper_then_gen.py']
+BLOCK [SNAPSHOT_TAMPERED_DURING_EXEC] S01/storyboard.jpg
+--- STDERR ---

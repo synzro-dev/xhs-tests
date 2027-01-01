@@ -1,0 +1,9 @@
+TEST T34
+EXPECTED BLOCK
+CMD /usr/bin/python3 <workspace>/your_files/短剧生产系统V2/production/gate_executor.py /tmp/r05work/T34/manifest.json
+EXIT 2
+--- STDOUT ---
+BLOCK [APPROVAL_SCOPE_MISMATCH] S01 shot_id
+BLOCK [APPROVAL_SCOPE_MISMATCH] S01 approval_time
+BLOCK [APPROVAL_SCOPE_MISMATCH] S01 image_hashes
+--- STDERR ---
