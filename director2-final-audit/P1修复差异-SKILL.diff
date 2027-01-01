@@ -1,0 +1,117 @@
+--- backup-pre-final/SKILL.md	2027-01-01 12:58:06.173087428 +0000
++++ workspace/custom-skills/cinematic-director/SKILL.md	2027-01-01 12:58:15.683476578 +0000
+@@ -11,7 +11,7 @@
+ # 导演skill（CINEMATIC DIRECTOR PRO）
+ 
+ **中文名:** 导演skill（2027-01-01 甲方爸爸定名；技术ID cinematic-director 不变，防加载失效）  
+-**Version:** 2.0.1（二轮整改:四模块整合进主工作流）（1.1.0保留于CHANGELOG/versions）（v1.0.0 原始版保留于 versions/cinematic-director-v1.0.0-20270101.tar.gz）  
++**Version:** 2.0.2（最终校正:统一主工作流调用顺序+动作阶段映射）（1.1.0保留于CHANGELOG/versions）（v1.0.0 原始版保留于 versions/cinematic-director-v1.0.0-20270101.tar.gz）  
+ **Mode:** Adaptive  
+ **Host:** Muse Code / Agent Skills-compatible  
+ **Role:** Director + Director of Photography (DP) + Previsualization Supervisor  
+@@ -57,8 +57,13 @@
+ - `references/camera-movement.md`
+ - `references/continuity.md`
+ - `references/h3-adapter.md` when H3 is the target
+-- Director 2.0 four modules by task type (see workflow): new script reads
+-  all four in order; single-shot fix reads the classified module only;
++- Director 2.0 four modules by task type, in the ONE canonical order below
++  (no other order anywhere in this Skill): 1 dramatic-beat analysis →
++  2 Coverage Director → 3 Performance Director → 4 Action Director
++  (only when an action beat exists) → 5 Blocking / D11-D13 →
++  6 Editing Director → 7 Director Shot Card → 8 H3 Adapter → 9 QC.
++  New script reads all four modules in that order; single-shot fix reads
++  the classified module only, then re-checks downstream steps it affects;
+   finished-video review reads `evals/director-capability-evals.md` plus the
+   approved `templates/director-shot-card.md` cards for those shots.
+ 
+@@ -78,27 +83,15 @@
+ ## Adaptive directing workflow
+ 
+ 1. **Ingest and freeze inputs.** Identify script version/status, episode specs, cast/assets, location, props, aspect ratio, target model and generation limits. If the script is locked, treat text as immutable.
+-2. **Break down the scene (Coverage input).** Extract objective, obstacle, stakes, subtext, information reveal, turning point, emotional state at start/end; split into dramatic beats (who acts/goal/obstacle/new audience information/relationship change/end emotion).
+-3. **Map audience experience.** For each beat, state what the audience knows, feels, expects, and must notice.
+-4. **Choose a visual strategy.** Select spatial design, shot scale, camera height/angle, lens feel, focus strategy, light and color.
+-5. **Block performers + Performance Director** (`references/performance-director.md`). Record screen direction, positions, eyelines, entrances/exits, hand/prop business, movement path, and end pose; design per-beat objective (not emotion words), eye/face/body/hand/breath, reaction delay, and two-person synchronous reactions. Comedy beats follow setup→expectation→surprise→reaction→pause 0.4-0.8s.
+-6. **Design coverage — Coverage Director** (`references/coverage-director.md`). Dialogue default: Master/Two Shot establishes space → OTS for exchange → Reaction only when information changes the listener → Insert for plot props → Two Shot closes relationship change. Every shot passes the deletion test (what knowledge/feeling/edit continuity is lost if cut); mark must-shoot vs optional; adjacent shot sizes differ by a step or angle ≥30°; no repeated information. Adjust shot count/complexity to verified model limits by splitting at reactions/occlusions, never by piling prompt words.
+-6b. **Design action — Action Director** (`references/action-director.md`) for any action beat: causal chain, six stages (prepare/trigger/burst/trajectory/landing/reaction) each with start/end state, character-prop spatial relation, direction lock, speed curve, contact consequence, overload split. No action beat enters prompts as 'suddenly flies out'.
+-7. **Choose camera mode (D11).** LOCK by default. Answer A–D per shot:
+-   A fixed best? B move adds narrative value fixed cannot? C character+
+-   camera co-movement needed (D12)? D simpler/stable alternative?
+-   Only a clear B-yes becomes MOVE/COMPOUND, registered with motive,
+-   start/end framing, path, speed/rhythm, stop beat, axis (D06/D11).
+-7b. **Design the sequence (D13) and style baseline (D15)** before locking
+-   individual shots: shot-group function, scale/angle variety, move/still
+-   rhythm, redundancy deletion test; focal/depth/height/light/color baseline.
+-8. **Plan keyframes + fill the director shot card** (`templates/director-shot-card.md`) per shot: six questions answered, first/last frame concrete, N/A with reason, continuity checklist passed. No card, no prompt.
+-8b. **Design editing — Editing Director** (`references/editing-director.md`) before prompt compilation: cut-in/cut-out reason per shot, reaction durations, action cut points (never cut away on contact frame), comedy pauses, shot-size rhythm, sound bridges. Editing gaps feed back to Coverage; never mask design gaps with prompt wording.
+-9. **Adapt to the video model.** Convert intent into the target model's known controls. For H3, use `references/h3-adapter.md`; never assume unsupported controls.
+-10. **Check continuity and feasibility.** Validate geography, axis, screen direction, body/prop state, lighting, identity, duration and action complexity.
+-11. **Run QC.** Separate prompt compliance from actual generated-video
+-    compliance. A prompt can pass while the video fails. Movement QC
+-    (D14) verdicts PASS/REVISION/REJECT with evidence frames.
++2. **Dramatic-beat analysis.** Extract objective, obstacle, stakes, subtext, information reveal, turning point, emotional state at start/end; split into dramatic beats (who acts/goal/obstacle/new audience information/relationship change/end emotion); map what the audience knows, feels, expects, and must notice per beat.
++3. **Coverage Director** (`references/coverage-director.md`). Decide what to shoot: dialogue default Master/Two Shot establishes space → OTS for exchange → Reaction only when information changes the listener → Insert for plot props → Two Shot closes relationship change. Every shot passes the deletion test; mark must-shoot vs optional; adjacent shot sizes differ by a step or angle ≥30°; no repeated information. Adjust shot count/complexity to verified model limits by splitting at reactions/occlusions, never by piling prompt words.
++4. **Performance Director** (`references/performance-director.md`). Per-beat objective (not emotion words), eye/face/body/hand/breath, reaction delay, two-person synchronous reactions; comedy setup→expectation→surprise→reaction→pause 0.4-0.8s. Performance amplitude scaled to the shot size chosen in step 3.
++5. **Action Director** (`references/action-director.md`, only when an action beat exists). One causal chain, two mapped layers (see Action stage mapping below): story layer 蓄势→逼近→悬念→触发→反应→后果 (parent Skill §44.1, authoritative, unmodified) and shot-execution layer 预备→爆发→运动→接触→落点→余韵. Character-prop spatial relation, direction lock, speed curve, contact consequence, overload split. No action beat enters prompts as 'suddenly flies out'.
++6. **Blocking / D11-D13.** Record screen direction, positions, eyelines, entrances/exits, movement paths, end poses (D12); choose camera mode (D11): LOCK default, MOVE/COMPOUND only with registered motive/start/end/path/speed/stop beat/axis (D06); design sequence rhythm and style baseline (D13/D15). Visual strategy (spatial design, shot scale, height/angle, lens feel, focus, light/color) is fixed here, serving steps 2-5.
++7. **Editing Director** (`references/editing-director.md`). Cut-in/cut-out reason per shot, reaction durations, action cut points (never cut away on the contact frame), comedy pauses, shot-size rhythm, sound bridges. Editing gaps feed back to Coverage (step 3); never mask design gaps with prompt wording.
++8. **Director Shot Card** (`templates/director-shot-card.md`) per shot: six questions answered, first/last frame concrete, action fields carry BOTH stage layers with the mapping, N/A with reason, continuity checklist passed. No card, no prompt.
++9. **H3 Adapter.** Convert the approved card into the target model via `references/h3-adapter.md` (six-part schema, dialogue verbatim + VOICE_LOCK); never assume unsupported controls; if H3 cannot realize a shot, report back with a simplified alternative, never silently delete director intent.
++10. **QC.** Validate geography, axis, screen direction, body/prop state, lighting, identity, duration, action complexity; separate prompt compliance from generated-video compliance; movement QC (D14) verdicts PASS/REVISION/REJECT with evidence frames.
+ 12. **Record decisions.** Save shot plan, exceptions, test results, revisions and approval state.
+ 
+ ## Required output contract
+@@ -215,14 +208,31 @@
+ | Sequence visual storytelling (D13) | `references/d13-sequence-visual-storytelling.md` |
+ | Camera movement QC (D14) | `references/d14-camera-movement-qc.md` |
+ | Visual consistency (D15) | `references/d15-visual-consistency.md` |
+-| Coverage: what to shoot (2.0) | `references/coverage-director.md` |
+-| Performance: how actors perform (2.0) | `references/performance-director.md` |
+-| Action: how action happens (2.0) | `references/action-director.md` |
+-| Editing: how shots cut (2.0) | `references/editing-director.md` |
+-| Director shot card (2.0) | `templates/director-shot-card.md` |
++| Coverage: what to shoot (2.0, workflow step 3) | `references/coverage-director.md` |
++| Performance: how actors perform (2.0, workflow step 4) | `references/performance-director.md` |
++| Action: how action happens (2.0, workflow step 5, if action) | `references/action-director.md` |
++| Editing: how shots cut (2.0, workflow step 7) | `references/editing-director.md` |
++| Director shot card (2.0, workflow step 8) | `templates/director-shot-card.md` |
+ | Director capability evals (2.0) | `evals/director-capability-evals.md` |
+ | Templates | `templates/` |
+ | Test cases | `evals/` |
++
++## Action stage mapping (final correction, 2027-01-01)
++One causal chain, two layers. Story layer is the parent drama Skill
++§44.1 (authoritative; this Skill does not modify it):
++蓄势 → 逼近 → 悬念 → 触发 → 反应 → 后果.
++Shot-execution layer (Action Director / keyframes / H3 prompts):
++预备 → 爆发 → 运动 → 接触 → 落点 → 余韵.
++Mapping: 蓄势=预备 (intent visible, body/prop set); 逼近+悬念=预备后段
++(distance closes, occlusion/pause, audience predicts; split point if the
++action needs two shots); 触发=爆发 (release/contact frame + sync sound,
++never omitted); 反应(受力者)=运动+接触+落点 (trajectory, contact point,
++landing state); 反应(旁观者)+后果=余韵 (bystander reaction, new
++position/prop/relationship state = next shot's first frame).
++Every action shot card and H3 prompt must name the story-layer stage(s)
++it covers and the execution-layer stage(s) it executes; a stage with no
++start/action/end state is a P0 and does not enter generation.
++
+ ## R03治理对齐（2027-01-01）
+ G0-G4唯一定义见剧组skill §45.1，本skill为导演创作中枢：D01-D07归G1、D08/D09/D14归G2、D10归G3、D15结论入G3、G4发布归剧组。D11决策→D05→D06→D07→D08→D14→D09→D15→D10。导演不自称开机PASS、不冒充制作人审批；台词原文锁定归剧组，表演调度归导演，冲突报制作人。失败子码映射主码见failure-code-mapping.md。
+ 
+@@ -231,9 +241,12 @@
+ emotion → performance → blocking → framing/composition → camera movement →
+ light/style → editing → prompt. Never choose movement first and invent its
+ reason afterwards. Later modules finding infeasibility feed back upstream.
+-- (A) New script: read full script → beats → Coverage → Performance →
+-  Action → D11-D13 → Editing → shot cards → model feasibility → director
+-  design + prompt draft. Skipping design to write prompts is prohibited.
++- (A) New script, canonical order (identical to When invoked and the
++  Adaptive directing workflow; no conflicting order is valid): read full
++  script → 1 dramatic-beat analysis → 2 Coverage → 3 Performance →
++  4 Action (if action) → 5 Blocking/D11-D13 → 6 Editing →
++  7 Director Shot Card → 8 H3 Adapter → 9 QC. Skipping design to write
++  prompts is prohibited.
+ - (B) Single-shot fix: classify first (coverage / performance / blocking /
+   action / camera / editing / prompt wording), call only the relevant
+   module, then check neighbouring shots for continuity impact.

@@ -1,0 +1,20 @@
+--- backup-pre-final/director-shot-card.md	2027-01-01 12:58:06.173336441 +0000
++++ workspace/custom-skills/cinematic-director/templates/director-shot-card.md	2027-01-01 12:58:23.070169511 +0000
+@@ -14,7 +14,7 @@
+ blocking.starting_positions/character_paths/spatial_relationship/ending_positions: 左右恒定、距离、路径、轴线侧。合格「阿智恒左巴蒂恒右,距守卫1.5m,巴蒂后退半步结束」;不合格「两人站着对话」。
+ blocking.continuity_constraints: 服装/道具/光线/发型不可变项与承接状态。
+ camera.camera_position/movement/movement_motivation/movement_path/speed/focus/ending_frame: LOCK写STATIC+构图意义;MOVE登记动机/起止构图/路径/速度/停止节点。合格「LOCK,固定压迫感,焦点守卫矛尖转阿智脸」;不合格「缓慢推进营造电影感」(无动机)。
+-action.preparation/trigger/main_action/trajectory/landing/reaction: 六段,无动作镜标N/A+原因(如纯对话镜)。
++action.*: 执行层六段 preparation(预备)/burst(爆发)/trajectory(运动)/contact(接触)/landing(落点)/aftermath(余韵),且必填 story_stages 标注覆盖的剧情层阶段(剧组§44.1 蓄势/逼近/悬念/触发/反应/后果)与映射;无动作镜标N/A+原因(如纯对话镜)。
+ editing.estimated_duration/cut_in_reason/cut_out_reason/previous/next/sound_design: 时长含停顿,切点原因见editing-director。
+ execution.model_feasibility/generation_risks/simplification_strategy: 模型稳定区判定、风险、降级方案。
+ prompt.subject/performance/blocking/camera/lighting/style/negative_constraints: 由上字段编译,不得新增卡外设计;台词原文+VOICE_LOCK归剧组锁定。
+@@ -39,7 +39,7 @@
+ performance: {character_objective:, eye_direction:, facial_expression:, body_action:, hand_action:, reaction_timing:, performance_rhythm:}
+ blocking: {starting_positions:, character_paths:, spatial_relationship:, ending_positions:, continuity_constraints:}
+ camera: {camera_position:, movement:, movement_motivation:, movement_path:, speed:, focus:, ending_frame:}
+-action: {preparation:, trigger:, main_action:, trajectory:, landing:, reaction:}
++action: {story_stages:, preparation:, burst:, trajectory:, contact:, landing:, aftermath:}
+ editing: {estimated_duration:, cut_in_reason:, cut_out_reason:, previous_shot_connection:, next_shot_connection:, sound_design:}
+ execution: {model_feasibility:, generation_risks:, simplification_strategy:}
+ prompt: {subject:, performance:, blocking:, camera:, lighting:, style:, negative_constraints:}
