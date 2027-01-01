@@ -1,0 +1,36 @@
+BLOCKED: status非PASS FAIL
+BLOCKED: 未定义gate schema
+BLOCKED: gate名称错误 None
+BLOCKED: gate名称错误 wrong
+BLOCKED: 未定义gate schema
+BLOCKED: gate结果非JSON PASS
+BLOCKED: 必需检查项缺失或未知检查项 {'x': 1}
+BLOCKED: 必需检查项缺失或未知检查项 {'asset_auth': True}
+BLOCKED: asset_auth非true
+BLOCKED: 检查项类型错误 asset_auth
+BLOCKED: 必需检查项缺失或未知检查项 {'asset_auth': True, 'fails': [], 'extra': 1}
+BLOCKED: H3检查证据不成立 {'six_part': True, 'words': 10, 'fails': []}
+H3 PASS入队 PASS
+H3 FAIL BLOCK PASS
+OTHER未实现BLOCK PASS
+不存在Adapter BLOCK PASS
+FAIL但exit0 BLOCK PASS
+伪造PASS错hash BLOCK PASS
+空JSON BLOCK PASS
+错gate名 BLOCK PASS
+缺checks BLOCK PASS
+非JSON BLOCK PASS
+assets空BLOCK PASS
+level错误BLOCK PASS
+type错误BLOCK PASS
+重复映射BLOCK PASS
+斜线旧写法BLOCK PASS
+正确hash伪造PASS空洞checks BLOCK PASS
+缺必需检查项 BLOCK PASS
+检查false BLOCK PASS
+类型错误 BLOCK PASS
+未知检查项 BLOCK PASS
+H3证据words假 BLOCK PASS
+大小写错误 BLOCK PASS
+尾缀异常 BLOCK PASS
+未知格式 BLOCK PASS
