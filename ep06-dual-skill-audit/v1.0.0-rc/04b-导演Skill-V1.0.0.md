@@ -10,7 +10,7 @@ description: >
   scenes, shots, camera movement, composition, lighting, blocking, keyframes, or AI video.
 ---
 
-# 导演skill（CINEMATIC DIRECTOR PRO）
+# 导演 Skill（CINEMATIC DIRECTOR PRO）
 
 **中文名:** 导演skill（2027-01-01 甲方爸爸定名；技术ID cinematic-director 不变，防加载失效）  
 **Version:** 2.0.3（GPT最终审查整改:工作流编号与canonical 1-9对齐连续）（1.1.0保留于CHANGELOG/versions）（历史版本见CHANGELOG）  

@@ -5,7 +5,7 @@ Independent adaptive director + cinematography Skill for AI short-drama producti
 
 ## Install
 
-Copy the entire `cinematic-director/` folder into the project's skills directory:
+将候选包 director-skill/ 内部全部内容安装到 .agents/skills/cinematic-director/（导演 Skill，技术ID cinematic-director）：
 
 ```text
 .agents/skills/cinematic-director/

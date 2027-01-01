@@ -1,10 +1,11 @@
 # 导演 Skill + 小也剧组 Skill V1.0.0 候选发布 MANIFEST（RELEASE_CANDIDATE / PROPOSED）
 基线R06.8.3。NOT_INTEGRATED。MANIFEST自引用不计入。版本映射：套装V1.0.0/导演内部2.0.3。
+安装：小也剧组~/workspace/custom-skills/xiaoye-juzu-skill/；导演.agents/skills/cinematic-director/。
 
 ## 主文件SHA256
-- 04a-剧组Skill-V1.0.0.md: bc6ab48c1fb686dd3a2df9a08c48d6052380538f3ed7de651c166518eb3cbaa0
-- 04b-导演Skill-V1.0.0.md: 3e05f719a4e37f06fe3353cc7a415fce0c75cc1031655095457565a57a4a9aaf
-- director-skill/SKILL.md: 3e05f719a4e37f06fe3353cc7a415fce0c75cc1031655095457565a57a4a9aaf
+- 04a-剧组Skill-V1.0.0.md: 3d33059e8bc721fbce16252e66ed3592f142e5a1c7ac10130f18d56f4d4755ae
+- 04b-导演Skill-V1.0.0.md: 03e828dbd1626b72ad02dee0d80b75e0fe05da2242bccf0e89ad327034d53d2d
+- director-skill/SKILL.md: 03e828dbd1626b72ad02dee0d80b75e0fe05da2242bccf0e89ad327034d53d2d
 
 ## 全部文件
 - 01-R06.2定向修复说明.md

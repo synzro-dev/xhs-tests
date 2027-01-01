@@ -4,7 +4,7 @@
 ## A. Install into project
 
 1. Back up the current project or create a Git branch.
-2. Copy `cinematic-director/` to `.agents/skills/cinematic-director/`.
+2. 将 director-skill/ 内部全部内容复制到 .agents/skills/cinematic-director/（导演 Skill）。
 3. Do not modify `.agents/skills/<existing-drama-skill>/`.
 4. Confirm Muse Code's skill discovery path. If `.agents/skills/` is not configured in the current Muse build, use its configured project-local skill path; do not guess a global path.
 5. Start a new Muse session or refresh its skill index.
