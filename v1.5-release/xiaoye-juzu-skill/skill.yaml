@@ -1,0 +1,5 @@
+name: xiaoye-juzu-skill
+title: 小也剧组skill
+description: 大模型拟人化剧组短剧（《今晚必须交片》）全流程：Kimi编剧GLM统筹Gemini审片WorkBuddy评审、人物图与三视图角色卡、完整资料包、H3六段式提示词、开机验收卡与防崩规则。
+category: Creation
+include_in_prompt: false
