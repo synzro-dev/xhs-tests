@@ -1,4 +1,4 @@
-8a4193cec18e1c2ae007ea7e3d32858e3f6c27fe9cff077ca4bbc710cfe622ba  ./README_迁移包说明.md
+9fbfcb61182b12dc000694547f36ff69318a88631cdec94052b490e703962bf6  ./README_迁移包说明.md
 dc2e5ea7ffd5e5a5ccfe07a4bfa6ed8796880ec8d6d38753d7e4f84ebf3dc21d  ./check_integrity.py
 8052544be8fb84d4dedfedae5d097fe4b9cfc1e9cdabd92aa825a023f118ea98  ./docs/00_V15交付报告.md
 e9741225f6c1f5635b61545b4c6c713abff3b63ee7b428eaa0e5c248af38d630  ./docs/01_安装与配置指南.md
@@ -6,6 +6,7 @@ e9741225f6c1f5635b61545b4c6c713abff3b63ee7b428eaa0e5c248af38d630  ./docs/01_安�
 127a82f494e74544ba86a7ab563a5de9ad1c321b81b4941705d653ce4885ffec  ./docs/03_迁移验收任务书.md
 79758d3f36a5dde8299703533654d746f6d7fc3ee20caa76df48144c2d251a75  ./docs/04_故障排查.md
 07b4e0dfd898e74015230f449e54d87b675c5ca5522a0a42cb38fd3750c68583  ./docs/validation-final-review.md
+35e23775c4fcaddebecaf1804218e6cee3337169e41497b855e638b4105684d8  ./rollback-v1.0/MANIFEST_SHA256.txt
 f80390551d0106c0312d166a2d4a9ec73249953f15fa851ea65716c9be646164  ./rollback-v1.0/ROLLBACK.md
 71db5b41fbcb9b4d0654dc22298b19b021961dd41f72056ddcb50b1e84956cfb  ./rollback-v1.0/cinematic-director/CHANGELOG.md
 c2cf742694476348815fc8ae6aaf4bc2e78324dcdd8d8696f2576baf900e2aaf  ./rollback-v1.0/cinematic-director/INTEGRATION_WITH_PARENT_SKILL.md
@@ -144,3 +145,4 @@ cbbd052694ac48afda31d7ee9f98db633c66d363ab7f171f28bc0bc7d8c18b02  ./skills/xiaoy
 b5ed61d68021efbf77ac3934d91f4102cefeb6a1653523643ec4e8716817e1b3  ./skills/xiaoye-juzu-skill/references/interaction-protocol-v15.md
 537c1b3b5f8f84e9a2acb02fa4f0ade2a48f334ea41fb8de985970f9a919e523  ./skills/xiaoye-juzu-skill/references/writer-method-v15.md
 6542cd51862447706ee2f34401f31af92a76e3ed21184d0a8b26e2936e312e17  ./skills/xiaoye-juzu-skill/skill.yaml
+3ae2fdc877a605d97621b125132787dd825c701f6816f2b691a8bd764e479ecb  ./workstation/部署清单与协议.md

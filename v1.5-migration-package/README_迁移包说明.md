@@ -7,6 +7,7 @@
 - skills/xiaoye-juzu-skill/ 编剧/剧组Skill完整（含references/skill.yaml）
 - rollback-v1.0/ V1.0完整基线+ROLLBACK.md+SHA清单
 - docs/ 安装配置验证排障/能力边界/验收任务书/V1.5交付报告
+- workstation/部署清单与协议.md 工作站硬件/软件模型/远程连接/显存铁律/验收步骤（脱敏，无IP/账号/密钥）
 - MANIFEST_SHA256.txt 全包校验；check_integrity.py 依赖完整性检查
 ## 发现/加载/调用
 将 skills/ 两目录复制到新账号 custom-skills 目录（Muse: ~/workspace/custom-skills/），保持目录名 cinematic-director 与 xiaoye-juzu-skill 不变；新会话中按任务描述自动匹配加载，或显式点名调用。剧组=总制片/编剧调度，导演=创作中枢；剧组锁稿后交导演做分镜，导演不改锁稿台词，联动带台词原文+VOICE_LOCK。
