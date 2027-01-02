@@ -1,0 +1,374 @@
+{
+  "registry": {
+    "roles": [
+      {
+        "role_id": "director",
+        "role_name": "导演",
+        "responsibility_boundary": "导演职责边界",
+        "requirement": "REQUIRED",
+        "trigger_condition": "G0批准后",
+        "executor_identity": "agent-director",
+        "executed_version": "test-v1",
+        "call_evidence_ref": "call_log",
+        "output_evidence_ref": "outputs",
+        "acceptance_owner": "producer_approval"
+      },
+      {
+        "role_id": "external_review",
+        "role_name": "外部评审",
+        "responsibility_boundary": "外部评审职责边界",
+        "requirement": "OPTIONAL",
+        "trigger_condition": "按需",
+        "executor_identity": "agent-external_review",
+        "executed_version": "test-v1",
+        "call_evidence_ref": "call_log",
+        "output_evidence_ref": "outputs",
+        "acceptance_owner": "producer_approval"
+      }
+    ]
+  },
+  "call_log": [
+    {
+      "seq": 1,
+      "event": "CALL_DISPATCHED",
+      "role_id": "director",
+      "evidence_level": "MODEL_EXECUTED",
+      "identity": "agent-director-1",
+      "timestamp": "2027-01-02T12:00:00+08:00",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "requirement": "REQUIRED",
+      "executed_version": "cinematic-director@test",
+      "evidence_ref": "calls/PRJ1-EP06-director-SCENE_PACKAGE-0001.result.json",
+      "entry_hash": "b077be74c36906d5eace110a8a28e597df66b1ec3bd24f18ba82ae3f19cde478"
+    },
+    {
+      "seq": 2,
+      "event": "NOT_CALLED_OPTIONAL",
+      "role_id": "external_review",
+      "evidence_level": "NOT_CALLED",
+      "identity": "producer_orchestrator",
+      "timestamp": "2027-01-02T12:00:00+08:00",
+      "prev_hash": "b077be74c36906d5eace110a8a28e597df66b1ec3bd24f18ba82ae3f19cde478",
+      "requirement": "OPTIONAL",
+      "reason": "本集未发起外部评审",
+      "entry_hash": "d1f64d08de11b6b2c937ca9f05f5ecc69c6cc44cb2f6b30b49396820f17c6b7b"
+    }
+  ],
+  "envelope": {
+    "protocol": "SSCP/0.2.0-proposed",
+    "call_id": "PRJ1-EP06-director-SCENE_PACKAGE-0001",
+    "idempotency_key": "idem-0001",
+    "project_id": "PRJ1",
+    "episode_id": "EP06",
+    "scene_ids": [
+      "S01"
+    ],
+    "shot_ids": [
+      "S01"
+    ],
+    "caller": {
+      "role_id": "producer_orchestrator",
+      "identity": "agent-producer"
+    },
+    "callee": {
+      "role_id": "director",
+      "identity": "agent-director-1",
+      "skill": "cinematic-director",
+      "executed_version": "test-v1"
+    },
+    "mode": "SCENE_PACKAGE",
+    "gate_context": {
+      "from_gate": "G0",
+      "to_gate": "G1",
+      "gate_node": "G1-A"
+    },
+    "input_freeze": [
+      {
+        "kind": "locked_script",
+        "path": "EP06-script-v3.md",
+        "version": "v3",
+        "sha256": "5e7349723235f419df6d9c0a5e7f00e796f6c5be734e4056b2787771166289ea"
+      }
+    ],
+    "frozen_dialogue_sha256": "daf619de5d000ddcc024ee9d9be0c3e4ae1ffc765558601387b3f5bac2146b0b",
+    "no_dialogue": false,
+    "dialogue_block": [
+      {
+        "dialogue_id": "D-S01-01",
+        "shot_id": "S01",
+        "speaker_asset_id": "CHAR-A",
+        "text_verbatim": "我们走吧，天快黑了。",
+        "channel": "SYNC",
+        "voice_lock_ref": "VOICE-CHAR-A@v2",
+        "est_duration_s": 2.4
+      }
+    ],
+    "voice_lock_block": [
+      {
+        "voice_lock_ref": "VOICE-CHAR-A@v2",
+        "asset_id": "CHAR-A",
+        "descriptor_verbatim": "VOICE_LOCK_CHAR_A_v2",
+        "sha256": "e23e9d6113f20b847c6bc025bc37e51ae99dcf42d26e806353dd4438ce469769"
+      }
+    ],
+    "constraints": {
+      "aspect_ratio": [
+        9,
+        16
+      ],
+      "adapter": "H3",
+      "forbidden_changes": [
+        "locked_dialogue"
+      ]
+    },
+    "expected_outputs": [
+      "D01",
+      "D02"
+    ],
+    "created_at": "2027-01-02T12:00:00+08:00",
+    "created_by": "agent-producer"
+  },
+  "output": {
+    "protocol": "SSCP/0.2.0-proposed",
+    "call_id": "PRJ1-EP06-director-SCENE_PACKAGE-0001",
+    "status": "REVIEW",
+    "input_freeze_echo": [
+      {
+        "kind": "locked_script",
+        "sha256": "5e7349723235f419df6d9c0a5e7f00e796f6c5be734e4056b2787771166289ea"
+      }
+    ],
+    "outputs": [
+      {
+        "doc_id": "D01",
+        "path": "EP06-D01.md",
+        "version": "v1",
+        "sha256": "149b2675984bb24393ebab85cc358e62c20b6457aad61a3ace39aa87738e0dc5"
+      },
+      {
+        "doc_id": "D02",
+        "path": "EP06-D02.md",
+        "version": "v1",
+        "sha256": "ab407769c9c5e2d6ec2d8ff247f6251f001ef5e9adbab5630a0c6745171c5ce6"
+      }
+    ],
+    "producer_approval_required": true,
+    "completed_at": "2027-01-02T12:30:00+08:00",
+    "executor": {
+      "role_id": "director",
+      "identity": "agent-director-1",
+      "kind": "skill"
+    }
+  },
+  "continuity": {
+    "props": [
+      {
+        "prop_id": "PROP-UMBRELLA",
+        "initial_holder": "CHAR-A",
+        "initial_hand": "RIGHT",
+        "initial_position": "CHAR-A 身侧",
+        "final_disposition": "CHAR-B 带走",
+        "shots": [
+          {
+            "shot_id": "S01",
+            "holder": "CHAR-A",
+            "hand": "RIGHT"
+          },
+          {
+            "shot_id": "S02",
+            "holder": "CHAR-B",
+            "hand": "LEFT"
+          }
+        ],
+        "transfers": [
+          {
+            "from_holder": "CHAR-A",
+            "to_holder": "CHAR-B",
+            "from_hand": "RIGHT",
+            "to_hand": "LEFT",
+            "at_shot_id": "S02"
+          }
+        ]
+      }
+    ],
+    "hand_actions": [
+      {
+        "action_id": "HA-01",
+        "shot_id": "S02",
+        "character": "CHAR-B",
+        "prop_id": "PROP-UMBRELLA",
+        "hand_before": "NONE",
+        "hand_during": "LEFT",
+        "hand_after": "LEFT",
+        "transfer_event_ref": "PROP-UMBRELLA@S02"
+      }
+    ],
+    "time_triggers": [
+      {
+        "event_id": "EV-01",
+        "shot_id": "S01",
+        "primary_trigger_type": "ACTION_STATE",
+        "trigger_action_condition": "CHAR-A 转身后"
+      }
+    ]
+  },
+  "review_records": [
+    {
+      "review_id": "REV-01",
+      "subject": "EP06-D01.md",
+      "subject_sha256": "149b2675984bb24393ebab85cc358e62c20b6457aad61a3ace39aa87738e0dc5",
+      "producer_identity": "agent-director-1",
+      "reviewer_identity": "agent-reviewer-1",
+      "rule_version": "SSCP/0.2.0-proposed",
+      "checks": [
+        {
+          "name": "dialogue_verbatim",
+          "result": "PASS"
+        }
+      ],
+      "defect_return_basis": null,
+      "reviewed_at": "2027-01-02T13:00:00+08:00",
+      "final_status": "ACCEPTED"
+    }
+  ],
+  "writes": [
+    {
+      "path": "EP06-D01.md",
+      "writer_identity": "agent-director-1",
+      "writer_role_id": "director"
+    }
+  ],
+  "gate": {
+    "from_gate": "G0",
+    "advance_to": "G1",
+    "approvals": [
+      {
+        "gate": "G0",
+        "approved": true,
+        "approver_role": "producer_approval",
+        "subject_sha256": "5e7349723235f419df6d9c0a5e7f00e796f6c5be734e4056b2787771166289ea"
+      }
+    ]
+  },
+  "change": {
+    "change_id": "CHG-01",
+    "changed_type": "DIALOGUE",
+    "hit_keys": {
+      "scene_ids": [
+        "S01"
+      ],
+      "shot_ids": [
+        "S01"
+      ],
+      "dialogue_ids": [
+        "D-S01-01"
+      ]
+    },
+    "declared_invalidated": [
+      {
+        "object_type": "DIALOGUE",
+        "impact": "MUST_REPRODUCE",
+        "scene_ids": [
+          "S01"
+        ],
+        "shot_ids": [
+          "S01"
+        ],
+        "dialogue_ids": [
+          "D-S01-01"
+        ]
+      },
+      {
+        "object_type": "DIRECTOR_DESIGN_D01_D03",
+        "impact": "REVIEW_ONLY",
+        "scene_ids": [
+          "S01"
+        ],
+        "shot_ids": [
+          "S01"
+        ],
+        "dialogue_ids": [
+          "D-S01-01"
+        ]
+      },
+      {
+        "object_type": "STORYBOARD_D04_D06",
+        "impact": "REVIEW_ONLY",
+        "scene_ids": [
+          "S01"
+        ],
+        "shot_ids": [
+          "S01"
+        ],
+        "dialogue_ids": [
+          "D-S01-01"
+        ]
+      },
+      {
+        "object_type": "KEYFRAME_D07",
+        "impact": "REVIEW_ONLY",
+        "scene_ids": [
+          "S01"
+        ],
+        "shot_ids": [
+          "S01"
+        ],
+        "dialogue_ids": [
+          "D-S01-01"
+        ]
+      },
+      {
+        "object_type": "PROMPT_D08",
+        "impact": "MUST_REPRODUCE",
+        "scene_ids": [
+          "S01"
+        ],
+        "shot_ids": [
+          "S01"
+        ],
+        "dialogue_ids": [
+          "D-S01-01"
+        ]
+      },
+      {
+        "object_type": "GENERATED_MEDIA",
+        "impact": "MUST_REPRODUCE",
+        "scene_ids": [
+          "S01"
+        ],
+        "shot_ids": [
+          "S01"
+        ],
+        "dialogue_ids": [
+          "D-S01-01"
+        ]
+      },
+      {
+        "object_type": "EDIT_FILM",
+        "impact": "MUST_REPRODUCE",
+        "scene_ids": [
+          "S01"
+        ],
+        "shot_ids": [
+          "S01"
+        ],
+        "dialogue_ids": [
+          "D-S01-01"
+        ]
+      },
+      {
+        "object_type": "RELEASE_PACKAGE",
+        "impact": "REVIEW_ONLY",
+        "scene_ids": [
+          "S01"
+        ],
+        "shot_ids": [
+          "S01"
+        ],
+        "dialogue_ids": [
+          "D-S01-01"
+        ]
+      }
+    ]
+  }
+}

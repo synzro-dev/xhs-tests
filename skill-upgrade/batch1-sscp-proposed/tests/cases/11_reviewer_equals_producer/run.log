@@ -1,0 +1,15 @@
+$ python3 checker/sscp_check.py --package tests/cases/11_reviewer_equals_producer/input.json --json
+exit_code=2
+{
+  "verdict": "BLOCK",
+  "blocks": [
+    {
+      "code": "REVIEW_NOT_INDEPENDENT",
+      "detail": "复核记录 REV-01 复核者=生产者（agent-director-1），不算独立复核"
+    }
+  ],
+  "notes": [
+    "OPTIONAL external_review 未调用已登记，不阻塞"
+  ],
+  "invalidation_scope": null
+}

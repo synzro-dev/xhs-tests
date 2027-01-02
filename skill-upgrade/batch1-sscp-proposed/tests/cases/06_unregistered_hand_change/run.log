@@ -1,0 +1,15 @@
+$ python3 checker/sscp_check.py --package tests/cases/06_unregistered_hand_change/input.json --json
+exit_code=2
+{
+  "verdict": "BLOCK",
+  "blocks": [
+    {
+      "code": "UNREGISTERED_HAND_CHANGE",
+      "detail": "道具 PROP-UMBRELLA 镜 S01->S02 持有/手别 CHAR-A/RIGHT->CHAR-B/LEFT 无转交事件登记"
+    }
+  ],
+  "notes": [
+    "OPTIONAL external_review 未调用已登记，不阻塞"
+  ],
+  "invalidation_scope": null
+}

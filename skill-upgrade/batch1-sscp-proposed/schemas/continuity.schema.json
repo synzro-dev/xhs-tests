@@ -1,0 +1,241 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SSCP Continuity (PROPOSED v0.2.0)",
+  "type": "object",
+  "description": "G0建初始基线（initial_*），G1补逐镜shots；不要求G0臆造调度。时间触发主类型唯一，禁秒数与动作条件混写。",
+  "properties": {
+    "props": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "prop_id",
+          "initial_holder",
+          "initial_hand",
+          "initial_position",
+          "shots",
+          "transfers",
+          "final_disposition"
+        ],
+        "properties": {
+          "prop_id": {
+            "type": "string"
+          },
+          "initial_holder": {
+            "type": "string"
+          },
+          "initial_hand": {
+            "enum": [
+              "LEFT",
+              "RIGHT",
+              "BOTH",
+              "NONE"
+            ]
+          },
+          "initial_position": {
+            "type": "string"
+          },
+          "shots": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "shot_id",
+                "holder",
+                "hand"
+              ],
+              "properties": {
+                "shot_id": {
+                  "type": "string"
+                },
+                "holder": {
+                  "type": "string"
+                },
+                "hand": {
+                  "enum": [
+                    "LEFT",
+                    "RIGHT",
+                    "BOTH",
+                    "NONE"
+                  ]
+                },
+                "position": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "transfers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "from_holder",
+                "to_holder",
+                "from_hand",
+                "to_hand",
+                "at_shot_id"
+              ],
+              "properties": {
+                "from_holder": {
+                  "type": "string"
+                },
+                "to_holder": {
+                  "type": "string"
+                },
+                "from_hand": {
+                  "enum": [
+                    "LEFT",
+                    "RIGHT",
+                    "BOTH",
+                    "NONE"
+                  ]
+                },
+                "to_hand": {
+                  "enum": [
+                    "LEFT",
+                    "RIGHT",
+                    "BOTH",
+                    "NONE"
+                  ]
+                },
+                "at_shot_id": {
+                  "type": "string"
+                },
+                "timing": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "final_disposition": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "hand_actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "action_id",
+          "shot_id",
+          "character",
+          "hand_before",
+          "hand_during",
+          "hand_after"
+        ],
+        "description": "双手动作前中后对账；三态手别/持有变化须有对应转交/拿放事件",
+        "properties": {
+          "action_id": {
+            "type": "string"
+          },
+          "shot_id": {
+            "type": "string"
+          },
+          "character": {
+            "type": "string"
+          },
+          "prop_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "hand_before": {
+            "enum": [
+              "LEFT",
+              "RIGHT",
+              "BOTH",
+              "NONE"
+            ]
+          },
+          "hand_during": {
+            "enum": [
+              "LEFT",
+              "RIGHT",
+              "BOTH",
+              "NONE"
+            ]
+          },
+          "hand_after": {
+            "enum": [
+              "LEFT",
+              "RIGHT",
+              "BOTH",
+              "NONE"
+            ]
+          },
+          "transfer_event_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "time_triggers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "event_id",
+          "primary_trigger_type"
+        ],
+        "properties": {
+          "event_id": {
+            "type": "string"
+          },
+          "shot_id": {
+            "type": "string"
+          },
+          "primary_trigger_type": {
+            "enum": [
+              "ABSOLUTE_TIME",
+              "EVENT_COUNT",
+              "ACTION_STATE",
+              "EXTERNAL_SIGNAL"
+            ]
+          },
+          "trigger_seconds": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "仅ABSOLUTE_TIME主触发可填"
+          },
+          "trigger_event_count": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "仅EVENT_COUNT主触发可填"
+          },
+          "trigger_action_condition": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "仅ACTION_STATE主触发可填"
+          },
+          "trigger_external_signal": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "仅EXTERNAL_SIGNAL主触发可填"
+          },
+          "secondary_constraint": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "次要约束须注明从属，不得与主触发并列矛盾"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SSCP Call Log Entry (PROPOSED v0.2.0)",
+  "type": "object",
+  "description": "append-only哈希链：entry_hash=SHA256(prev_hash+规范化行内容JSON)。证据四级SKILL_READ/SKILL_INVOKED/MODEL_EXECUTED/RESULT_ACCEPTED严格区分，读文档≠调用。",
+  "required": [
+    "seq",
+    "event",
+    "role_id",
+    "evidence_level",
+    "identity",
+    "timestamp",
+    "prev_hash",
+    "entry_hash"
+  ],
+  "properties": {
+    "seq": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "event": {
+      "enum": [
+        "CALL_CREATED",
+        "CALL_DISPATCHED",
+        "CALL_RETURNED",
+        "CALL_VERIFIED",
+        "CALL_FAILED",
+        "NOT_CALLED_OPTIONAL",
+        "NOT_CALLED_REQUIRED"
+      ]
+    },
+    "call_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "role_id": {
+      "type": "string"
+    },
+    "requirement": {
+      "enum": [
+        "REQUIRED",
+        "OPTIONAL"
+      ]
+    },
+    "evidence_level": {
+      "enum": [
+        "SKILL_READ",
+        "SKILL_INVOKED",
+        "MODEL_EXECUTED",
+        "RESULT_ACCEPTED",
+        "NOT_CALLED"
+      ]
+    },
+    "identity": {
+      "type": "string",
+      "description": "实际执行者标识（模型或Agent）；同一Agent分饰多角如实登记同一identity"
+    },
+    "executed_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "调用/输出证据引用；MODEL_EXECUTED必须有真实证据引用"
+    },
+    "reason": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "NOT_CALLED_OPTIONAL时必填原因"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "prev_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "entry_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}

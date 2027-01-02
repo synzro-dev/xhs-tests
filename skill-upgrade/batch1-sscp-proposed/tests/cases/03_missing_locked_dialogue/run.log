@@ -1,0 +1,15 @@
+$ python3 checker/sscp_check.py --package tests/cases/03_missing_locked_dialogue/input.json --json
+exit_code=2
+{
+  "verdict": "BLOCK",
+  "blocks": [
+    {
+      "code": "DIALOGUE_MISSING",
+      "detail": "缺锁定台词原文且未显式 no_dialogue，禁止发送"
+    }
+  ],
+  "notes": [
+    "OPTIONAL external_review 未调用已登记，不阻塞"
+  ],
+  "invalidation_scope": null
+}

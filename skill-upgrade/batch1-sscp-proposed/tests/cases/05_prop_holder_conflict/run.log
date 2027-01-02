@@ -1,0 +1,15 @@
+$ python3 checker/sscp_check.py --package tests/cases/05_prop_holder_conflict/input.json --json
+exit_code=2
+{
+  "verdict": "BLOCK",
+  "blocks": [
+    {
+      "code": "PROP_HOLDER_CONFLICT",
+      "detail": "道具 PROP-UMBRELLA 在镜 S01 同镜多个持有者 ['CHAR-A', 'CHAR-B']"
+    }
+  ],
+  "notes": [
+    "OPTIONAL external_review 未调用已登记，不阻塞"
+  ],
+  "invalidation_scope": null
+}

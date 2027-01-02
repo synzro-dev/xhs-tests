@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SSCP Review Record (PROPOSED v0.2.0)",
+  "type": "object",
+  "description": "独立复核门：producer_identity≠reviewer_identity（机检）。",
+  "required": [
+    "review_id",
+    "subject",
+    "subject_sha256",
+    "producer_identity",
+    "reviewer_identity",
+    "rule_version",
+    "checks",
+    "reviewed_at",
+    "final_status"
+  ],
+  "properties": {
+    "review_id": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "string",
+      "description": "被复核对象（文件/返回包/Gate）"
+    },
+    "subject_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "producer_identity": {
+      "type": "string"
+    },
+    "reviewer_identity": {
+      "type": "string"
+    },
+    "rule_version": {
+      "type": "string",
+      "description": "复核所用规则/协议版本"
+    },
+    "checks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "result"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "result": {
+            "enum": [
+              "PASS",
+              "FAIL"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "defect_return_basis": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "缺陷退回依据；final_status为REVISION/REJECTED时必填"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "final_status": {
+      "enum": [
+        "ACCEPTED",
+        "REVISION",
+        "REJECTED",
+        "PENDING"
+      ]
+    }
+  }
+}

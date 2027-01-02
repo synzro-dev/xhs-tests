@@ -1,0 +1,5 @@
+name: xiaoye-juzu-skill
+title: 小也剧组skill
+description: 通用短剧生产剧组Skill（CORE）：剧本锁定、资产管理、镜头生产、质量控制、审批与版本治理，跨题材跨项目；特定题材/班底/风格/工具在PROJECT PROFILE定义，模型专属编译在MODEL ADAPTER（当前默认H3）。
+category: Creation
+include_in_prompt: false
