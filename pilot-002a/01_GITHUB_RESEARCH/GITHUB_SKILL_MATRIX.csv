@@ -1,0 +1,26 @@
+候选能力,来源项目,来源文件,我们已有/部分/没有,实际差距,建议
+统一请求/结果信封+lineage+handoff,film-production-skills,docs/contract.md+schemas/common/,没有,外部调用无机器可校验交接契约(NOT_CALLED根源),提案
+四态状态机+partial续跑retry_ids,film-production-skills,docs/contract.md,部分,部分完成靠人工判断无续跑语义,提案
+capability profile+mismatch报告,film-production-skills,skills/compile-generation-prompts/,部分,换模型能力核对靠经验有静默降格风险,提案
+执行幂等/重试分类/成本硬上限,film-production-skills,skills/execute-media-generation/,没有,去重续跑成本封顶靠人工,提案
+资产coverage五分类+锚点变化项互斥,film-production-skills,skills/design-production-assets/,部分,资产缺失歧义未用无系统盘点,借鉴
+take四态+gap显式,film-production-skills,skills/review-and-assemble/,部分,选片决定靠记忆,借鉴
+七Skill拆分本身,film-production-skills,全仓,已有双Skill定型,拆分打碎四层架构,不吸收
+关键帧硬门+验收清单+approval log,DirectorSKILL,references/production-workflow.md+image-model-adapters.md,没有,锚图无验收门(PILOT-001实证),提案
+身份串契约(landmark强制逐字冻结),DirectorSKILL,references/continuity-bible.md,部分,第三人身份区分弱,提案
+难度六维评分+运动预算,DirectorSKILL,references/production-workflow.md,部分,生成前无量化预判,提案
+ASL节奏数学+handles预算+硬切协议,DirectorSKILL,references/editing-and-assembly.md,部分,剪辑节奏无可算预算,提案
+blocking站位型库+三人轴线,DirectorSKILL,references/blocking-and-staging.md,部分,三人轴线空白,提案
+双人打光+光比量化,DirectorSKILL,references/lighting-and-color.md,部分,双人同框打光无专门段,借鉴
+五层声轨+声床+说话人标注,DirectorSKILL,references/sound-and-dialogue.md,部分,多人对白标注未成文,借鉴
+失败成本梯+三振规则,DirectorSKILL,references/failure-modes.md,部分,修复决策纪律未成文,借鉴
+44导演风格库,DirectorSKILL,references/director_styles/,没有,成本高与参考片路线重叠,不吸收
+Color Script逐beat色彩弧线,cinema-skills,skills/color-script/,没有,只有色彩锁无弧线表,提案
+Cut List时长数学+trim砍单,cinema-skills,skills/cut-list/,部分,压时长无对账(EP04/05/06痛点),提案
+Export分平台参数+top3 risks,cinema-skills,skills/export-checklist/,部分,G4无平台参数表,借鉴
+Shot List/Scene Breakdown,cinema-skills,skills/shot-list/,已有D04/D05覆盖,仅缺must-get优先级字段,借鉴小字段
+调用台账append-only双行索引,orchestrate,orchestrate SKILL+scripts,没有,NOT_CALLED只能事后复盘不能门禁拦截,提案
+一页model-guidance选型表,orchestrate,default-model-guidance,部分,岗位表散文注记无选型表,提案
+评审fan-out风险分级+tiebreak+停机,orchestrate,reviewing,部分,多模型分歧无裁决协议,提案
+CLI harness路由,orchestrate,run-agent,与Ark/Gemini/人工通道不匹配,Codex未授权默认unrestricted反fail-closed,不吸收
+许可证,四项目,LICENSE,均为MIT,逐字摘录须保留版权声明方法借鉴无负担,合规
