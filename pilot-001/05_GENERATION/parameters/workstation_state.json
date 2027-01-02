@@ -1,0 +1,507 @@
+{
+  "videos": {
+    "A1-S2": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": "",
+        "logs": [
+          "[01:21:58] 开始批量生成，共 1 个镜头（模式 参考图 R2V）",
+          "[01:21:58]    已挂视频 LoRA[1]：minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors（强度 1.0）",
+          "[01:21:58]    视频 LoRA 共 1 个，末端模型：['1lora', 0]",
+          "[01:21:58] [1/1] pilot001-A1-S2 — 提交（种子 20270102）",
+          "[01:22:58]    任务运行中 60 秒...",
+          "[01:23:58]    任务运行中 120 秒...",
+          "[01:24:58]    任务运行中 181 秒...",
+          "[01:25:58]    任务运行中 241 秒...",
+          "[01:26:59]    任务运行中 301 秒...",
+          "[01:27:15] [1/1] pilot001-A1-S2 — ✓ 完成",
+          "[01:27:15] 批量生成结束"
+        ],
+        "results": [
+          {
+            "name": "pilot001-A1-S2",
+            "video": "",
+            "ok": true
+          }
+        ],
+        "final_video": ""
+      },
+      "elapsed": 320.4,
+      "video_name": "STUDIO_shot01_20270102_012158_00001_.mp4",
+      "video_path": "C:\\tela\\pilot001\\pilot001-A1-S2.mp4",
+      "bytes": 2243558
+    },
+    "A2-S2": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": "",
+        "logs": [
+          "[01:36:19] 开始批量生成，共 1 个镜头（模式 参考图 R2V）",
+          "[01:36:19]    已挂视频 LoRA[1]：minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors（强度 1.0）",
+          "[01:36:19]    视频 LoRA 共 1 个，末端模型：['1lora', 0]",
+          "[01:36:19] [1/1] pilot001-A2-S2 — 提交（种子 20270102）",
+          "[01:37:19]    任务运行中 60 秒...",
+          "[01:38:20]    任务运行中 120 秒...",
+          "[01:39:20]    任务运行中 181 秒...",
+          "[01:40:20]    任务运行中 241 秒...",
+          "[01:41:20]    任务运行中 301 秒...",
+          "[01:41:36] [1/1] pilot001-A2-S2 — ✓ 完成",
+          "[01:41:36] 批量生成结束"
+        ],
+        "results": [
+          {
+            "name": "pilot001-A2-S2",
+            "video": "",
+            "ok": true
+          }
+        ],
+        "final_video": ""
+      },
+      "elapsed": 320.4,
+      "video_name": "STUDIO_shot01_20270102_013619_00001_.mp4",
+      "video_path": "C:\\tela\\pilot001\\pilot001-A2-S2.mp4",
+      "bytes": 2113211
+    },
+    "A2-S4": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": "",
+        "logs": [
+          "[01:41:40] 开始批量生成，共 1 个镜头（模式 参考图 R2V）",
+          "[01:41:40]    已挂视频 LoRA[1]：minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors（强度 1.0）",
+          "[01:41:40]    视频 LoRA 共 1 个，末端模型：['1lora', 0]",
+          "[01:41:40] [1/1] pilot001-A2-S4 — 提交（种子 20270102）",
+          "[01:42:40]    任务运行中 60 秒...",
+          "[01:43:40]    任务运行中 120 秒...",
+          "[01:44:40]    任务运行中 181 秒...",
+          "[01:45:40]    任务运行中 241 秒...",
+          "[01:46:41]    任务运行中 301 秒...",
+          "[01:46:49] [1/1] pilot001-A2-S4 — ✓ 完成",
+          "[01:46:49] 批量生成结束"
+        ],
+        "results": [
+          {
+            "name": "pilot001-A2-S4",
+            "video": "",
+            "ok": true
+          }
+        ],
+        "final_video": ""
+      },
+      "elapsed": 320.3,
+      "video_name": "STUDIO_shot01_20270102_014140_00001_.mp4",
+      "video_path": "C:\\tela\\pilot001\\pilot001-A2-S4.mp4",
+      "bytes": 1454373
+    },
+    "B1-S1": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": "",
+        "logs": [
+          "[01:47:20] 开始批量生成，共 1 个镜头（模式 参考图 R2V）",
+          "[01:47:20]    已挂视频 LoRA[1]：minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors（强度 1.0）",
+          "[01:47:20]    视频 LoRA 共 1 个，末端模型：['1lora', 0]",
+          "[01:47:20] [1/1] pilot001-B1-S1 — 提交（种子 20270102）",
+          "[01:48:20]    任务运行中 60 秒...",
+          "[01:49:20]    任务运行中 120 秒...",
+          "[01:50:21]    任务运行中 181 秒...",
+          "[01:51:21]    任务运行中 241 秒...",
+          "[01:52:21]    任务运行中 301 秒...",
+          "[01:52:37] [1/1] pilot001-B1-S1 — ✓ 完成",
+          "[01:52:37] 批量生成结束"
+        ],
+        "results": [
+          {
+            "name": "pilot001-B1-S1",
+            "video": "",
+            "ok": true
+          }
+        ],
+        "final_video": ""
+      },
+      "elapsed": 320.4,
+      "video_name": "STUDIO_shot01_20270102_014720_00001_.mp4",
+      "video_path": "C:\\tela\\pilot001\\pilot001-B1-S1.mp4",
+      "bytes": 884043
+    },
+    "B1-S5": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": "",
+        "logs": [
+          "[01:52:40] 开始批量生成，共 1 个镜头（模式 参考图 R2V）",
+          "[01:52:40]    已挂视频 LoRA[1]：minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors（强度 1.0）",
+          "[01:52:40]    视频 LoRA 共 1 个，末端模型：['1lora', 0]",
+          "[01:52:40] [1/1] pilot001-B1-S5 — 提交（种子 20270102）",
+          "[01:53:41]    任务运行中 60 秒...",
+          "[01:54:41]    任务运行中 120 秒...",
+          "[01:55:41]    任务运行中 181 秒...",
+          "[01:56:41]    任务运行中 241 秒...",
+          "[01:57:41]    任务运行中 301 秒...",
+          "[01:57:49] [1/1] pilot001-B1-S5 — ✓ 完成",
+          "[01:57:49] 批量生成结束"
+        ],
+        "results": [
+          {
+            "name": "pilot001-B1-S5",
+            "video": "",
+            "ok": true
+          }
+        ],
+        "final_video": ""
+      },
+      "elapsed": 320.4,
+      "video_name": "STUDIO_shot01_20270102_015240_00001_.mp4",
+      "video_path": "C:\\tela\\pilot001\\pilot001-B1-S5.mp4",
+      "bytes": 957475
+    },
+    "B2-S1": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": "",
+        "logs": [
+          "[01:58:21] 开始批量生成，共 1 个镜头（模式 参考图 R2V）",
+          "[01:58:21]    已挂视频 LoRA[1]：minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors（强度 1.0）",
+          "[01:58:21]    视频 LoRA 共 1 个，末端模型：['1lora', 0]",
+          "[01:58:21] [1/1] pilot001-B2-S1 — 提交（种子 20270102）",
+          "[01:59:21]    任务运行中 60 秒...",
+          "[02:00:21]    任务运行中 120 秒...",
+          "[02:01:21]    任务运行中 181 秒...",
+          "[02:02:22]    任务运行中 241 秒...",
+          "[02:03:22]    任务运行中 301 秒...",
+          "[02:03:38] [1/1] pilot001-B2-S1 — ✓ 完成",
+          "[02:03:38] 批量生成结束"
+        ],
+        "results": [
+          {
+            "name": "pilot001-B2-S1",
+            "video": "",
+            "ok": true
+          }
+        ],
+        "final_video": ""
+      },
+      "elapsed": 320.4,
+      "video_name": "STUDIO_shot01_20270102_015821_00001_.mp4",
+      "video_path": "C:\\tela\\pilot001\\pilot001-B2-S1.mp4",
+      "bytes": 1299154
+    },
+    "B2-S4": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": "",
+        "logs": [
+          "[02:03:41] 开始批量生成，共 1 个镜头（模式 参考图 R2V）",
+          "[02:03:41]    已挂视频 LoRA[1]：minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors（强度 1.0）",
+          "[02:03:41]    视频 LoRA 共 1 个，末端模型：['1lora', 0]",
+          "[02:03:41] [1/1] pilot001-B2-S4 — 提交（种子 20270102）",
+          "[02:04:41]    任务运行中 60 秒...",
+          "[02:05:42]    任务运行中 120 秒...",
+          "[02:06:42]    任务运行中 181 秒...",
+          "[02:07:42]    任务运行中 241 秒...",
+          "[02:08:42]    任务运行中 301 秒...",
+          "[02:08:50] [1/1] pilot001-B2-S4 — ✓ 完成",
+          "[02:08:50] 批量生成结束"
+        ],
+        "results": [
+          {
+            "name": "pilot001-B2-S4",
+            "video": "",
+            "ok": true
+          }
+        ],
+        "final_video": ""
+      },
+      "elapsed": 320.4,
+      "video_name": "STUDIO_shot01_20270102_020341_00001_.mp4",
+      "video_path": "C:\\tela\\pilot001\\pilot001-B2-S4.mp4",
+      "bytes": 895659
+    },
+    "C1-S4": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": "",
+        "logs": [
+          "[02:09:22] 开始批量生成，共 1 个镜头（模式 参考图 R2V）",
+          "[02:09:22]    已挂视频 LoRA[1]：minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors（强度 1.0）",
+          "[02:09:22]    视频 LoRA 共 1 个，末端模型：['1lora', 0]",
+          "[02:09:22] [1/1] pilot001-C1-S4 — 提交（种子 20270102）",
+          "[02:10:22]    任务运行中 60 秒...",
+          "[02:11:22]    任务运行中 120 秒...",
+          "[02:12:22]    任务运行中 180 秒...",
+          "[02:13:22]    任务运行中 241 秒...",
+          "[02:14:23]    任务运行中 301 秒...",
+          "[02:14:39] [1/1] pilot001-C1-S4 — ✓ 完成",
+          "[02:14:39] 批量生成结束"
+        ],
+        "results": [
+          {
+            "name": "pilot001-C1-S4",
+            "video": "",
+            "ok": true
+          }
+        ],
+        "final_video": ""
+      },
+      "elapsed": 320.3,
+      "video_name": "STUDIO_shot01_20270102_020922_00001_.mp4",
+      "video_path": "C:\\tela\\pilot001\\pilot001-C1-S4.mp4",
+      "bytes": 1361800
+    },
+    "C1-S5": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": "",
+        "logs": [
+          "[02:14:42] 开始批量生成，共 1 个镜头（模式 参考图 R2V）",
+          "[02:14:42]    已挂视频 LoRA[1]：minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors（强度 1.0）",
+          "[02:14:42]    视频 LoRA 共 1 个，末端模型：['1lora', 0]",
+          "[02:14:42] [1/1] pilot001-C1-S5 — 提交（种子 20270102）",
+          "[02:15:42]    任务运行中 60 秒...",
+          "[02:16:42]    任务运行中 120 秒...",
+          "[02:17:43]    任务运行中 181 秒...",
+          "[02:18:43]    任务运行中 241 秒...",
+          "[02:19:43]    任务运行中 301 秒...",
+          "[02:19:51] [1/1] pilot001-C1-S5 — ✓ 完成",
+          "[02:19:51] 批量生成结束"
+        ],
+        "results": [
+          {
+            "name": "pilot001-C1-S5",
+            "video": "",
+            "ok": true
+          }
+        ],
+        "final_video": ""
+      },
+      "elapsed": 320.4,
+      "video_name": "STUDIO_shot01_20270102_021442_00001_.mp4",
+      "video_path": "C:\\tela\\pilot001\\pilot001-C1-S5.mp4",
+      "bytes": 1980306
+    },
+    "C2-S1": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": "",
+        "logs": [
+          "[02:20:22] 开始批量生成，共 1 个镜头（模式 参考图 R2V）",
+          "[02:20:22]    已挂视频 LoRA[1]：minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors（强度 1.0）",
+          "[02:20:22]    视频 LoRA 共 1 个，末端模型：['1lora', 0]",
+          "[02:20:22] [1/1] pilot001-C2-S1 — 提交（种子 20270102）",
+          "[02:21:23]    任务运行中 60 秒...",
+          "[02:22:23]    任务运行中 120 秒...",
+          "[02:23:23]    任务运行中 181 秒...",
+          "[02:24:23]    任务运行中 241 秒...",
+          "[02:25:23]    任务运行中 301 秒...",
+          "[02:25:40] [1/1] pilot001-C2-S1 — ✓ 完成",
+          "[02:25:40] 批量生成结束"
+        ],
+        "results": [
+          {
+            "name": "pilot001-C2-S1",
+            "video": "",
+            "ok": true
+          }
+        ],
+        "final_video": ""
+      },
+      "elapsed": 320.3,
+      "video_name": "STUDIO_shot01_20270102_022022_00001_.mp4",
+      "video_path": "C:\\tela\\pilot001\\pilot001-C2-S1.mp4",
+      "bytes": 1695580
+    },
+    "C2-S3": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": "",
+        "logs": [
+          "[02:25:43] 开始批量生成，共 1 个镜头（模式 参考图 R2V）",
+          "[02:25:43]    已挂视频 LoRA[1]：minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors（强度 1.0）",
+          "[02:25:43]    视频 LoRA 共 1 个，末端模型：['1lora', 0]",
+          "[02:25:43] [1/1] pilot001-C2-S3 — 提交（种子 20270102）",
+          "[02:26:43]    任务运行中 60 秒...",
+          "[02:27:43]    任务运行中 120 秒...",
+          "[02:28:43]    任务运行中 181 秒...",
+          "[02:29:44]    任务运行中 241 秒...",
+          "[02:30:44]    任务运行中 301 秒...",
+          "[02:30:52] [1/1] pilot001-C2-S3 — ✓ 完成",
+          "[02:30:52] 批量生成结束"
+        ],
+        "results": [
+          {
+            "name": "pilot001-C2-S3",
+            "video": "",
+            "ok": true
+          }
+        ],
+        "final_video": ""
+      },
+      "elapsed": 320.4,
+      "video_name": "STUDIO_shot01_20270102_022543_00001_.mp4",
+      "video_path": "C:\\tela\\pilot001\\pilot001-C2-S3.mp4",
+      "bytes": 1520939
+    }
+  },
+  "keyframes": {
+    "A2": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": 0,
+        "logs": [
+          "[01:35:59] 开始生成 1 张图片（FLUX.1 schnell · 纯文生图）",
+          "[01:35:59] [1/1] 提交生成（种子 20270102）...",
+          "[01:36:11] [1/1] ✓ 完成",
+          "[01:36:11] 图片生成结束"
+        ]
+      },
+      "elapsed": 20.1,
+      "image_name": "STUDIOIMG_20270102_013559_01_00001_.png",
+      "kf_path": "C:\\tela\\pilot001\\kf_A2.png",
+      "bytes": 1139420
+    },
+    "B1": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": 0,
+        "logs": [
+          "[01:47:00] 开始生成 1 张图片（FLUX.1 schnell · 纯文生图）",
+          "[01:47:00] [1/1] 提交生成（种子 20270102）...",
+          "[01:47:12] [1/1] ✓ 完成",
+          "[01:47:12] 图片生成结束"
+        ]
+      },
+      "elapsed": 20.1,
+      "image_name": "STUDIOIMG_20270102_014700_01_00001_.png",
+      "kf_path": "C:\\tela\\pilot001\\kf_B1.png",
+      "bytes": 1209411
+    },
+    "B2": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": 0,
+        "logs": [
+          "[01:58:01] 开始生成 1 张图片（FLUX.1 schnell · 纯文生图）",
+          "[01:58:01] [1/1] 提交生成（种子 20270102）...",
+          "[01:58:13] [1/1] ✓ 完成",
+          "[01:58:13] 图片生成结束"
+        ]
+      },
+      "elapsed": 20.1,
+      "image_name": "STUDIOIMG_20270102_015801_01_00001_.png",
+      "kf_path": "C:\\tela\\pilot001\\kf_B2.png",
+      "bytes": 949668
+    },
+    "C1": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": 0,
+        "logs": [
+          "[02:09:02] 开始生成 1 张图片（FLUX.1 schnell · 纯文生图）",
+          "[02:09:02] [1/1] 提交生成（种子 20270102）...",
+          "[02:09:14] [1/1] ✓ 完成",
+          "[02:09:14] 图片生成结束"
+        ]
+      },
+      "elapsed": 20.1,
+      "image_name": "STUDIOIMG_20270102_020902_01_00001_.png",
+      "kf_path": "C:\\tela\\pilot001\\kf_C1.png",
+      "bytes": 1345305
+    },
+    "C2": {
+      "progress": {
+        "running": false,
+        "waiting": false,
+        "cancel": false,
+        "total": 1,
+        "done": 1,
+        "failed": 0,
+        "current": 0,
+        "logs": [
+          "[02:20:02] 开始生成 1 张图片（FLUX.1 schnell · 纯文生图）",
+          "[02:20:02] [1/1] 提交生成（种子 20270102）...",
+          "[02:20:14] [1/1] ✓ 完成",
+          "[02:20:14] 图片生成结束"
+        ]
+      },
+      "elapsed": 20.0,
+      "image_name": "STUDIOIMG_20270102_022002_01_00001_.png",
+      "kf_path": "C:\\tela\\pilot001\\kf_C2.png",
+      "bytes": 1356195
+    }
+  }
+}

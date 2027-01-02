@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> the woman in the cream knitted cardigan standing alone on the right of an empty station platform under a warm lamp, empty tracks and a bench with a paper cup on the left.
+
+summary:
+A 4-second live-action shot (C2-S1) from the 现实主义情感 test scene: 全景, narrative purpose: 同机位呼应C1：左边的人不在了，构图自己讲故事
+
+retention_analysis:
+Preserve from the reference image: character identity, hairstyle, clothing colors and style, left-right positions, set layout, prop identity and position, lighting direction and color palette. Do not preserve the exact frozen pose; the action described in the detailed description must be performed.
+
+detailed_description:
+The camera is completely static and locked off on a fixed tripod at eye level, with fixed framing and fixed focal length for the entire shot: no push-in, no zoom, no pan, no tilt, no tracking and no reframing. Only the subjects move inside the frame, and the opening and closing compositions match. The empty station platform stretches across the frame in the blue-grey dusk, tracks running along the left and a bench with a forgotten paper cup near the center. On the right, under the warm pool of a platform lamp, the woman stands alone in her cream knitted cardigan, small against the space, facing the tracks and looking into the distance where the train disappeared. She does not move except for one slow settling of her shoulders and a long breath. A light wind stirs the hem of her cardigan and a strand of her hair. The left half of the frame, where the man stood before, is now completely empty, and the composition holds that absence without comment. Distant signal lights glow red far down the track. The warm lamp light wraps her figure while the rest of the platform falls into dim blue shadow, and the stillness is held for the full duration so the audience stays with her in the moment after departure. Identity, hairstyle, clothing colors and left-right positions stay exactly consistent with the reference image for the whole shot; nobody changes clothes, nobody swaps sides, and no extra person enters the frame. Hands and limbs remain anatomically correct, with exactly the correct number of arms, hands and fingers visible for each person, and no duplicated limbs, no reflections acting as extra people and no split-screen or divider lines. Skin texture stays natural and realistic with visible pores and fabric detail, without plastic smoothing or beauty-filter gloss. The lighting direction, color temperature and background layout do not change during the shot, and no text, subtitles, logos or watermarks appear anywhere in the frame. The performance stays at natural human speed with normal blinking and breathing, small asymmetries in the face and hands, and clear start, action and end states so the shot can be cut cleanly against its neighbors.
+
+overall_soundscape:
+Empty platform ambience, light wind, a distant fading train sound, quiet breathing; no dialogue in this shot.
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> the woman in the dark grey long coat standing in profile on the right, facing a half-open wooden door on the left with a thin line of cold light in its gap.
+
+summary:
+A 4-second live-action shot (B1-S5) from the 现实向悬疑 test scene: 中景（门与人物关系）, narrative purpose: 把声音来源视觉化为一扇门，但不推近——距离即悬念
+
+retention_analysis:
+Preserve from the reference image: character identity, hairstyle, clothing colors and style, left-right positions, set layout, prop identity and position, lighting direction and color palette. Do not preserve the exact frozen pose; the action described in the detailed description must be performed.
+
+detailed_description:
+The camera is completely static and locked off on a fixed tripod at eye level, with fixed framing and fixed focal length for the entire shot: no push-in, no zoom, no pan, no tilt, no tracking and no reframing. Only the subjects move inside the frame, and the opening and closing compositions match. The half-open wooden door occupies the left third of the frame, its gap a thin vertical line of cold light, the brass handle catching a small highlight. Three meters away on the right, the woman stands in profile, her body angled toward the corridor exit behind her while her head is turned toward the door, so her feet and her gaze point in opposite directions. She does not step closer. Her eyes stay fixed on the light line in the door gap, blinking slowly, her breathing shallow, one hand gripping the edge of her coat pocket. The corridor wall behind her is plain and dim, leaving negative space around her figure. The door does not move, no shadow crosses the light line, and no sound source is shown; the suspense is held entirely in the distance between the woman and the door and in her divided posture. The cold light from the gap touches the edge of her face while the warmer corridor light falls on her back, keeping the two spaces visually separate. The shot holds this stand-off without any reveal. Identity, hairstyle, clothing colors and left-right positions stay exactly consistent with the reference image for the whole shot; nobody changes clothes, nobody swaps sides, and no extra person enters the frame. Hands and limbs remain anatomically correct, with exactly the correct number of arms, hands and fingers visible for each person, and no duplicated limbs, no reflections acting as extra people and no split-screen or divider lines. Skin texture stays natural and realistic with visible pores and fabric detail, without plastic smoothing or beauty-filter gloss. The lighting direction, color temperature and background layout do not change during the shot, and no text, subtitles, logos or watermarks appear anywhere in the frame. The performance stays at natural human speed with normal blinking and breathing, small asymmetries in the face and hands, and clear start, action and end states so the shot can be cut cleanly against its neighbors.
+
+overall_soundscape:
+Near-silent corridor ambience, soft footsteps, a faint electrical hum from the ceiling light, shallow breathing; no dialogue in this shot.
+
+non_diegetic_music:
+N/A

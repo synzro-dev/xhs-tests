@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> a trail of fresh wet footprints on worn floorboards inside a doorway, heading out through the door, no people in frame.
+
+summary:
+A 4-second live-action shot (B2-S4) from the 现实向悬疑 test scene: 特写Insert（地板）, narrative purpose: 第二条线索指向门外：脚印方向告诉观众人刚走、且朝她来的方向去
+
+retention_analysis:
+Preserve from the reference image: character identity, hairstyle, clothing colors and style, left-right positions, set layout, prop identity and position, lighting direction and color palette. Do not preserve the exact frozen pose; the action described in the detailed description must be performed.
+
+detailed_description:
+The camera is completely static and locked off on a fixed tripod at eye level, with fixed framing and fixed focal length for the entire shot: no push-in, no zoom, no pan, no tilt, no tracking and no reframing. Only the subjects move inside the frame, and the opening and closing compositions match. A low camera looks down at the floor inside the doorway at about forty-five degrees. A trail of fresh wet footprints crosses the frame from the upper left toward the lower right, heading out through the door, the threshold visible along the top of the frame. The nearest footprint is sharp, its wet edge catching a band of cold reflected light, while the prints farther away grow fainter. No person is in the frame. A single droplet at the edge of the nearest print slowly spreads and settles. Nothing else moves. The information is carried by direction alone: someone with wet shoes walked out of this room toward the corridor only moments ago. The floor surface is plain worn boards with visible grain, the water marks darker than the dry floor around them, with no text, no logos and no other objects competing for attention. The cold light from the room's curtained window rakes across the wet marks so each print reads clearly in sequence from the room toward the door. Identity, hairstyle, clothing colors and left-right positions stay exactly consistent with the reference image for the whole shot; nobody changes clothes, nobody swaps sides, and no extra person enters the frame. Hands and limbs remain anatomically correct, with exactly the correct number of arms, hands and fingers visible for each person, and no duplicated limbs, no reflections acting as extra people and no split-screen or divider lines. Skin texture stays natural and realistic with visible pores and fabric detail, without plastic smoothing or beauty-filter gloss. The lighting direction, color temperature and background layout do not change during the shot, and no text, subtitles, logos or watermarks appear anywhere in the frame. The performance stays at natural human speed with normal blinking and breathing, small asymmetries in the face and hands, and clear start, action and end states so the shot can be cut cleanly against its neighbors.
+
+overall_soundscape:
+Very quiet room tone, soft careful footsteps, fabric rustle of the coat, shallow breathing; no dialogue in this shot.
+
+non_diegetic_music:
+N/A

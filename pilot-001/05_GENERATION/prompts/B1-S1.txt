@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> the woman in the dark grey long coat walking away from camera on the right side of a long symmetrical corridor, with a half-open door leaking cold light at the far end on the left.
+
+summary:
+A 4-second live-action shot (B1-S1) from the 现实向悬疑 test scene: 全景（走廊纵深）, narrative purpose: 对称纵深先立空间与孤立感，人物小比例即处境
+
+retention_analysis:
+Preserve from the reference image: character identity, hairstyle, clothing colors and style, left-right positions, set layout, prop identity and position, lighting direction and color palette. Do not preserve the exact frozen pose; the action described in the detailed description must be performed.
+
+detailed_description:
+The camera is completely static and locked off on a fixed tripod at eye level, with fixed framing and fixed focal length for the entire shot: no push-in, no zoom, no pan, no tilt, no tracking and no reframing. Only the subjects move inside the frame, and the opening and closing compositions match. A long, symmetrical corridor stretches away from the camera in one-point perspective, worn cream-yellow walls and closed doors repeating on both sides toward a vanishing point at the center of the frame. At the far end on the left, a wooden door stands half open, leaking a thin vertical line of cold light. The woman in the dark grey long coat walks away from the camera along the right side of the corridor, small in the frame, her steps slow and even, the hem of her coat swaying slightly with each step. She does not look back. The ceiling lights form a row of cold white pools above her, and the corridor beyond her is empty. Nothing else moves. The unease comes from scale and stillness: the architecture is large, ordered and silent, and she is a single small figure inside it, walking toward the one door that is not closed. The door frames on both sides layer the depth so the space stays readable. Her position on the right and the half-open door on the left remain fixed anchors for the whole shot, and the light line from the door gap stays thin and constant, never blooming into a glow. Identity, hairstyle, clothing colors and left-right positions stay exactly consistent with the reference image for the whole shot; nobody changes clothes, nobody swaps sides, and no extra person enters the frame. Hands and limbs remain anatomically correct, with exactly the correct number of arms, hands and fingers visible for each person, and no duplicated limbs, no reflections acting as extra people and no split-screen or divider lines. Skin texture stays natural and realistic with visible pores and fabric detail, without plastic smoothing or beauty-filter gloss. The lighting direction, color temperature and background layout do not change during the shot, and no text, subtitles, logos or watermarks appear anywhere in the frame. The performance stays at natural human speed with normal blinking and breathing, small asymmetries in the face and hands, and clear start, action and end states so the shot can be cut cleanly against its neighbors.
+
+overall_soundscape:
+Near-silent corridor ambience, soft footsteps, a faint electrical hum from the ceiling light, shallow breathing; no dialogue in this shot.
+
+non_diegetic_music:
+N/A

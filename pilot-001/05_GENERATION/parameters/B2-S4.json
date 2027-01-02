@@ -1,0 +1,24 @@
+{
+  "shot": "B2-S4",
+  "scene": "B2",
+  "mode": "r2v",
+  "width": 1344,
+  "height": 768,
+  "length": 96,
+  "fps": 24,
+  "duration_s": 4.0,
+  "steps": 8,
+  "seed": 20270102,
+  "ref_image_size": "match",
+  "use_lock": false,
+  "vary_seed": false,
+  "auto_merge": false,
+  "video_loras": [
+    {
+      "name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+      "strength": 1.0
+    }
+  ],
+  "detailed_word_count": 371,
+  "camera_mode": "LOCK"
+}

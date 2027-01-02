@@ -1,0 +1,2 @@
+
+[usage] {"completion_tokens": 1759, "prompt_tokens": 2079, "total_tokens": 3838, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 1451}}

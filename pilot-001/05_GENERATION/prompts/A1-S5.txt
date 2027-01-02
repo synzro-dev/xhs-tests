@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> the man in the mustard yellow sweater seated left, <Subject 2> the woman in the teal cardigan seated right, and <Subject 3> a third man in a grey hoodie standing behind the table holding a fork, with the empty cake plate in the center.
+
+summary:
+A 4-second live-action shot (A1-S5) from the 都市生活喜剧 test scene: 全景, narrative purpose: 反转靠空间揭示：丙一直在桌对面，宽景别让观众与角色同时发现
+
+retention_analysis:
+Preserve from the reference image: character identity, hairstyle, clothing colors and style, left-right positions, set layout, prop identity and position, lighting direction and color palette. Do not preserve the exact frozen pose; the action described in the detailed description must be performed.
+
+detailed_description:
+The camera is completely static and locked off on a fixed tripod at eye level, with fixed framing and fixed focal length for the entire shot: no push-in, no zoom, no pan, no tilt, no tracking and no reframing. Only the subjects move inside the frame, and the opening and closing compositions match. The wide frame shows the dining table with the now empty white plate in the center, only a smear of cream left on it. The man on the left and the woman on the right both look down at the empty plate at the same moment, freeze for half a second, then lift their heads together toward the third man standing behind the far side of the table. The third man, in a grey hoodie, stands still holding a fork, a small trace of cream at the corner of his mouth, and gives a small innocent shrug with both palms slightly raised. The seated pair keep their mouths slightly open without speaking, eyebrows raised, their earlier polite smiles completely gone. Nobody stands up and nobody points; the reversal is carried only by the three eyelines meeting over the empty plate. The man in the mustard sweater stays on the left, the woman in the teal cardigan stays on the right, and the third man remains in the background center-right, slightly darker than the seated pair. The beat order is exact: both look down, a shared pause, both look up together, the shrug, then a held still moment of disbelief. The sofa, the window daylight and the tableware remain unchanged throughout. Identity, hairstyle, clothing colors and left-right positions stay exactly consistent with the reference image for the whole shot; nobody changes clothes, nobody swaps sides, and no extra person enters the frame. Hands and limbs remain anatomically correct, with exactly the correct number of arms, hands and fingers visible for each person, and no duplicated limbs, no reflections acting as extra people and no split-screen or divider lines. Skin texture stays natural and realistic with visible pores and fabric detail, without plastic smoothing or beauty-filter gloss. The lighting direction, color temperature and background layout do not change during the shot, and no text, subtitles, logos or watermarks appear anywhere in the frame. The performance stays at natural human speed with normal blinking and breathing, small asymmetries in the face and hands, and clear start, action and end states so the shot can be cut cleanly against its neighbors.
+
+overall_soundscape:
+Quiet living room ambience, soft fabric movement, a faint clink of teacups on the table, natural breathing; no dialogue in this shot.
+
+non_diegetic_music:
+N/A
