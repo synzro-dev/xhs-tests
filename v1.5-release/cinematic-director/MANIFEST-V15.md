@@ -1,4 +1,5 @@
-# MANIFEST V1.5
+# MANIFEST V1.5（现行清单）
+新旧关系：本文件为 V1.5 现行文件清单，取代旧 MANIFEST.md 的现行地位；旧 MANIFEST.md 保留为历史版本清单不删除，两者冲突以本文件为准。V1.0 文件集见回滚备份 MANIFEST_SHA256.txt。
 - CHANGELOG.md
 - INTEGRATION_WITH_PARENT_SKILL.md
 - MANIFEST.md

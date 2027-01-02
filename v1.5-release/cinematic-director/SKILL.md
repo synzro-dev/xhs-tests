@@ -283,3 +283,10 @@ reason afterwards. Later modules finding infeasibility feed back upstream.
 ## D08适配接口（历史R06.1提出，现行）【PROPOSED】
 工作流第8步为 PROFILE-selected MODEL ADAPTER。D08先生成通用镜头卡，再由所选Adapter编译；当前H3 PROFILE默认输出完整六段式H3 Prompt Pack，六段式/350–500词/VOICE_LOCK/music N/A/专属QC完整保留。通用D08验收与模型专属检查分开；非H3项目不要求通过Parent H3 rules。未来模型新增独立Adapter，不修改Universal CORE。喜剧停顿只在PROFILE启用喜剧模块后生效，0.4–0.8s为模块参考值非硬阈值，悬疑/科幻/情感不自动继承。
 四层统一：CORE / PROJECT PROFILE / EPISODE-SHOT / MODEL ADAPTER；CORE版本：V1.0.0-RC（基线R06.8.3）批准后SHA绑定，PROFILE登记版本/审批/继承，冲突CORE优先PROFILE只能收紧。
+
+
+## V1.5 三分清单（2027-01-02 正式集成，本体可查）
+- 已正式集成 V1.5：director-method 通用导演方法、实验五件（01失败诊断/02身份冻结校验/03关键帧验收/04灯光四段式/06机位联动规则）、interaction-protocol-v15 交互协议。
+- 已研究未集成：Blender 三维预演工作流（空间验证已实证，未接正式生产链）、Concat 主剪（已拍板未实测）。
+- PROPOSED 候选（不宣称正式能力）：SSCP 协议机检、批次 C-E、Blender 自动机位联动（现规则驱动逐机位检查）、身份强制冻结（现事后校验报警）、可信启动器/签名凭证 NOT_INTEGRATED。
+- references 编号注：01-04/06 为实验五件，05 不存在——原实验序列无 05 件，编号跳号保留不补造，避免与历史引用混淆。

@@ -1,4 +1,5 @@
-# 导演skill（Cinematic Director PRO）
+# 导演skill（Cinematic Director PRO）· 套装 V1.5（2027-01-02 甲方批准正式切换，V1.0 STABLE BASELINE 保留回滚；内部版本 2.0.3+V1.5 director-method）
+> V1.5 集成：references/director-method.md 通用导演方法+实验五件（01-04/06；05 不存在，编号跳号保留不补造，详见 SKILL.md 三分清单）+references/interaction-protocol-v15.md 交互协议。未集成清单见 SKILL.md 本体「V1.5 三分清单」。
 > 四层架构：CORE / PROJECT PROFILE / EPISODE-SHOT / MODEL ADAPTER。当前PROFILE默认MODEL ADAPTER:H3，输出完整六段式H3 Prompt Pack；通用规则不含模型专属强制。
 
 Independent adaptive director + cinematography Skill for AI short-drama production.

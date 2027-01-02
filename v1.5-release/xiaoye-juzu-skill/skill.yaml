@@ -1,5 +1,6 @@
 name: xiaoye-juzu-skill
 title: 小也剧组skill
-description: 大模型拟人化剧组短剧（《今晚必须交片》）全流程：Kimi编剧GLM统筹Gemini审片WorkBuddy评审、人物图与三视图角色卡、完整资料包、H3六段式提示词、开机验收卡与防崩规则。
+version: V1.5
+description: 双Skill套装V1.5编剧/总制片岗（2027-01-02甲方批准正式切换，V1.0 STABLE BASELINE保留回滚）。自然语言创意入口、交互式创作流程（C1-C4四确认/自主推进/沉默≠同意）、编剧方法V1.5（长结构信息释放/潜台词/对白旁白零重复/知识状态/情绪拍点/创意符合度）、多模型剧组调度、H3生产链与Gate。基线CORE V1.0.0/R06.8.3。
 category: Creation
 include_in_prompt: false

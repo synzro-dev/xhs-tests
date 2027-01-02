@@ -1,3 +1,7 @@
+## V1.5 — 2027-01-02 正式发布（甲方批准切换）
+- 集成 director-method 通用导演方法（意图五问/行为链/视线/连续性/摄影机叙事/信息控制/节奏/九类诊断）、实验五件、交互协议 V1.5；SKILL.md 本体写入三分清单。
+- V1.0 完整保留回滚（skill-backups/v1.0-stable-baseline，锚点 975a4107）。补丁轮同日：README/CHANGELOG/MANIFEST 口径对齐、references 05 注明。
+
 ## PROPOSED-R06.8.3（未批准冻结）
 - SKILL.md入包；工作流第8步PROFILE-selected Adapter；门禁fail-closed；MANIFEST同步；审批编号对齐§45.1；版本声明统一。正式版仍2.0.3。
 
