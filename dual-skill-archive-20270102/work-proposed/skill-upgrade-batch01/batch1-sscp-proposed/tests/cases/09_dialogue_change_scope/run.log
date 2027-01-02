@@ -1,0 +1,115 @@
+$ python3 checker/sscp_check.py --package tests/cases/09_dialogue_change_scope/input.json --json
+exit_code=0
+{
+  "verdict": "PASS",
+  "blocks": [],
+  "notes": [
+    "OPTIONAL external_review 未调用已登记，不阻塞"
+  ],
+  "invalidation_scope": [
+    {
+      "object_type": "DIALOGUE",
+      "impact": "MUST_REPRODUCE",
+      "scene_ids": [
+        "S01"
+      ],
+      "shot_ids": [
+        "S01"
+      ],
+      "dialogue_ids": [
+        "D-S01-01"
+      ]
+    },
+    {
+      "object_type": "DIRECTOR_DESIGN_D01_D03",
+      "impact": "REVIEW_ONLY",
+      "scene_ids": [
+        "S01"
+      ],
+      "shot_ids": [
+        "S01"
+      ],
+      "dialogue_ids": [
+        "D-S01-01"
+      ]
+    },
+    {
+      "object_type": "STORYBOARD_D04_D06",
+      "impact": "REVIEW_ONLY",
+      "scene_ids": [
+        "S01"
+      ],
+      "shot_ids": [
+        "S01"
+      ],
+      "dialogue_ids": [
+        "D-S01-01"
+      ]
+    },
+    {
+      "object_type": "KEYFRAME_D07",
+      "impact": "REVIEW_ONLY",
+      "scene_ids": [
+        "S01"
+      ],
+      "shot_ids": [
+        "S01"
+      ],
+      "dialogue_ids": [
+        "D-S01-01"
+      ]
+    },
+    {
+      "object_type": "PROMPT_D08",
+      "impact": "MUST_REPRODUCE",
+      "scene_ids": [
+        "S01"
+      ],
+      "shot_ids": [
+        "S01"
+      ],
+      "dialogue_ids": [
+        "D-S01-01"
+      ]
+    },
+    {
+      "object_type": "GENERATED_MEDIA",
+      "impact": "MUST_REPRODUCE",
+      "scene_ids": [
+        "S01"
+      ],
+      "shot_ids": [
+        "S01"
+      ],
+      "dialogue_ids": [
+        "D-S01-01"
+      ]
+    },
+    {
+      "object_type": "EDIT_FILM",
+      "impact": "MUST_REPRODUCE",
+      "scene_ids": [
+        "S01"
+      ],
+      "shot_ids": [
+        "S01"
+      ],
+      "dialogue_ids": [
+        "D-S01-01"
+      ]
+    },
+    {
+      "object_type": "RELEASE_PACKAGE",
+      "impact": "REVIEW_ONLY",
+      "scene_ids": [
+        "S01"
+      ],
+      "shot_ids": [
+        "S01"
+      ],
+      "dialogue_ids": [
+        "D-S01-01"
+      ]
+    }
+  ]
+}

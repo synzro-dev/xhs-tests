@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SSCP Dependency Invalidation (PROPOSED v0.2.0)",
+  "type": "object",
+  "description": "按场次/镜头/台词ID精确命中；禁整集无理由全失效、禁漏下游。矩阵见dependency_matrix_14x14.csv。",
+  "required": [
+    "change_id",
+    "changed_type",
+    "hit_keys",
+    "invalidated"
+  ],
+  "properties": {
+    "change_id": {
+      "type": "string"
+    },
+    "changed_type": {
+      "enum": [
+        "SCRIPT",
+        "DIALOGUE",
+        "CHARACTER_ASSET",
+        "COSTUME",
+        "PROP_ASSET",
+        "SCENE_ASSET",
+        "COLOR",
+        "DIRECTOR_DESIGN_D01_D03",
+        "STORYBOARD_D04_D06",
+        "KEYFRAME_D07",
+        "PROMPT_D08",
+        "GENERATED_MEDIA",
+        "EDIT_FILM",
+        "RELEASE_PACKAGE"
+      ]
+    },
+    "hit_keys": {
+      "type": "object",
+      "description": "至少一类非空，否则视为整集无理由失效被拒绝",
+      "properties": {
+        "scene_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "shot_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "dialogue_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "invalidated": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "object_type",
+          "impact",
+          "scene_ids",
+          "shot_ids",
+          "dialogue_ids"
+        ],
+        "properties": {
+          "object_type": {
+            "type": "string"
+          },
+          "impact": {
+            "enum": [
+              "MUST_REPRODUCE",
+              "REVIEW_ONLY",
+              "UNAFFECTED"
+            ]
+          },
+          "scene_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "shot_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "dialogue_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "registered_by": {
+      "type": "string"
+    },
+    "registered_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

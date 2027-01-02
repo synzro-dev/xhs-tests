@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SSCP Output Contract (PROPOSED v0.2.0)",
+  "type": "object",
+  "required": [
+    "protocol",
+    "call_id",
+    "status",
+    "input_freeze_echo",
+    "outputs",
+    "producer_approval_required",
+    "completed_at",
+    "executor"
+  ],
+  "properties": {
+    "protocol": {
+      "const": "SSCP/0.2.0-proposed"
+    },
+    "call_id": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "DRAFT",
+        "REVIEW",
+        "REVISION",
+        "REJECTED"
+      ],
+      "description": "生产岗位（含导演）不得自标APPROVED；APPROVED仅制作人审批记录给出，出现即机检BLOCK"
+    },
+    "input_freeze_echo": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "sha256"
+        ],
+        "properties": {
+          "kind": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "doc_id",
+          "path",
+          "version",
+          "sha256"
+        ],
+        "properties": {
+          "doc_id": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "input_files": {
+            "type": "array"
+          },
+          "related_shots": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "shot_cards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "shot_id",
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "shot_id": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "camera_mode": {
+            "type": "string"
+          },
+          "dialogue_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "movement_registered": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "director_decisions": {
+      "type": "array"
+    },
+    "exceptions": {
+      "type": "array"
+    },
+    "unresolved_conflicts": {
+      "type": "array"
+    },
+    "revision_requests": {
+      "type": "array"
+    },
+    "qc_findings": {
+      "type": "array"
+    },
+    "self_check": {
+      "type": "object",
+      "properties": {
+        "ran": {
+          "type": "boolean"
+        },
+        "checks": {
+          "type": "array"
+        },
+        "report_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "failure": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "stage": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "return_to": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "stage",
+        "evidence",
+        "return_to"
+      ]
+    },
+    "producer_approval_required": {
+      "type": "boolean"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "executor": {
+      "type": "object",
+      "required": [
+        "role_id",
+        "identity"
+      ],
+      "properties": {
+        "role_id": {
+          "type": "string"
+        },
+        "identity": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "skill",
+            "model",
+            "agent",
+            "human"
+          ]
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "executed_version": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

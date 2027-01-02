@@ -1,0 +1,483 @@
+{
+  "edits": [
+    {
+      "file": "cinematic-director/CHANGELOG.md",
+      "line": 1,
+      "category": "版本状态",
+      "before": "## PROPOSED-R06.8.3（未批准冻结）",
+      "after": "## R06.8.3〔V1.0.0发布时状态注记：原标注「PROPOSED-R06.8.3（未批准冻结）」，为发布前历史状态；随V1.0.0 RELEASED / CONTROLLED PILOT 发布，未验证/未校准项仍按原文标注，不因发布视为已验证〕",
+      "reason": "文件头与V1.0.0发布事实直接矛盾，改为发布时状态注记；条目正文不动"
+    },
+    {
+      "file": "cinematic-director/SKILL.md",
+      "line": 1,
+      "category": "横幅",
+      "before": "> 【R06.8 PROPOSED 修订稿 · 未批准 · 不覆盖正式版】",
+      "after": "> 【V1.0.1 PROPOSED 清理版 · 基于双Skill套装 V1.0.0 RELEASED / CONTROLLED PILOT（发布锚点 commit 975a4107cbf3676c9360e92cf6145d2877a13586）· 仅横幅/版本/元数据清理 · 非量产 · 未替换在用版 · NOT_INTEGRATED 保留】",
+      "reason": "与剧组侧同一横幅清理"
+    },
+    {
+      "file": "cinematic-director/SKILL.md",
+      "line": 2,
+      "category": "版本状态",
+      "before": "CORE版本：V1.0.0-RC（基线R06.8.3），批准后绑定SHA。",
+      "after": "CORE版本：V1.0.0 已发布（基线R06.8.3，RELEASED / CONTROLLED PILOT，发布锚点 commit 975a4107cbf3676c9360e92cf6145d2877a13586，NOT_INTEGRATED 保留；本副本为 V1.0.1 PROPOSED 清理版，非量产、未替换在用版）。",
+      "reason": "RC表述更新为已发布事实+锚点"
+    },
+    {
+      "file": "cinematic-director/SKILL.md",
+      "line": 16,
+      "category": "版本状态",
+      "before": "**Version:** 2.0.3（GPT最终审查整改:工作流编号与canonical 1-9对齐连续）（1.1.0保留于CHANGELOG/versions）（历史版本见CHANGELOG）",
+      "after": "**Version:** 2.0.3（导演内部技术版本，与双Skill套装版本 V1.0.0 为不同维度：套装 V1.0.0 RELEASED / CONTROLLED PILOT，本副本 V1.0.1 PROPOSED 清理版非量产）（GPT最终审查整改:工作流编号与canonical 1-9对齐连续）（1.1.0保留于CHANGELOG/versions）（历史版本见CHANGELOG）",
+      "reason": "2.0.3保留，注明与套装V1.0.0不同维度，防混读"
+    },
+    {
+      "file": "cinematic-director/SKILL.md",
+      "line": 261,
+      "category": "版本状态",
+      "before": "## R05架构条款【PROPOSED·CORE】",
+      "after": "## R05架构条款【CORE】〔V1.0.0发布时状态注记：原标注「【PROPOSED·CORE】」，为发布前历史状态；随V1.0.0 RELEASED / CONTROLLED PILOT 发布，未验证/未校准项仍按原文标注，不因发布视为已验证〕",
+      "reason": "同剧组§49处理"
+    },
+    {
+      "file": "cinematic-director/SKILL.md",
+      "line": 269,
+      "category": "版本状态",
+      "before": "## R06 生产环境约束【PROPOSED】",
+      "after": "## R06 生产环境约束〔V1.0.0发布时状态注记：原标注「【PROPOSED】」，为发布前历史状态；随V1.0.0 RELEASED / CONTROLLED PILOT 发布，未验证/未校准项仍按原文标注，不因发布视为已验证〕",
+      "reason": "同剧组R06处理"
+    },
+    {
+      "file": "cinematic-director/SKILL.md",
+      "line": 279,
+      "category": "版本状态",
+      "before": "## D08适配接口（历史R06.1提出，现行）【PROPOSED】",
+      "after": "## D08适配接口（历史R06.1提出，现行）〔V1.0.0发布时状态注记：原标注「【PROPOSED】」，为发布前历史状态；随V1.0.0 RELEASED / CONTROLLED PILOT 发布，未验证/未校准项仍按原文标注，不因发布视为已验证〕",
+      "reason": "同上，保留历史出处标注"
+    },
+    {
+      "file": "cinematic-director/SKILL.md",
+      "line": 281,
+      "category": "版本状态",
+      "before": "CORE版本：V1.0.0-RC（基线R06.8.3）批准后SHA绑定",
+      "after": "CORE版本：V1.0.0 已发布（基线R06.8.3，RELEASED / CONTROLLED PILOT，发布锚点 commit 975a4107cbf3676c9360e92cf6145d2877a13586，NOT_INTEGRATED 保留）",
+      "reason": "尾部四层统一行RC表述同步"
+    },
+    {
+      "file": "xiaoye-juzu-skill/SKILL.md",
+      "line": 1,
+      "category": "横幅",
+      "before": "> 【R06.8 PROPOSED 修订稿 · 未批准 · 不覆盖正式版】",
+      "after": "> 【V1.0.1 PROPOSED 清理版 · 基于双Skill套装 V1.0.0 RELEASED / CONTROLLED PILOT（发布锚点 commit 975a4107cbf3676c9360e92cf6145d2877a13586）· 仅横幅/版本/元数据清理 · 非量产 · 未替换在用版 · NOT_INTEGRATED 保留】",
+      "reason": "与V1.0.0已发布事实矛盾；改为V1.0.1清理版横幅并声明非量产/未替换/NOT_INTEGRATED保留"
+    },
+    {
+      "file": "xiaoye-juzu-skill/SKILL.md",
+      "line": 2,
+      "category": "版本状态",
+      "before": "CORE版本：V1.0.0-RC（基线R06.8.3）（批准后定版并绑定SHA，见SHA核对报告）",
+      "after": "CORE版本：V1.0.0 已发布（基线R06.8.3，RELEASED / CONTROLLED PILOT，发布锚点 commit 975a4107cbf3676c9360e92cf6145d2877a13586，NOT_INTEGRATED 保留；本副本为 V1.0.1 PROPOSED 清理版，非量产、未替换在用版）",
+      "reason": "RC/批准后定版表述已过期，更新为已发布事实+锚点"
+    },
+    {
+      "file": "xiaoye-juzu-skill/SKILL.md",
+      "line": 16,
+      "category": "版本状态",
+      "before": "- 版本：CORE V1.0.0-RC（基线R06.8.3），批准后定版绑定SHA；",
+      "after": "- 版本：CORE V1.0.0 已发布（基线R06.8.3，RELEASED / CONTROLLED PILOT，发布锚点 commit 975a4107cbf3676c9360e92cf6145d2877a13586，NOT_INTEGRATED 保留；本副本 V1.0.1 PROPOSED 清理版非量产）；",
+      "reason": "同上，架构节版本行同步"
+    },
+    {
+      "file": "xiaoye-juzu-skill/SKILL.md",
+      "line": 652,
+      "category": "版本状态",
+      "before": "## §45 第三轮治理（AUDIT-ROUND-03，2027-01-01，未冻结待第四轮审计）",
+      "after": "## §45 第三轮治理（AUDIT-ROUND-03，2027-01-01）〔V1.0.0发布时状态注记：原标注「未冻结待第四轮审计」，为发布前历史状态；随V1.0.0 RELEASED / CONTROLLED PILOT 发布，未验证/未校准项仍按原文标注，不因发布视为已验证〕",
+      "reason": "章节级状态标注改为发布时状态注记，保留历史信息，不删规则"
+    },
+    {
+      "file": "xiaoye-juzu-skill/SKILL.md",
+      "line": 668,
+      "category": "版本状态",
+      "before": "（项目状态，非CORE规则）；不冻结。",
+      "after": "（项目状态，非CORE规则）。〔V1.0.0发布时状态注记：原标注「不冻结」，为发布前历史状态；随V1.0.0 RELEASED / CONTROLLED PILOT 发布，未验证/未校准项仍按原文标注，不因发布视为已验证〕",
+      "reason": "§46句末状态词改为发布时状态注记；同行规则文字原样保留"
+    },
+    {
+      "file": "xiaoye-juzu-skill/SKILL.md",
+      "line": 670,
+      "category": "版本状态",
+      "before": "### §47 R05生产门禁（2027-01-01，未冻结待第五轮独立复核）",
+      "after": "### §47 R05生产门禁（2027-01-01）〔V1.0.0发布时状态注记：原标注「未冻结待第五轮独立复核」，为发布前历史状态；随V1.0.0 RELEASED / CONTROLLED PILOT 发布，未验证/未校准项仍按原文标注，不因发布视为已验证〕",
+      "reason": "同§45处理"
+    },
+    {
+      "file": "xiaoye-juzu-skill/SKILL.md",
+      "line": 675,
+      "category": "版本状态",
+      "before": "### §48 R05.1生产门禁安全加固（2027-01-01，未冻结待独立复核）",
+      "after": "### §48 R05.1生产门禁安全加固（2027-01-01）〔V1.0.0发布时状态注记：原标注「未冻结待独立复核」，为发布前历史状态；随V1.0.0 RELEASED / CONTROLLED PILOT 发布，未验证/未校准项仍按原文标注，不因发布视为已验证〕",
+      "reason": "同§45处理；§48内UNPROTECTED/未验证标注不动"
+    },
+    {
+      "file": "xiaoye-juzu-skill/SKILL.md",
+      "line": 682,
+      "category": "版本状态",
+      "before": "## §49 R05架构条款【PROPOSED·CORE】",
+      "after": "## §49 R05架构条款【CORE】〔V1.0.0发布时状态注记：原标注「【PROPOSED·CORE】」，为发布前历史状态；随V1.0.0 RELEASED / CONTROLLED PILOT 发布，未验证/未校准项仍按原文标注，不因发布视为已验证〕",
+      "reason": "PROPOSED标注改为发布时状态注记，CORE归属保留"
+    },
+    {
+      "file": "xiaoye-juzu-skill/SKILL.md",
+      "line": 690,
+      "category": "版本状态",
+      "before": "## R06 生产环境约束【PROPOSED】",
+      "after": "## R06 生产环境约束〔V1.0.0发布时状态注记：原标注「【PROPOSED】」，为发布前历史状态；随V1.0.0 RELEASED / CONTROLLED PILOT 发布，未验证/未校准项仍按原文标注，不因发布视为已验证〕",
+      "reason": "同上"
+    },
+    {
+      "file": "xiaoye-juzu-skill/skill.yaml",
+      "line": 3,
+      "category": "元数据",
+      "before": "description: 大模型拟人化剧组短剧（《今晚必须交片》）全流程：Kimi编剧GLM统筹Gemini审片WorkBuddy评审、人物图与三视图角色卡、完整资料包、H3六段式提示词、开机验收卡与防崩规则。",
+      "after": "description: 通用短剧生产剧组Skill（CORE）：剧本锁定、资产管理、镜头生产、质量控制、审批与版本治理，跨题材跨项目；特定题材/班底/风格/工具在PROJECT PROFILE定义，模型专属编译在MODEL ADAPTER（当前默认H3）。",
+      "reason": "旧项目描述同步为SKILL.md frontmatter通用描述（逐字一致）"
+    }
+  ],
+  "files": [
+    {
+      "file": "cinematic-director/CHANGELOG.md",
+      "formal_sha256": "71db5b41fbcb9b4d0654dc22298b19b021961dd41f72056ddcb50b1e84956cfb",
+      "copy_sha256": "e282cf76ff593e326186b65dc7621ac3ef690f8ec6426c33e3e281ebed31e15b",
+      "changed_lines": [
+        1
+      ],
+      "reverse_byte_identical": true
+    },
+    {
+      "file": "cinematic-director/SKILL.md",
+      "formal_sha256": "03e828dbd1626b72ad02dee0d80b75e0fe05da2242bccf0e89ad327034d53d2d",
+      "copy_sha256": "558c0cadc30caa656713a14544ba1b612bcf6d3760835068a1b3420b5a9652b8",
+      "changed_lines": [
+        1,
+        2,
+        16,
+        261,
+        269,
+        279,
+        281
+      ],
+      "reverse_byte_identical": true
+    },
+    {
+      "file": "xiaoye-juzu-skill/SKILL.md",
+      "formal_sha256": "3d33059e8bc721fbce16252e66ed3592f142e5a1c7ac10130f18d56f4d4755ae",
+      "copy_sha256": "54e4feb6b987039c3e1af206490c939424204c8836d43911dc1d089bcbc11d53",
+      "changed_lines": [
+        1,
+        2,
+        16,
+        652,
+        668,
+        670,
+        675,
+        682,
+        690
+      ],
+      "reverse_byte_identical": true
+    },
+    {
+      "file": "xiaoye-juzu-skill/skill.yaml",
+      "formal_sha256": "27196a7b21f8be4b4c459d16003eb426df4cb2987717d9051a06d8f3f31747ee",
+      "copy_sha256": "7ce29c9bada5610b0f3b7c0a89a458bf1cbc2626109162effea6c7be26ef9cee",
+      "changed_lines": [
+        3
+      ],
+      "reverse_byte_identical": true
+    }
+  ],
+  "ok": true,
+  "unchanged": [
+    {
+      "file": "cinematic-director/INTEGRATION_WITH_PARENT_SKILL.md",
+      "sha256": "c2cf742694476348815fc8ae6aaf4bc2e78324dcdd8d8696f2576baf900e2aaf",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/MANIFEST.md",
+      "sha256": "d88b2524460419a86f7e0856a70fe410c3a86b3fcefa193147f309553c363756",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/MUSE_CODE_INSTALL_AND_CALL.md",
+      "sha256": "62a5d11658dfa1e1585c59a32d2d9b9f72ca725abb2246a481f44458109a78f9",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/README.md",
+      "sha256": "9f82fbc967d6beff6d2c8c10bf39aea839668370015cab5b080debfb1c4005c8",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/evals/README.md",
+      "sha256": "e8352d51f7a771691606158996fb019a86ff6a2144750f7b458cf248409fd18c",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/evals/acceptance-checklist.md",
+      "sha256": "9ead76ca1f83e271c82dd3f8d375cbe0cd1953292fb53bd9e60e48edb2f24bd9",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/evals/director-capability-evals.md",
+      "sha256": "783632c59945ad73953a70e4bdb557ea29ddfbae271ff12918f4c507ef6e1969",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/evals/expected-behavior.json",
+      "sha256": "40fee5c51199f2d362508ae2b4b784d1951c35e740728caececf4d47eaf2fc07",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/evals/test-cases.md",
+      "sha256": "a1c130d97e05c52393a82cf6555b33f8d8fbd357ba037e28424f805fd1bb9906",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/action-director.md",
+      "sha256": "b8cc896490adc30b4b63be5ffcaaa123a7513fffaf21d00afda006999a51fbc1",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/blocking.md",
+      "sha256": "869552ea99f9170c2370b9f7d4bbe581aecadfe659527fe7efac80d1f147bca6",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/camera-movement.md",
+      "sha256": "28404397a59ef1d31f9b41fb20360b84e4a6efd750eb5e553ea893ea4c59c036",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/comfyui-workflow.md",
+      "sha256": "83c331f0f0c3927bde722969aa5a48fb7987dfb5f2bb6b988ff83bcd6093836a",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/continuity.md",
+      "sha256": "aabb3075ff5c77179fd05023946d0ba6c11dbf69ab0ab46cc42a4c8283645bcf",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/coverage-director.md",
+      "sha256": "6ea1389e0132f482f428feb12ae85167a7f44e5a41b8af21b0bcd89ed7999f53",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/d11-emotion-driven-camera.md",
+      "sha256": "952b92468d3d8b2a3d9d03a68a8396dcb44cfb174f91fd96c43b4cdee08b6de8",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/d12-character-camera-blocking.md",
+      "sha256": "a4eee88f26afbe55b7f01275a277f6235f5efe2610c95b6228b98a8236812810",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/d13-sequence-visual-storytelling.md",
+      "sha256": "9f6fa39a885a77efd1366c18c5cb4999a7c822671bb82cf53559d1c29cffb534",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/d14-camera-movement-qc.md",
+      "sha256": "29a572f12ffcf973ecbc25d43abb0dd7197e61dd278b9799525b0dab02350460",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/d15-visual-consistency.md",
+      "sha256": "8d27f688efb3b724489c308717c80d557c9303edda32813b57ff5f62263af07d",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/decision-engine.md",
+      "sha256": "8b8b46e49fbf6e89693831a146939b538b11d05aa0687ca7dc1f0427144fca85",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/editing-director.md",
+      "sha256": "896aa0359c61cd128fef232621f250b078701fb6b745a097410b7dd2006f1c58",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/editing-sound.md",
+      "sha256": "0d3b8fe94d0c96dc5648bcc62ced0f3781b2efb83f4303d356981c22dcb629b2",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/h3-adapter.md",
+      "sha256": "a609a50a6f4f44f6f902235fbd97d41b5ff8131af757578517b2c50a66f49f5c",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/lens-composition.md",
+      "sha256": "b9e2f11b4c570dbdc534974fd7863c51d5a6849d136fda5e9f7222053eb1dd16",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/lighting-color.md",
+      "sha256": "e904b61c6f46f4e05a8e3965bc2635a72f5173003ef4eecbf7c6d2cfe6058f26",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/performance-director.md",
+      "sha256": "12e70053fef1670e9d3643ecfdbf2a8f94a4e2dab4d02cc5ad1a36d3ac125c72",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/qc-repair.md",
+      "sha256": "577e546012fc3027a696bb71e13716c1d6aad51d63ebc69be10b8bedde07393d",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/shot-language.md",
+      "sha256": "ad7fc52a9ccf9109c9fa44b8b1ae15f806d17234fab7a3892eb4f023c8a076fc",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/references/source-integration.md",
+      "sha256": "a219dc1e421901bd13ad92c3dd4f91ec632eaeaa70fa701324ca469adbfe092e",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/D08-universal-shot-card.md",
+      "sha256": "100f500c85dfb1f7be00df1bb61e25e8b03f5c14614b126fa64507069dc0556e",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D01-director-book-v1.0.md",
+      "sha256": "27e542f7f8b881b75210264403e324840124b9a012e9ed6b5a5fe079a04daaa9",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D02-emotional-beats-v1.0.md",
+      "sha256": "55d9a7cd8341e91743b14ed08a615b4dd6b04aecd5ef0106798f3da6c46a04c2",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D03-visual-strategy-v1.0.md",
+      "sha256": "6d02b89c64a8150138bfb4485a5986c62627804e13de5efa240c568d2869df05",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D04-blocking-v1.0.md",
+      "sha256": "7841b70d83ac3697e6bcb3d1b6570389d1fbbdc10c48ace26c8c351802625337",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D05-shot-plan-v1.0.md",
+      "sha256": "8d6c9fa36a5b697a7407d792a3e5b28102d56ccc21951742eb3c8d360c2fac39",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D06-movement-register-v1.0.md",
+      "sha256": "00f3708062a378d22683ea2ebb4abd3d8847f0a1452f85c32732efc11313406e",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D07-keyframe-pack-v1.0.md",
+      "sha256": "1620b08ef635be5029c79d3cd75d7f3c35f01728a99db69571fa2a8093727c2c",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D08-H3-prompt-pack-v1.0.md",
+      "sha256": "76f3aea1116b1b9cfd3839108c7c6ad3a8bb58e84d6d29160c3a2bd0399f5622",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D09-shot-QC-v1.0.md",
+      "sha256": "2fb82bf36f1e5fefd9594f780c5d712848fafb5c737f020969b2d77dd83a367b",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D10-episode-director-review-v1.0.md",
+      "sha256": "8475654e11f987493b9ef211ec87887a7e050dff35bbf64e6e5145aaf0627db8",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D11-emotion-camera-v1.1.md",
+      "sha256": "d8e51a587ee7d11b7b3fbf917b2068bd9e8cc51ef03ed4f60e886d83aea5ccd3",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D12-character-camera-blocking-v1.1.md",
+      "sha256": "2a229bee47c2b7edd7df1c037fd9cf0ecb77e4e34b78433929bf6370ccf32e21",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D13-sequence-visual-design-v1.1.md",
+      "sha256": "244bd6fa5de72f80a19d7fd2d2b7e14614c64a617d04a9e866dc8869e310f0bb",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D14-camera-movement-QC-v1.1.md",
+      "sha256": "f8dfdfcbf42aadf3a764ede3ea4bf447b9d020046e48560419b51c0b1d1f95ab",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/EPxx-D15-visual-consistency-report-v1.1.md",
+      "sha256": "f01a7134df37834d4336822bde6047feedbbf06d25cfde18e578a4536bb4025c",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/README-D01-D10.md",
+      "sha256": "ea16d76299d89ddd00069f278c40336c59527ced9fad66a38a9a360efc7b2f2e",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/blocking-sheet.md",
+      "sha256": "e507a37e262646302b9461766cd68dabd037c9ee7dc26bac1a7e06a7c306c955",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/cinematic-qc.md",
+      "sha256": "f01a12074e10b3f8ca84434d5fdaec6c25b7beb3af49bfb2815cedf9bae08b12",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/director-book.md",
+      "sha256": "65a922364d730afc0bf63f24a6c2f8c1ff046e76fcb94d45fbe62cf03a758125",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/director-shot-card.md",
+      "sha256": "60a0171b6564d12236ffaeb357be999ce7d557e4f9f008effd6a893be05933b4",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/h3-shot-prompt.md",
+      "sha256": "5db51a9adaafae3593e7bbb2a66538ba37d1f285420b27f4f69129c28efc2121",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/keyframe-brief.md",
+      "sha256": "e578cd48701aef5e5c33884500460c2d3cb05b0c618097653045ad76bfc35c0e",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/movement-exception-register.csv",
+      "sha256": "01f49b7d802afb6e174b607bca2e193d8108ec7612bc66fbfed95839ab211750",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/templates/shot-plan.csv",
+      "sha256": "78e98756e360ff03de8cc50358b31fc63be1e886ac7fc5582c4776e29d64b4f6",
+      "identical_to_formal": true
+    },
+    {
+      "file": "cinematic-director/versions/cinematic-director-v1.0.0-20270101.tar.gz",
+      "sha256": "7d3156f3ea9d84dc724eeaa42bc03b3f7cbd961d07f24b89ae8cf1669dc276fa",
+      "identical_to_formal": true
+    }
+  ]
+}

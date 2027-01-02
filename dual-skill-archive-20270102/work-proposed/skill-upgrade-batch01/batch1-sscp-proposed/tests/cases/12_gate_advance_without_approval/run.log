@@ -1,0 +1,15 @@
+$ python3 checker/sscp_check.py --package tests/cases/12_gate_advance_without_approval/input.json --json
+exit_code=2
+{
+  "verdict": "BLOCK",
+  "blocks": [
+    {
+      "code": "GATE_ADVANCE_WITHOUT_APPROVAL",
+      "detail": "未获 G0 制作人审批（绑定SHA）即推进至 G1，拦截"
+    }
+  ],
+  "notes": [
+    "OPTIONAL external_review 未调用已登记，不阻塞"
+  ],
+  "invalidation_scope": null
+}

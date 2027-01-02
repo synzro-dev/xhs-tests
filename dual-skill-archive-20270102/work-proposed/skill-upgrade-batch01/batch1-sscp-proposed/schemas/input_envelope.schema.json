@@ -1,0 +1,321 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SSCP Input Envelope (PROPOSED v0.2.0)",
+  "type": "object",
+  "required": [
+    "protocol",
+    "call_id",
+    "idempotency_key",
+    "project_id",
+    "episode_id",
+    "caller",
+    "callee",
+    "mode",
+    "gate_context",
+    "input_freeze",
+    "dialogue_block",
+    "voice_lock_block",
+    "constraints",
+    "expected_outputs",
+    "created_at",
+    "created_by"
+  ],
+  "properties": {
+    "protocol": {
+      "const": "SSCP/0.2.0-proposed"
+    },
+    "call_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "idempotency_key": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parent_call_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "episode_id": {
+      "type": "string"
+    },
+    "scene_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "shot_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "caller": {
+      "type": "object",
+      "required": [
+        "role_id",
+        "identity"
+      ],
+      "properties": {
+        "role_id": {
+          "type": "string"
+        },
+        "identity": {
+          "type": "string"
+        },
+        "skill": {
+          "type": "string"
+        },
+        "skill_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "callee": {
+      "type": "object",
+      "required": [
+        "role_id",
+        "identity",
+        "executed_version"
+      ],
+      "properties": {
+        "role_id": {
+          "type": "string"
+        },
+        "identity": {
+          "type": "string"
+        },
+        "skill": {
+          "type": "string"
+        },
+        "skill_version": {
+          "type": "string"
+        },
+        "skill_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "executed_version": {
+          "type": "string"
+        }
+      }
+    },
+    "mode": {
+      "type": "string",
+      "minLength": 1
+    },
+    "gate_context": {
+      "type": "object",
+      "required": [
+        "from_gate",
+        "to_gate"
+      ],
+      "properties": {
+        "from_gate": {
+          "enum": [
+            "G0",
+            "G1",
+            "G2",
+            "G3",
+            "G4"
+          ]
+        },
+        "to_gate": {
+          "enum": [
+            "G0",
+            "G1",
+            "G2",
+            "G3",
+            "G4"
+          ]
+        },
+        "gate_node": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "input_freeze": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "path",
+          "version",
+          "sha256"
+        ],
+        "properties": {
+          "kind": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "frozen_dialogue_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "no_dialogue": {
+      "type": "boolean",
+      "default": false
+    },
+    "dialogue_block": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "dialogue_id",
+          "shot_id",
+          "speaker_asset_id",
+          "text_verbatim",
+          "channel",
+          "voice_lock_ref"
+        ],
+        "properties": {
+          "dialogue_id": {
+            "type": "string"
+          },
+          "shot_id": {
+            "type": "string"
+          },
+          "speaker_asset_id": {
+            "type": "string"
+          },
+          "text_verbatim": {
+            "type": "string",
+            "minLength": 1,
+            "description": "台词原文逐字，禁脱敏/标签化；SYNC须非空非纯标点（机检）"
+          },
+          "channel": {
+            "enum": [
+              "SYNC",
+              "OS",
+              "VO",
+              "OFF"
+            ]
+          },
+          "voice_lock_ref": {
+            "type": "string"
+          },
+          "est_duration_s": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "voice_lock_block": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "voice_lock_ref",
+          "asset_id",
+          "descriptor_verbatim",
+          "sha256"
+        ],
+        "properties": {
+          "voice_lock_ref": {
+            "type": "string"
+          },
+          "asset_id": {
+            "type": "string"
+          },
+          "descriptor_verbatim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "required": [
+        "aspect_ratio",
+        "adapter",
+        "forbidden_changes"
+      ],
+      "properties": {
+        "aspect_ratio": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "delivery_resolution": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "max_people_dynamic": {
+          "type": "integer"
+        },
+        "max_people_static_hero": {
+          "type": "integer"
+        },
+        "camera_mode_default": {
+          "type": "string"
+        },
+        "adapter": {
+          "type": "string"
+        },
+        "budget": {
+          "type": "object"
+        },
+        "forbidden_changes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "expected_outputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "retry_policy": {
+      "type": "object"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "created_by": {
+      "type": "string"
+    }
+  }
+}

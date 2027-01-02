@@ -1,0 +1,15 @@
+$ python3 checker/sscp_check.py --package tests/cases/10_single_writer_conflict/input.json --json
+exit_code=2
+{
+  "verdict": "BLOCK",
+  "blocks": [
+    {
+      "code": "SINGLE_WRITER_CONFLICT",
+      "detail": "文件 EP06-D01.md 被多个写入者同写 ['agent-director-1', 'agent-other-2']，拒绝"
+    }
+  ],
+  "notes": [
+    "OPTIONAL external_review 未调用已登记，不阻塞"
+  ],
+  "invalidation_scope": null
+}

@@ -1,0 +1,15 @@
+$ python3 checker/sscp_check.py --package tests/cases/08_director_self_approved/input.json --json
+exit_code=2
+{
+  "verdict": "BLOCK",
+  "blocks": [
+    {
+      "code": "DIRECTOR_SELF_APPROVED",
+      "detail": "生产岗位 director 自标 APPROVED 被拒绝；APPROVED 仅制作人审批给出"
+    }
+  ],
+  "notes": [
+    "OPTIONAL external_review 未调用已登记，不阻塞"
+  ],
+  "invalidation_scope": null
+}

@@ -1,0 +1,15 @@
+$ python3 checker/sscp_check.py --package tests/cases/04_dialogue_sha_mismatch/input.json --json
+exit_code=2
+{
+  "verdict": "BLOCK",
+  "blocks": [
+    {
+      "code": "DIALOGUE_SHA_MISMATCH",
+      "detail": "台词原文 SHA 与冻结凭证不一致"
+    }
+  ],
+  "notes": [
+    "OPTIONAL external_review 未调用已登记，不阻塞"
+  ],
+  "invalidation_scope": null
+}

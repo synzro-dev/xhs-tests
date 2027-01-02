@@ -1,0 +1,15 @@
+$ python3 checker/sscp_check.py --package tests/cases/01_required_director_not_called/input.json --json
+exit_code=2
+{
+  "verdict": "BLOCK",
+  "blocks": [
+    {
+      "code": "REQUIRED_ROLE_NOT_EXECUTED",
+      "detail": "REQUIRED 岗位 director 无 MODEL_EXECUTED 级证据（最高 rank=1；SKILL_READ≠调用）"
+    }
+  ],
+  "notes": [
+    "OPTIONAL external_review 未调用已登记，不阻塞"
+  ],
+  "invalidation_scope": null
+}

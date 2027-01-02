@@ -1,0 +1,10 @@
+$ python3 checker/sscp_check.py --package tests/cases/02_optional_not_called/input.json --json
+exit_code=0
+{
+  "verdict": "PASS",
+  "blocks": [],
+  "notes": [
+    "OPTIONAL external_review 未调用已登记，不阻塞"
+  ],
+  "invalidation_scope": null
+}

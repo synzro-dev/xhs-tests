@@ -1,0 +1,19 @@
+$ python3 checker/sscp_check.py --package tests/cases/07_time_trigger_mixed/input.json --json
+exit_code=2
+{
+  "verdict": "BLOCK",
+  "blocks": [
+    {
+      "code": "TIME_TRIGGER_MIXED",
+      "detail": "事件 EV-01 主触发混写 ['trigger_seconds', 'trigger_action_condition']（秒数与动作条件等不得并列为主触发）"
+    },
+    {
+      "code": "TIME_TRIGGER_MIXED",
+      "detail": "事件 EV-01 主触发类型 ABSOLUTE_TIME 与填写字段 ['trigger_seconds', 'trigger_action_condition'] 不一致"
+    }
+  ],
+  "notes": [
+    "OPTIONAL external_review 未调用已登记，不阻塞"
+  ],
+  "invalidation_scope": null
+}
