@@ -1,0 +1,6 @@
+3d33059e8bc721fbce16252e66ed3592f142e5a1c7ac10130f18d56f4d4755ae  /home/hatch/workspace/custom-skills/xiaoye-juzu-skill/SKILL.md
+03e828dbd1626b72ad02dee0d80b75e0fe05da2242bccf0e89ad327034d53d2d  /home/hatch/workspace/custom-skills/cinematic-director/SKILL.md
+30d061b74adedd8ab2275bfb5e56d2e22c315fcd956248befff6f1c1550f10f1  /home/hatch/workspace/batch-a-user-loop/skill-copies/04_用户确认与Muse自主执行规则_R11修订版.md
+89f5ca58dc4f7c51ac175891499ad383b910fd8e9ca8f60d7d37dc6e9e20fbb5  /home/hatch/workspace/batch-a-user-loop/skill-copies/diff清单.md
+40e5096c81421184f35a318790667921940bb2b7cd9ea0aaae348d4d8efe2b30  /home/hatch/workspace/batch-a-user-loop/skill-copies/剧组Skill_批次A副本.md
+6e0667ead0bca98bf09398e02a873119f9b64a11bade52f2a800bf34021d6a7b  /home/hatch/workspace/batch-a-user-loop/skill-copies/导演Skill_批次A副本.md

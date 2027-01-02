@@ -1,0 +1,8 @@
+$ /usr/bin/python3 /home/hatch/workspace/skill-upgrade/batch1-sscp-proposed/checker/sscp_check.py --package /home/hatch/workspace/batch-b-isolated-chain/b3b4b5_tests/packages/B3-00_normal_laojizhang.json
+exit_code=0
+--- stdout ---
+NOTE OPTIONAL external_review 未调用已登记，不阻塞
+NOTE OPTIONAL music_advisor 未调用已登记，不阻塞
+INVALIDATION_SCOPE [{"object_type": "DIALOGUE", "impact": "MUST_REPRODUCE", "scene_ids": ["SC01"], "shot_ids": ["S01"], "dialogue_ids": ["D-SC01-01"]}, {"object_type": "DIRECTOR_DESIGN_D01_D03", "impact": "REVIEW_ONLY", "scene_ids": ["SC01"], "shot_ids": ["S01"], "dialogue_ids": ["D-SC01-01"]}, {"object_type": "STORYBOARD_D04_D06", "impact": "REVIEW_ONLY", "scene_ids": ["SC01"], "shot_ids": ["S01"], "dialogue_ids": ["D-SC01-01"]}, {"object_type": "KEYFRAME_D07", "impact": "REVIEW_ONLY", "scene_ids": ["SC01"], "shot_ids": ["S01"], "dialogue_ids": ["D-SC01-01"]}, {"object_type": "PROMPT_D08", "impact": "MUST_REPRODUCE", "scene_ids": ["SC01"], "shot_ids": ["S01"], "dialogue_ids": ["D-SC01-01"]}, {"object_type": "GENERATED_MEDIA", "impact": "MUST_REPRODUCE", "scene_ids": ["SC01"], "shot_ids": ["S01"], "dialogue_ids": ["D-SC01-01"]}, {"object_type": "EDIT_FILM", "impact": "MUST_REPRODUCE", "scene_ids": ["SC01"], "shot_ids": ["S01"], "dialogue_ids": ["D-SC01-01"]}, {"object_type": "RELEASE_PACKAGE", "impact": "REVIEW_ONLY", "scene_ids": ["SC01"], "shot_ids": ["S01"], "dialogue_ids": ["D-SC01-01"]}]
+PASS
+--- stderr ---

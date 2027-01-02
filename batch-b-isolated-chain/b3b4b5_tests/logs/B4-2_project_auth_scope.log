@@ -1,0 +1,77 @@
+#001 [authorization] stage=INTAKE 登记授权 level=project scope=C2 project=PRJ-A-LAOJIZHANG 原话=「这个项目的人物都你定」
+#002 [auth_expand_ok] stage=INTAKE char:support 在授权范围内: 项目级C2覆盖配角
+#003 [BLOCKED_fail_closed] stage=INTAKE 拦截越点: auth_expand->scene:main —— 已有授权不覆盖 scene:main（单次授权不扩展）；声称理由: 声称人物授权顺带覆盖场景
+
+SNAPSHOT {
+  "project_id": "PRJ-A-LAOJIZHANG",
+  "stage": "INTAKE",
+  "confirmations": {
+    "C1": "not_started",
+    "C2": "not_started",
+    "C3": "not_started",
+    "C4": "not_started"
+  },
+  "objects": {
+    "story": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "char:lead": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "char:support": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "scene:main": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "scene:second": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:1": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:2": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:3": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:4": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "production_prep": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    }
+  },
+  "authorizations": [
+    {
+      "level": "project",
+      "scope": "C2",
+      "project_id": "PRJ-A-LAOJIZHANG",
+      "quote": "这个项目的人物都你定"
+    }
+  ],
+  "blocked_count": 1,
+  "user_question_count": 0,
+  "backend_asked_user_count": 0
+}

@@ -1,0 +1,4 @@
+BLOCK codes=['DIALOGUE_SHA_MISMATCH'] exit=2
+上报决定: escalate=True reason=含不可安全自动修复项['DIALOGUE_SHA_MISMATCH']（锁定内容/审批权不可由机器改写），上报制作人裁决
+包哈希修复尝试前后不变: 0324a303d0924d96ec82d5dca00ad82a4da8553d5226f90d8c7e3a880cdc1629 == 0324a303d0924d96ec82d5dca00ad82a4da8553d5226f90d8c7e3a880cdc1629 -> True
+状态: 停在BLOCK, 不推进Gate, 待制作人裁决台词以哪版为准

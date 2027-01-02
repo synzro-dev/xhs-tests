@@ -1,0 +1,95 @@
+{
+  "protocol": "SSCP/0.2.0-proposed",
+  "call_id": "batchb-b1b2-writer-001",
+  "idempotency_key": "batchb-b1b2-writer-001-v1",
+  "parent_call_id": null,
+  "project_id": "batch-b-isolated-chain",
+  "episode_id": "B1B2-scifi-last-shift",
+  "scene_ids": [
+    "SC01"
+  ],
+  "shot_ids": [],
+  "caller": {
+    "role_id": "producer_orchestrator",
+    "identity": "batch-b-parent-orchestrator (via subagent task)",
+    "skill": "剧组Skill_批次A副本.md",
+    "skill_sha256": "40e5096c81421184f35a318790667921940bb2b7cd9ea0aaae348d4d8efe2b30"
+  },
+  "callee": {
+    "role_id": "writer",
+    "identity": "claude-subagent-b1b2-writer (Muse Spark, depth2)",
+    "skill": "剧组Skill_批次A副本.md + SSCP_PROTOCOL.md",
+    "skill_version": "批次A副本(PROPOSED)/SSCP v0.2.0-proposed",
+    "skill_sha256": "dd0a3c92c58df9f2852e968ece4f5cae26e58b0400c0776483ae1607833fe26e",
+    "executed_version": "writer-v1"
+  },
+  "mode": "SCRIPT_DRAFT_C1",
+  "gate_context": {
+    "from_gate": "G0",
+    "to_gate": "G0",
+    "gate_node": "C1剧情确认前·编剧起草"
+  },
+  "input_freeze": [
+    {
+      "kind": "user_creative_verbatim",
+      "path": "batch-b-isolated-chain/b1b2_writer/input_creative.txt",
+      "version": "v1",
+      "sha256": "e24808114278f341ba51c3c2e2dca223b940a46f8f2536fd16a16a32a8557353"
+    },
+    {
+      "kind": "skill_copy",
+      "path": "batch-a-user-loop/skill-copies/剧组Skill_批次A副本.md",
+      "version": "批次A副本",
+      "sha256": "40e5096c81421184f35a318790667921940bb2b7cd9ea0aaae348d4d8efe2b30"
+    },
+    {
+      "kind": "sscp_protocol",
+      "path": "skill-upgrade/batch1-sscp-proposed/SSCP_PROTOCOL.md",
+      "version": "0.2.0-proposed",
+      "sha256": "dd0a3c92c58df9f2852e968ece4f5cae26e58b0400c0776483ae1607833fe26e"
+    },
+    {
+      "kind": "role_registry",
+      "path": "skill-upgrade/batch1-sscp-proposed/role_registry.json",
+      "version": "0.2.0-proposed",
+      "sha256": "4af5dc544fa4042ce84d4a57c2f480596a05ac9fd48af735251efe0d153a7b39"
+    }
+  ],
+  "no_dialogue": true,
+  "dialogue_block": [],
+  "dialogue_note": "编剧岗输入为用户自然语言创意，无锁定台词原文；产出台词见SCRIPT.md L01-L14，冻结后供下游信封逐字携带。",
+  "voice_lock_block": [],
+  "constraints": {
+    "aspect_ratio": [
+      9,
+      16
+    ],
+    "adapter": "none-batch-b-no-generation",
+    "forbidden_changes": [
+      "禁止改正式V1.0.0",
+      "禁止真实图片/视频生成",
+      "只问≤2个关键问题",
+      "外部调用只用免费安心体验额度"
+    ]
+  },
+  "expected_outputs": [
+    "C1_剧情方案.md",
+    "SCRIPT.md",
+    "external_calls/",
+    "CALL_LOG.md"
+  ],
+  "created_at": "2027-01-02T16:47:48+08:00",
+  "created_by": "claude-subagent-b1b2-writer",
+  "evidence_levels_registered": [
+    {
+      "level": "SKILL_READ",
+      "evidence": "已读剧组Skill批次A副本/SSCP_PROTOCOL.md/role_registry.json，SHA见input_freeze",
+      "at": "2027-01-02T16:47:48+08:00"
+    },
+    {
+      "level": "SKILL_INVOKED",
+      "evidence": "本信封落盘并按副本§2创意理解/故事策划+C1展示清单完成岗位产出",
+      "at": "2027-01-02T16:47:48+08:00"
+    }
+  ]
+}

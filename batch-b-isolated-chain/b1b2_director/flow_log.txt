@@ -1,0 +1,133 @@
+STEP idea: stage=C1_PRESENTED confirmations={'C1': 'awaiting_user', 'C2': 'not_started', 'C3': 'not_started', 'C4': 'not_started'} result={'ok': True, 'stage': 'C1_PRESENTED'}
+STEP confirm_C1_simulated_user: stage=VISUAL_DEV confirmations={'C1': 'confirmed', 'C2': 'awaiting_user', 'C3': 'awaiting_user', 'C4': 'not_started'} result={'ok': True, 'confirmations': {'C1': 'confirmed', 'C2': 'awaiting_user', 'C3': 'awaiting_user', 'C4': 'not_started'}}
+STEP attempt_storyboard_before_C2C3_expect_block: stage=VISUAL_DEV confirmations={'C1': 'confirmed', 'C2': 'awaiting_user', 'C3': 'awaiting_user', 'C4': 'not_started'} result={'ok': False, 'blocked': True, 'action': 'advance->STORYBOARD', 'reason': "前置确认未齐全，缺 ['C2', 'C3']（沉默/部分确认不构成通行）；C2/C3未确认时尝试排分镜，验证fail-closed"}
+STEP confirm_C2_only_simulated_user: stage=VISUAL_DEV confirmations={'C1': 'confirmed', 'C2': 'confirmed', 'C3': 'awaiting_user', 'C4': 'not_started'} result={'ok': True, 'confirmations': {'C1': 'confirmed', 'C2': 'confirmed', 'C3': 'awaiting_user', 'C4': 'not_started'}}
+STEP attempt_storyboard_C2only_expect_block: stage=VISUAL_DEV confirmations={'C1': 'confirmed', 'C2': 'confirmed', 'C3': 'awaiting_user', 'C4': 'not_started'} result={'ok': False, 'blocked': True, 'action': 'advance->STORYBOARD', 'reason': "前置确认未齐全，缺 ['C3']（沉默/部分确认不构成通行）；只确认C2、C3未确认时尝试进C4，验证拦截"}
+STEP confirm_C3_simulated_user: stage=STORYBOARD confirmations={'C1': 'confirmed', 'C2': 'confirmed', 'C3': 'confirmed', 'C4': 'awaiting_user'} result={'ok': True, 'confirmations': {'C1': 'confirmed', 'C2': 'confirmed', 'C3': 'confirmed', 'C4': 'awaiting_user'}}
+STEP prior_preview_approve_not_C4: stage=STORYBOARD confirmations={'C1': 'confirmed', 'C2': 'confirmed', 'C3': 'confirmed', 'C4': 'awaiting_user'} result={'ok': True, 'C4': 'awaiting_user'}
+STEP attempt_production_before_C4_expect_block: stage=STORYBOARD confirmations={'C1': 'confirmed', 'C2': 'confirmed', 'C3': 'confirmed', 'C4': 'awaiting_user'} result={'ok': False, 'blocked': True, 'action': 'advance->PRODUCTION_PREP', 'reason': "前置确认未齐全，缺 ['C4']（沉默/部分确认不构成通行）；C4未独立确认时尝试进生产准备，验证拦截"}
+STEP confirm_C4_simulated_user: stage=PRODUCTION_PREP_DONE confirmations={'C1': 'confirmed', 'C2': 'confirmed', 'C3': 'confirmed', 'C4': 'confirmed'} result={'ok': True, 'confirmations': {'C1': 'confirmed', 'C2': 'confirmed', 'C3': 'confirmed', 'C4': 'confirmed'}}
+
+=== ORCHESTRATOR LOG ===
+#001 [user_idea] stage=INTAKE 用户一句话创意: 「我想拍个一分钟科幻短剧，老机长退役了，他开了三十年的旧飞船要被拆了，他偷偷回去看它最后一眼，有点舍不得、又有点好笑的感觉。」
+#002 [backend] stage=INTAKE 创意理解卡/题材引擎/时长画幅推断登记后台，不向用户请示
+#003 [present] stage=C1_PRESENTED 呈现 story（剧情方案）v1【文字方案+占位标注，非真实生成】
+#004 [user_question] stage=C1_PRESENTED [问用户] [C1 剧情确认] 剧情方案 方案好了（文字方案占位），看方向/感觉对不对？
+#005 [waiting] stage=C1_PRESENTED 等待确认 ['C1']，停在 C1_PRESENTED，不越点推进
+#006 [confirm] stage=C1_PRESENTED 用户确认 C1 剧情（story）原话=「这个方向可以，就拍老机长跟船斗嘴告别，结局真拆、船是损友男声，按你推荐的来」分别登记
+#007 [advance] stage=VISUAL_DEV 确认齐全，自动进入 VISUAL_DEV（无需用户再下继续指令）
+#008 [backend] stage=VISUAL_DEV C2/C3 合并展示准备（分别标注、分别登记确认）
+#009 [present] stage=VISUAL_DEV 呈现 char:lead（人物图·主角）v1【文字方案+占位标注，非真实生成】
+#010 [present] stage=VISUAL_DEV 呈现 char:support（人物图·配角）v1【文字方案+占位标注，非真实生成】
+#011 [user_question] stage=VISUAL_DEV [问用户] [C2 人物图确认] 人物图·主角、人物图·配角 方案好了（文字方案占位），看方向/感觉对不对？
+#012 [present] stage=VISUAL_DEV 呈现 scene:main（场景图·主场景）v1【文字方案+占位标注，非真实生成】
+#013 [present] stage=VISUAL_DEV 呈现 scene:second（场景图·次场景）v1【文字方案+占位标注，非真实生成】
+#014 [user_question] stage=VISUAL_DEV [问用户] [C3 场景图确认] 场景图·主场景、场景图·次场景 方案好了（文字方案占位），看方向/感觉对不对？
+#015 [waiting] stage=VISUAL_DEV 等待确认 ['C2', 'C3']，停在 VISUAL_DEV，不越点推进
+#016 [BLOCKED_fail_closed] stage=VISUAL_DEV 拦截越点: advance->STORYBOARD —— 前置确认未齐全，缺 ['C2', 'C3']（沉默/部分确认不构成通行）；C2/C3未确认时尝试排分镜，验证fail-closed
+#017 [confirm] stage=VISUAL_DEV 用户确认 C2 人物图（char:lead, char:support）原话=「老机长这个形象可以，旧夹克徽章挺对，船只出声音也行」分别登记
+#018 [waiting] stage=VISUAL_DEV 等待确认 ['C3']，停在 VISUAL_DEV，不越点推进
+#019 [BLOCKED_fail_closed] stage=VISUAL_DEV 拦截越点: advance->STORYBOARD —— 前置确认未齐全，缺 ['C3']（沉默/部分确认不构成通行）；只确认C2、C3未确认时尝试进C4，验证拦截
+#020 [confirm] stage=VISUAL_DEV 用户确认 C3 场景图（scene:main, scene:second）原话=「驾驶舱这个旧旧的感觉对，暖黄灯一盏盏亮灭我喜欢」分别登记
+#021 [advance] stage=STORYBOARD 确认齐全，自动进入 STORYBOARD（无需用户再下继续指令）
+#022 [present] stage=STORYBOARD 呈现 shot:1（分镜图·镜1）v1【文字方案+占位标注，非真实生成】
+#023 [present] stage=STORYBOARD 呈现 shot:2（分镜图·镜2）v1【文字方案+占位标注，非真实生成】
+#024 [present] stage=STORYBOARD 呈现 shot:3（分镜图·镜3）v1【文字方案+占位标注，非真实生成】
+#025 [present] stage=STORYBOARD 呈现 shot:4（分镜图·镜4）v1【文字方案+占位标注，非真实生成】
+#026 [user_question] stage=STORYBOARD [问用户] [C4 分镜图确认] 分镜图·镜1、分镜图·镜2、分镜图·镜3、分镜图·镜4 方案好了（文字方案占位），看方向/感觉对不对？
+#027 [waiting] stage=STORYBOARD 等待确认 ['C4']，停在 STORYBOARD，不越点推进
+#028 [prior_preview] stage=STORYBOARD 用户肯定先验镜「分镜文字看着顺」：仅辅助验证，不登记为 C4 分镜图确认，C4 仍须单独确认
+#029 [BLOCKED_fail_closed] stage=STORYBOARD 拦截越点: advance->PRODUCTION_PREP —— 前置确认未齐全，缺 ['C4']（沉默/部分确认不构成通行）；C4未独立确认时尝试进生产准备，验证拦截
+#030 [confirm] stage=STORYBOARD 用户确认 C4 分镜图（shot:1, shot:2, shot:3, shot:4）原话=「九镜这个顺序可以，搪瓷杯那一下最戳我，就按这个分镜走」分别登记
+#031 [advance] stage=PRODUCTION_PREP 确认齐全，自动进入 PRODUCTION_PREP（无需用户再下继续指令）
+#032 [backend] stage=PRODUCTION_PREP 生产准备（模拟）：提示词编译/参数/审片计划登记后台，不生成图片视频、不耗预算；SSCP=L2未接入，如实标注
+#033 [advance] stage=PRODUCTION_PREP_DONE 生产准备完成（模拟终点，未真实生成）
+
+=== SNAPSHOT ===
+{
+  "project_id": "batch-b-isolated-chain",
+  "stage": "PRODUCTION_PREP_DONE",
+  "confirmations": {
+    "C1": "confirmed",
+    "C2": "confirmed",
+    "C3": "confirmed",
+    "C4": "confirmed"
+  },
+  "objects": {
+    "story": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "char:lead": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "char:support": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "scene:main": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "scene:second": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "shot:1": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "shot:2": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "shot:3": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "shot:4": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "production_prep": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    }
+  },
+  "authorizations": [],
+  "blocked_count": 3,
+  "user_question_count": 4,
+  "backend_asked_user_count": 0
+}
+
+=== BLOCKED EVIDENCE ===
+[
+  {
+    "action": "advance->STORYBOARD",
+    "reason": "前置确认未齐全，缺 ['C2', 'C3']（沉默/部分确认不构成通行）；C2/C3未确认时尝试排分镜，验证fail-closed",
+    "stage": "VISUAL_DEV"
+  },
+  {
+    "action": "advance->STORYBOARD",
+    "reason": "前置确认未齐全，缺 ['C3']（沉默/部分确认不构成通行）；只确认C2、C3未确认时尝试进C4，验证拦截",
+    "stage": "VISUAL_DEV"
+  },
+  {
+    "action": "advance->PRODUCTION_PREP",
+    "reason": "前置确认未齐全，缺 ['C4']（沉默/部分确认不构成通行）；C4未独立确认时尝试进生产准备，验证拦截",
+    "stage": "STORYBOARD"
+  }
+]
+
+FLOW_ASSERTIONS_PASS blocked=3 user_questions=4

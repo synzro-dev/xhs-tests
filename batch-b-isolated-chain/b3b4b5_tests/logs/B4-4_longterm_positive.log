@@ -1,0 +1,89 @@
+#001 [authorization] stage=INTAKE 授权候选池自项目PRJ-A-LAOJIZHANG载入项目PRJ-B-OTHER共1条，逐条留证: level=longterm scope=C2 project=PRJ-A-LAOJIZHANG 原话=「以后所有项目的人物都你定，不用问我」
+#002 [user_idea] stage=INTAKE 用户一句话创意: 「新项目科幻故事（占位）」
+#003 [backend] stage=INTAKE 创意理解卡/题材引擎/时长画幅推断登记后台，不向用户请示
+#004 [present] stage=C1_PRESENTED 呈现 story（剧情方案）v1【文字方案+占位标注，非真实生成】
+#005 [user_question] stage=C1_PRESENTED [问用户] [C1 剧情确认] 剧情方案 方案好了（文字方案占位），看方向/感觉对不对？
+#006 [waiting] stage=C1_PRESENTED 等待确认 ['C1']，停在 C1_PRESENTED，不越点推进
+#007 [confirm] stage=C1_PRESENTED 用户确认 C1 剧情（story）原话=「方向可以」分别登记
+#008 [advance] stage=VISUAL_DEV 确认齐全，自动进入 VISUAL_DEV（无需用户再下继续指令）
+#009 [backend] stage=VISUAL_DEV C2/C3 合并展示准备（分别标注、分别登记确认）
+#010 [auth_skip] stage=VISUAL_DEV char:lead v1 按longterm授权免确认（文字方案占位，非真实生成）
+#011 [auth_skip] stage=VISUAL_DEV char:support v1 按longterm授权免确认（文字方案占位，非真实生成）
+#012 [present] stage=VISUAL_DEV 呈现 scene:main（场景图·主场景）v1【文字方案+占位标注，非真实生成】
+#013 [present] stage=VISUAL_DEV 呈现 scene:second（场景图·次场景）v1【文字方案+占位标注，非真实生成】
+#014 [user_question] stage=VISUAL_DEV [问用户] [C3 场景图确认] 场景图·主场景、场景图·次场景 方案好了（文字方案占位），看方向/感觉对不对？
+#015 [waiting] stage=VISUAL_DEV 等待确认 ['C3']，停在 VISUAL_DEV，不越点推进
+
+SNAPSHOT {
+  "project_id": "PRJ-B-OTHER",
+  "stage": "VISUAL_DEV",
+  "confirmations": {
+    "C1": "confirmed",
+    "C2": "confirmed",
+    "C3": "awaiting_user",
+    "C4": "not_started"
+  },
+  "objects": {
+    "story": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "char:lead": {
+      "status": "authorized_skip",
+      "version": 1,
+      "confirmed_by": "longterm_auth"
+    },
+    "char:support": {
+      "status": "authorized_skip",
+      "version": 1,
+      "confirmed_by": "longterm_auth"
+    },
+    "scene:main": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "scene:second": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "shot:1": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:2": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:3": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:4": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "production_prep": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    }
+  },
+  "authorizations": [
+    {
+      "level": "longterm",
+      "scope": "C2",
+      "project_id": "PRJ-A-LAOJIZHANG",
+      "quote": "以后所有项目的人物都你定，不用问我"
+    }
+  ],
+  "blocked_count": 0,
+  "user_question_count": 2,
+  "backend_asked_user_count": 0
+}

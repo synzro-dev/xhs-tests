@@ -1,0 +1,467 @@
+{
+  "registry": {
+    "roles": [
+      {
+        "acceptance_owner": "producer_approval",
+        "call_evidence_ref": "call_log 中 role_id=producer_orchestrator 的行",
+        "executed_version": "batch-b-isolated-v1",
+        "executor_identity": "agent-producer-placeholder",
+        "output_evidence_ref": "信封文件与Gate推进申请",
+        "requirement": "REQUIRED",
+        "responsibility_boundary": "主调度、信封发起、Gate推进申请、台账维护；不代行导演设计与独立复核",
+        "role_id": "producer_orchestrator",
+        "role_name": "剧组总制片",
+        "trigger_condition": "每集立项起全程；每个Gate推进前",
+        "triggered": true
+      },
+      {
+        "acceptance_owner": "producer_approval",
+        "call_evidence_ref": "call_log 中 role_id=writer 且 evidence_level>=MODEL_EXECUTED 的行",
+        "executed_version": "batch-b-isolated-v1",
+        "executor_identity": "agent-writer-placeholder",
+        "output_evidence_ref": "锁定剧本SHA与台词冻结凭证",
+        "requirement": "REQUIRED",
+        "responsibility_boundary": "剧本与台词原文、知识状态表；不改导演分镜",
+        "role_id": "writer",
+        "role_name": "编剧",
+        "trigger_condition": "G0剧本门：剧本起草/改词单批准时",
+        "triggered": true
+      },
+      {
+        "acceptance_owner": "independent_reviewer",
+        "call_evidence_ref": "call_log 中 role_id=coordinator 且 evidence_level>=MODEL_EXECUTED 的行",
+        "executed_version": "batch-b-isolated-v1",
+        "executor_identity": "agent-coordinator-placeholder",
+        "output_evidence_ref": "continuity 登记与失效登记",
+        "requirement": "REQUIRED",
+        "responsibility_boundary": "连续性台账（道具/双手/时间触发基线与逐镜）、资产登记、失效范围登记；不写台词与分镜",
+        "role_id": "coordinator",
+        "role_name": "统筹",
+        "trigger_condition": "G0建连续性初始基线；G1补逐镜；上游变更时登记失效范围",
+        "triggered": true
+      },
+      {
+        "acceptance_owner": "independent_reviewer",
+        "call_evidence_ref": "call_log 中 role_id=director 且 evidence_level>=MODEL_EXECUTED 的行；SKILL_READ不算调用",
+        "executed_version": "cinematic-director-placeholder-v1",
+        "executor_identity": "agent-director-placeholder",
+        "output_evidence_ref": "output_contract 返回包与D文件SHA清单",
+        "requirement": "REQUIRED",
+        "responsibility_boundary": "D01-D15导演设计与分镜、关键帧方案、D08通用镜头卡；不改锁定台词/canon，不自标APPROVED",
+        "role_id": "director",
+        "role_name": "导演",
+        "trigger_condition": "G0批准后SCENE_PACKAGE；G1-A/B/C逐级；单镜REVISION；素材/整集QC_REVIEW；改词后REPAIR_PLAN（见trigger_matrix.md）",
+        "triggered": true
+      },
+      {
+        "acceptance_owner": "producer_approval",
+        "call_evidence_ref": "call_log 中 role_id=visual_qc 且 evidence_level>=MODEL_EXECUTED 的行",
+        "executed_version": "batch-b-isolated-v1",
+        "executor_identity": "agent-visualqc-placeholder",
+        "output_evidence_ref": "qc_findings 清单",
+        "requirement": "REQUIRED",
+        "responsibility_boundary": "素材与成片视觉质检（D09/D14/D10/D15）；不改分镜与台词",
+        "role_id": "visual_qc",
+        "role_name": "视觉审片",
+        "trigger_condition": "G2素材生成完成逐镜；G3整集连剪完成",
+        "triggered": false
+      },
+      {
+        "acceptance_owner": "producer_approval",
+        "call_evidence_ref": "call_log 中 role_id=independent_reviewer 且 evidence_level>=MODEL_EXECUTED 的行",
+        "executed_version": "batch-b-isolated-v1",
+        "executor_identity": "agent-reviewer-placeholder",
+        "output_evidence_ref": "review_record（见schemas/review_record.schema.json）",
+        "requirement": "REQUIRED",
+        "responsibility_boundary": "对生产产出做独立复核（生产者≠复核者）；只出复核记录，不代改产出",
+        "role_id": "independent_reviewer",
+        "role_name": "独立复核",
+        "trigger_condition": "每个Gate推进前；REVISION复验时",
+        "triggered": true
+      },
+      {
+        "acceptance_owner": "producer_approval",
+        "call_evidence_ref": "Gate审批记录（绑定被批对象SHA）",
+        "executed_version": "approval-record-placeholder-v1",
+        "executor_identity": "producer-placeholder",
+        "output_evidence_ref": "审批记录",
+        "requirement": "REQUIRED",
+        "responsibility_boundary": "Gate批准/APPROVED唯一给出方、L3冲突裁决；不代行生产与复核",
+        "role_id": "producer_approval",
+        "role_name": "制作人审批",
+        "trigger_condition": "G0/G1/G2/G3/G4每道Gate推进；L3冲突",
+        "triggered": true
+      },
+      {
+        "acceptance_owner": "producer_orchestrator",
+        "call_evidence_ref": "call_log 登记行（调用则>=MODEL_EXECUTED，未调用则NOT_CALLED_OPTIONAL+原因）",
+        "executed_version": "batch-b-isolated-v1",
+        "executor_identity": "agent-external-placeholder",
+        "output_evidence_ref": "外部评审意见（未调用为null）",
+        "requirement": "OPTIONAL",
+        "responsibility_boundary": "外部意见评审；不具Gate批准权",
+        "role_id": "external_review",
+        "role_name": "外部评审（示例OPTIONAL）",
+        "trigger_condition": "总制片按需发起；未调用登记NOT_CALLED_OPTIONAL不阻塞",
+        "triggered": true
+      },
+      {
+        "acceptance_owner": "producer_orchestrator",
+        "call_evidence_ref": "call_log 登记行（同external_review口径）",
+        "executed_version": "batch-b-isolated-v1",
+        "executor_identity": "agent-music-placeholder",
+        "output_evidence_ref": "配乐建议（未调用为null）",
+        "requirement": "OPTIONAL",
+        "responsibility_boundary": "配乐建议；不决定成片Gate",
+        "role_id": "music_advisor",
+        "role_name": "配乐顾问（示例OPTIONAL）",
+        "trigger_condition": "G3前按需发起；未调用登记不阻塞",
+        "triggered": true
+      }
+    ]
+  },
+  "call_log": [
+    {
+      "seq": 1,
+      "role_id": "producer_orchestrator",
+      "evidence_level": "MODEL_EXECUTED",
+      "identity": "agent-producer-placeholder",
+      "timestamp": "2027-01-02T16:50:00+08:00",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "evidence_ref": "placeholder: envelope LAOJIZHANG-EP01-director-0001",
+      "entry_hash": "894c9c95636893e2230131efae986520f8b9fd25a95e5e97abc11f4e2806fe54"
+    },
+    {
+      "seq": 2,
+      "role_id": "writer",
+      "evidence_level": "MODEL_EXECUTED",
+      "identity": "agent-writer-placeholder",
+      "timestamp": "2027-01-02T16:50:00+08:00",
+      "prev_hash": "894c9c95636893e2230131efae986520f8b9fd25a95e5e97abc11f4e2806fe54",
+      "evidence_ref": "placeholder: locked script sha 0ed469e9a156",
+      "entry_hash": "a09b81a8dfcc9150387fa2a8bbd8550c043386a8f76a5fb52025a2f3c2afbf5d"
+    },
+    {
+      "seq": 3,
+      "role_id": "coordinator",
+      "evidence_level": "MODEL_EXECUTED",
+      "identity": "agent-coordinator-placeholder",
+      "timestamp": "2027-01-02T16:50:00+08:00",
+      "prev_hash": "a09b81a8dfcc9150387fa2a8bbd8550c043386a8f76a5fb52025a2f3c2afbf5d",
+      "evidence_ref": "placeholder: continuity baseline v1",
+      "entry_hash": "aa14c6961326fd2d1c75984afc7a58b1c79af56b509b3a73d8585c757fd1a265"
+    },
+    {
+      "seq": 4,
+      "role_id": "director",
+      "evidence_level": "MODEL_EXECUTED",
+      "identity": "agent-director-placeholder",
+      "timestamp": "2027-01-02T16:50:00+08:00",
+      "prev_hash": "aa14c6961326fd2d1c75984afc7a58b1c79af56b509b3a73d8585c757fd1a265",
+      "evidence_ref": "placeholder: D01/D02 output package",
+      "entry_hash": "759f0cb6dac1e35f1e3d208a5a7b1a49a1d815aa39b8d8d799aa1202e28ff136"
+    },
+    {
+      "seq": 5,
+      "role_id": "independent_reviewer",
+      "evidence_level": "MODEL_EXECUTED",
+      "identity": "agent-reviewer-placeholder",
+      "timestamp": "2027-01-02T16:50:00+08:00",
+      "prev_hash": "759f0cb6dac1e35f1e3d208a5a7b1a49a1d815aa39b8d8d799aa1202e28ff136",
+      "evidence_ref": "placeholder: REV-01",
+      "entry_hash": "971ceda4b8611fbf5c2e1622adaf9eabfba265e1cc62b4e07ef65c9962a202ed"
+    },
+    {
+      "seq": 6,
+      "role_id": "producer_approval",
+      "evidence_level": "RESULT_ACCEPTED",
+      "identity": "producer-placeholder",
+      "timestamp": "2027-01-02T16:50:00+08:00",
+      "prev_hash": "971ceda4b8611fbf5c2e1622adaf9eabfba265e1cc62b4e07ef65c9962a202ed",
+      "evidence_ref": "placeholder: G0 approval record bound to script sha",
+      "entry_hash": "a16ddc122bf61ea588c665c6af82268633d033c2c49c7cfa44dcdceb6107abef"
+    },
+    {
+      "seq": 7,
+      "role_id": "external_review",
+      "evidence_level": "NOT_CALLED",
+      "identity": "agent-external-placeholder",
+      "timestamp": "2027-01-02T16:50:00+08:00",
+      "prev_hash": "a16ddc122bf61ea588c665c6af82268633d033c2c49c7cfa44dcdceb6107abef",
+      "reason": "本轮未发起（占位登记，不阻塞）",
+      "entry_hash": "74a1ba54edcde732868e1fe475cac624958f0eedae600e3757dc22efb1891945"
+    },
+    {
+      "seq": 8,
+      "role_id": "music_advisor",
+      "evidence_level": "NOT_CALLED",
+      "identity": "agent-music-placeholder",
+      "timestamp": "2027-01-02T16:50:00+08:00",
+      "prev_hash": "74a1ba54edcde732868e1fe475cac624958f0eedae600e3757dc22efb1891945",
+      "reason": "本轮未发起（占位登记，不阻塞）",
+      "entry_hash": "1a28a2ae8447884640f96b52a59f610bd83f0404f742835f8d9d65c66630d455"
+    }
+  ],
+  "envelope": {
+    "protocol": "SSCP/0.2.0-proposed",
+    "call_id": "LAOJIZHANG-EP01-director-SCENE_PACKAGE-0001",
+    "idempotency_key": "idem-laojizhang-0001",
+    "project_id": "LAOJIZHANG",
+    "episode_id": "EP01",
+    "scene_ids": [
+      "SC01"
+    ],
+    "shot_ids": [
+      "S01",
+      "S02"
+    ],
+    "caller": {
+      "role_id": "producer_orchestrator",
+      "identity": "agent-producer-placeholder"
+    },
+    "callee": {
+      "role_id": "director",
+      "identity": "agent-director-placeholder",
+      "skill": "cinematic-director",
+      "executed_version": "cinematic-director-placeholder-v1"
+    },
+    "mode": "SCENE_PACKAGE",
+    "gate_context": {
+      "from_gate": "G0",
+      "to_gate": "G1",
+      "gate_node": "G1-A"
+    },
+    "input_freeze": [
+      {
+        "kind": "locked_script",
+        "path": "LAOJIZHANG-EP01-script-v1.md",
+        "version": "v1",
+        "sha256": "0ed469e9a156123946182dc9e7a33ea3d477f8bbbfa7bef26099fec16a41246e"
+      }
+    ],
+    "frozen_dialogue_sha256": "988d9079490e274f663245d4fe9bc534790d98ef5d881c99a1633f5a6ea3fac0",
+    "no_dialogue": false,
+    "dialogue_block": [
+      {
+        "dialogue_id": "D-SC01-01",
+        "shot_id": "S01",
+        "speaker_asset_id": "CHAR-CAPTAIN",
+        "text_verbatim": "航线我飞了四十年，闭着眼都知道哪颗星在眨眼。",
+        "channel": "SYNC",
+        "voice_lock_ref": "VOICE-CHAR-CAPTAIN@v1",
+        "est_duration_s": 3.2
+      },
+      {
+        "dialogue_id": "D-SC01-02",
+        "shot_id": "S02",
+        "speaker_asset_id": "CHAR-ENGINEER",
+        "text_verbatim": "机长，点火钥匙交给您，最后一程您来开。",
+        "channel": "SYNC",
+        "voice_lock_ref": "VOICE-CHAR-ENGINEER@v1",
+        "est_duration_s": 2.8
+      }
+    ],
+    "voice_lock_block": [
+      {
+        "voice_lock_ref": "VOICE-CHAR-CAPTAIN@v1",
+        "asset_id": "CHAR-CAPTAIN",
+        "descriptor_verbatim": "VOICE_LOCK_CAPTAIN_v1_placeholder",
+        "sha256": "660aa811e4b03fc965f90cde4dee7ff7a789df22bc1cb839058ccae192f2bfb8"
+      },
+      {
+        "voice_lock_ref": "VOICE-CHAR-ENGINEER@v1",
+        "asset_id": "CHAR-ENGINEER",
+        "descriptor_verbatim": "VOICE_LOCK_ENGINEER_v1_placeholder",
+        "sha256": "eb2f26f8ce23d46642cf98e3c77036d84ca755001d8edb97e7aa549c9d04963c"
+      }
+    ],
+    "constraints": {
+      "aspect_ratio": [
+        9,
+        16
+      ],
+      "adapter": "H3",
+      "forbidden_changes": [
+        "locked_dialogue"
+      ]
+    },
+    "expected_outputs": [
+      "D01",
+      "D02"
+    ],
+    "created_at": "2027-01-02T16:50:00+08:00",
+    "created_by": "agent-producer-placeholder"
+  },
+  "output": {
+    "protocol": "SSCP/0.2.0-proposed",
+    "call_id": "LAOJIZHANG-EP01-director-SCENE_PACKAGE-0001",
+    "status": "REVIEW",
+    "input_freeze_echo": [
+      {
+        "kind": "locked_script",
+        "sha256": "0ed469e9a156123946182dc9e7a33ea3d477f8bbbfa7bef26099fec16a41246e"
+      }
+    ],
+    "outputs": [
+      {
+        "doc_id": "D01",
+        "path": "LAOJIZHANG-EP01-D01.md",
+        "version": "v1",
+        "sha256": "17d046971e7b085c706d3a34864d2a26f481cf4945bb43a5834613da93f89cc8"
+      },
+      {
+        "doc_id": "D02",
+        "path": "LAOJIZHANG-EP01-D02.md",
+        "version": "v1",
+        "sha256": "f0f29c38411753209de9ae574015c3ad702aeda2ba12dff328421c522c73b34a"
+      }
+    ],
+    "producer_approval_required": true,
+    "completed_at": "2027-01-02T17:00:00+08:00",
+    "executor": {
+      "role_id": "director",
+      "identity": "agent-director-placeholder",
+      "kind": "skill"
+    }
+  },
+  "continuity": {
+    "props": [
+      {
+        "prop_id": "PROP-IGNITION-KEY",
+        "initial_holder": "CHAR-ENGINEER",
+        "initial_hand": "LEFT",
+        "initial_position": "CHAR-ENGINEER 左手",
+        "final_disposition": "CHAR-CAPTAIN 带走",
+        "shots": [
+          {
+            "shot_id": "S01",
+            "holder": "CHAR-ENGINEER",
+            "hand": "LEFT"
+          },
+          {
+            "shot_id": "S02",
+            "holder": "CHAR-CAPTAIN",
+            "hand": "RIGHT"
+          }
+        ],
+        "transfers": [
+          {
+            "from_holder": "CHAR-ENGINEER",
+            "to_holder": "CHAR-CAPTAIN",
+            "from_hand": "LEFT",
+            "to_hand": "RIGHT",
+            "at_shot_id": "S02"
+          }
+        ]
+      }
+    ],
+    "hand_actions": [
+      {
+        "action_id": "HA-01",
+        "shot_id": "S02",
+        "character": "CHAR-CAPTAIN",
+        "prop_id": "PROP-IGNITION-KEY",
+        "hand_before": "NONE",
+        "hand_during": "RIGHT",
+        "hand_after": "RIGHT",
+        "transfer_event_ref": "PROP-IGNITION-KEY@S02"
+      }
+    ],
+    "time_triggers": [
+      {
+        "event_id": "EV-01",
+        "shot_id": "S02",
+        "primary_trigger_type": "ACTION_STATE",
+        "trigger_action_condition": "CHAR-ENGINEER 递出点火钥匙后"
+      }
+    ]
+  },
+  "review_records": [
+    {
+      "review_id": "REV-01",
+      "subject": "LAOJIZHANG-EP01-D01.md",
+      "subject_sha256": "17d046971e7b085c706d3a34864d2a26f481cf4945bb43a5834613da93f89cc8",
+      "producer_identity": "agent-director-placeholder",
+      "reviewer_identity": "agent-reviewer-placeholder",
+      "rule_version": "SSCP/0.2.0-proposed",
+      "checks": [
+        {
+          "name": "dialogue_verbatim",
+          "result": "PASS"
+        }
+      ],
+      "defect_return_basis": null,
+      "reviewed_at": "2027-01-02T17:10:00+08:00",
+      "final_status": "ACCEPTED"
+    }
+  ],
+  "writes": [
+    {
+      "path": "LAOJIZHANG-EP01-D01.md",
+      "writer_identity": "agent-director-placeholder",
+      "writer_role_id": "director"
+    },
+    {
+      "path": "LAOJIZHANG-EP01-continuity.json",
+      "writer_identity": "agent-coordinator-placeholder",
+      "writer_role_id": "coordinator"
+    },
+    {
+      "path": "LAOJIZHANG-EP01-D01.md",
+      "writer_identity": "agent-writer-placeholder",
+      "writer_role_id": "writer"
+    }
+  ],
+  "gate": {
+    "from_gate": "G0",
+    "advance_to": "G1",
+    "approvals": [
+      {
+        "gate": "G0",
+        "approved": true,
+        "approver_role": "producer_approval",
+        "subject_sha256": "0ed469e9a156123946182dc9e7a33ea3d477f8bbbfa7bef26099fec16a41246e"
+      }
+    ]
+  },
+  "change": {
+    "changed_type": "DIALOGUE",
+    "hit_keys": {
+      "scene_ids": [
+        "SC01"
+      ],
+      "shot_ids": [
+        "S01"
+      ],
+      "dialogue_ids": [
+        "D-SC01-01"
+      ]
+    },
+    "declared_invalidated": [
+      {
+        "object_type": "DIALOGUE"
+      },
+      {
+        "object_type": "DIRECTOR_DESIGN_D01_D03"
+      },
+      {
+        "object_type": "STORYBOARD_D04_D06"
+      },
+      {
+        "object_type": "KEYFRAME_D07"
+      },
+      {
+        "object_type": "PROMPT_D08"
+      },
+      {
+        "object_type": "GENERATED_MEDIA"
+      },
+      {
+        "object_type": "EDIT_FILM"
+      },
+      {
+        "object_type": "RELEASE_PACKAGE"
+      }
+    ]
+  }
+}
