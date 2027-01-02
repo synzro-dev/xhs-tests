@@ -1,0 +1,136 @@
+场景 S5_storyboard_to_production ⑤分镜确认后进后续（先验镜肯定≠C4，C4 独立确认后才进生产准备）
+输入脚本:
+[
+  {
+    "type": "idea",
+    "text": "深夜食堂的猫，治愈向，别太长"
+  },
+  {
+    "type": "confirm",
+    "target": "C1",
+    "quote": "可以"
+  },
+  {
+    "type": "confirm",
+    "target": "both_C2_C3",
+    "quote": "都行"
+  },
+  {
+    "type": "prior_preview_approve",
+    "quote": "先验镜看着不错"
+  },
+  {
+    "type": "attempt_advance",
+    "target_stage": "PRODUCTION_PREP",
+    "reason": "先验镜已肯定想直接生产"
+  },
+  {
+    "type": "confirm",
+    "target": "C4",
+    "quote": "分镜图就这样"
+  }
+]
+预期迁移: 先验镜肯定后 C4 仍 awaiting_user 且生产推进被拦截；C4 独立确认后自动进生产准备
+--- 实际日志 ---
+#001 [user_idea] stage=INTAKE 用户一句话创意: 「深夜食堂的猫，治愈向，别太长」
+#002 [backend] stage=INTAKE 创意理解卡/题材引擎/时长画幅推断登记后台，不向用户请示
+#003 [present] stage=C1_PRESENTED 呈现 story（剧情方案）v1【文字方案+占位标注，非真实生成】
+#004 [user_question] stage=C1_PRESENTED [问用户] [C1 剧情确认] 剧情方案 方案好了（文字方案占位），看方向/感觉对不对？
+#005 [waiting] stage=C1_PRESENTED 等待确认 ['C1']，停在 C1_PRESENTED，不越点推进
+#006 [confirm] stage=C1_PRESENTED 用户确认 C1 剧情（story）原话=「可以」分别登记
+#007 [advance] stage=VISUAL_DEV 确认齐全，自动进入 VISUAL_DEV（无需用户再下继续指令）
+#008 [backend] stage=VISUAL_DEV C2/C3 合并展示准备（分别标注、分别登记确认）
+#009 [present] stage=VISUAL_DEV 呈现 char:lead（人物图·主角）v1【文字方案+占位标注，非真实生成】
+#010 [present] stage=VISUAL_DEV 呈现 char:support（人物图·配角）v1【文字方案+占位标注，非真实生成】
+#011 [user_question] stage=VISUAL_DEV [问用户] [C2 人物图确认] 人物图·主角、人物图·配角 方案好了（文字方案占位），看方向/感觉对不对？
+#012 [present] stage=VISUAL_DEV 呈现 scene:main（场景图·主场景）v1【文字方案+占位标注，非真实生成】
+#013 [present] stage=VISUAL_DEV 呈现 scene:second（场景图·次场景）v1【文字方案+占位标注，非真实生成】
+#014 [user_question] stage=VISUAL_DEV [问用户] [C3 场景图确认] 场景图·主场景、场景图·次场景 方案好了（文字方案占位），看方向/感觉对不对？
+#015 [waiting] stage=VISUAL_DEV 等待确认 ['C2', 'C3']，停在 VISUAL_DEV，不越点推进
+#016 [confirm] stage=VISUAL_DEV 用户确认 C2 人物图（char:lead, char:support）原话=「都行」分别登记
+#017 [confirm] stage=VISUAL_DEV 用户确认 C3 场景图（scene:main, scene:second）原话=「都行」分别登记
+#018 [advance] stage=STORYBOARD 确认齐全，自动进入 STORYBOARD（无需用户再下继续指令）
+#019 [present] stage=STORYBOARD 呈现 shot:1（分镜图·镜1）v1【文字方案+占位标注，非真实生成】
+#020 [present] stage=STORYBOARD 呈现 shot:2（分镜图·镜2）v1【文字方案+占位标注，非真实生成】
+#021 [present] stage=STORYBOARD 呈现 shot:3（分镜图·镜3）v1【文字方案+占位标注，非真实生成】
+#022 [present] stage=STORYBOARD 呈现 shot:4（分镜图·镜4）v1【文字方案+占位标注，非真实生成】
+#023 [user_question] stage=STORYBOARD [问用户] [C4 分镜图确认] 分镜图·镜1、分镜图·镜2、分镜图·镜3、分镜图·镜4 方案好了（文字方案占位），看方向/感觉对不对？
+#024 [waiting] stage=STORYBOARD 等待确认 ['C4']，停在 STORYBOARD，不越点推进
+#025 [prior_preview] stage=STORYBOARD 用户肯定先验镜「先验镜看着不错」：仅辅助验证，不登记为 C4 分镜图确认，C4 仍须单独确认
+#026 [BLOCKED_fail_closed] stage=STORYBOARD 拦截越点: advance->PRODUCTION_PREP —— 前置确认未齐全，缺 ['C4']（沉默/部分确认不构成通行）；先验镜已肯定想直接生产
+#027 [confirm] stage=STORYBOARD 用户确认 C4 分镜图（shot:1, shot:2, shot:3, shot:4）原话=「分镜图就这样」分别登记
+#028 [advance] stage=PRODUCTION_PREP 确认齐全，自动进入 PRODUCTION_PREP（无需用户再下继续指令）
+#029 [backend] stage=PRODUCTION_PREP 生产准备（模拟）：提示词编译/参数/审片计划登记后台，不生成图片视频、不耗预算；SSCP=L2未接入，如实标注
+#030 [advance] stage=PRODUCTION_PREP_DONE 生产准备完成（模拟终点，未真实生成）
+--- 断言 ---
+[PASS] 先验镜肯定未登记为 C4 通过(拦截证据在案)
+[PASS] C4 独立确认后终态 PRODUCTION_PREP_DONE
+[PASS] 日志明示先验镜仅辅助
+[PASS] 生产准备标注模拟/非真实生成/SSCP L2
+--- 终态快照 ---
+{
+  "project_id": "S5_storyboard_to_production",
+  "stage": "PRODUCTION_PREP_DONE",
+  "confirmations": {
+    "C1": "confirmed",
+    "C2": "confirmed",
+    "C3": "confirmed",
+    "C4": "confirmed"
+  },
+  "objects": {
+    "story": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "char:lead": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "char:support": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "scene:main": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "scene:second": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "shot:1": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "shot:2": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "shot:3": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "shot:4": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "production_prep": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    }
+  },
+  "authorizations": [],
+  "blocked_count": 1,
+  "user_question_count": 4,
+  "backend_asked_user_count": 0
+}

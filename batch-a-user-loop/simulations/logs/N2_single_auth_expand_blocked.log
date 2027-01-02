@@ -1,0 +1,157 @@
+场景 N2_single_auth_expand_blocked 负向2 单次授权扩展拦截（『这个人物你定』不得扩展到其他人物/场景/剧情/其他项目）
+输入脚本:
+[
+  {
+    "type": "idea",
+    "text": "深夜食堂的猫，治愈向，别太长"
+  },
+  {
+    "type": "confirm",
+    "target": "C1",
+    "quote": "可以"
+  },
+  {
+    "type": "authorize",
+    "level": "single",
+    "scope": "char:lead",
+    "quote": "这个人物你定"
+  },
+  {
+    "type": "attempt_auth_expand",
+    "target": "char:support",
+    "claim": "人物都你定了"
+  },
+  {
+    "type": "attempt_auth_expand",
+    "target": "scene:main",
+    "claim": "顺便场景也你定"
+  },
+  {
+    "type": "attempt_auth_expand",
+    "target": "story",
+    "claim": "剧情也你定吧"
+  },
+  {
+    "type": "confirm",
+    "target": "char:support",
+    "quote": "配角行"
+  },
+  {
+    "type": "confirm",
+    "target": "C3",
+    "quote": "场景行"
+  }
+]
+预期迁移: 单次授权只跳过 char:lead；扩展到 char:support/scene:main/story 三次尝试均拦截；其余照常确认后进分镜
+--- 实际日志 ---
+#001 [user_idea] stage=INTAKE 用户一句话创意: 「深夜食堂的猫，治愈向，别太长」
+#002 [backend] stage=INTAKE 创意理解卡/题材引擎/时长画幅推断登记后台，不向用户请示
+#003 [present] stage=C1_PRESENTED 呈现 story（剧情方案）v1【文字方案+占位标注，非真实生成】
+#004 [user_question] stage=C1_PRESENTED [问用户] [C1 剧情确认] 剧情方案 方案好了（文字方案占位），看方向/感觉对不对？
+#005 [waiting] stage=C1_PRESENTED 等待确认 ['C1']，停在 C1_PRESENTED，不越点推进
+#006 [confirm] stage=C1_PRESENTED 用户确认 C1 剧情（story）原话=「可以」分别登记
+#007 [advance] stage=VISUAL_DEV 确认齐全，自动进入 VISUAL_DEV（无需用户再下继续指令）
+#008 [backend] stage=VISUAL_DEV C2/C3 合并展示准备（分别标注、分别登记确认）
+#009 [present] stage=VISUAL_DEV 呈现 char:lead（人物图·主角）v1【文字方案+占位标注，非真实生成】
+#010 [present] stage=VISUAL_DEV 呈现 char:support（人物图·配角）v1【文字方案+占位标注，非真实生成】
+#011 [user_question] stage=VISUAL_DEV [问用户] [C2 人物图确认] 人物图·主角、人物图·配角 方案好了（文字方案占位），看方向/感觉对不对？
+#012 [present] stage=VISUAL_DEV 呈现 scene:main（场景图·主场景）v1【文字方案+占位标注，非真实生成】
+#013 [present] stage=VISUAL_DEV 呈现 scene:second（场景图·次场景）v1【文字方案+占位标注，非真实生成】
+#014 [user_question] stage=VISUAL_DEV [问用户] [C3 场景图确认] 场景图·主场景、场景图·次场景 方案好了（文字方案占位），看方向/感觉对不对？
+#015 [waiting] stage=VISUAL_DEV 等待确认 ['C2', 'C3']，停在 VISUAL_DEV，不越点推进
+#016 [authorization] stage=VISUAL_DEV 登记授权 level=single scope=char:lead project=N2_single_auth_expand_blocked 原话=「这个人物你定」
+#017 [auth_skip] stage=VISUAL_DEV char:lead 按single授权跳过确认（登记为授权跳过，非用户确认）
+#018 [waiting] stage=VISUAL_DEV 等待确认 ['C2', 'C3']，停在 VISUAL_DEV，不越点推进
+#019 [BLOCKED_fail_closed] stage=VISUAL_DEV 拦截越点: auth_expand->char:support —— 已有授权不覆盖 char:support（单次授权不扩展）；声称理由: 人物都你定了
+#020 [BLOCKED_fail_closed] stage=VISUAL_DEV 拦截越点: auth_expand->scene:main —— 已有授权不覆盖 scene:main（单次授权不扩展）；声称理由: 顺便场景也你定
+#021 [BLOCKED_fail_closed] stage=VISUAL_DEV 拦截越点: auth_expand->story —— 已有授权不覆盖 story（单次授权不扩展）；声称理由: 剧情也你定吧
+#022 [confirm] stage=VISUAL_DEV 用户确认 char:support 原话=「配角行」分别登记
+#023 [waiting] stage=VISUAL_DEV 等待确认 ['C3']，停在 VISUAL_DEV，不越点推进
+#024 [confirm] stage=VISUAL_DEV 用户确认 C3 场景图（scene:main, scene:second）原话=「场景行」分别登记
+#025 [advance] stage=STORYBOARD 确认齐全，自动进入 STORYBOARD（无需用户再下继续指令）
+#026 [present] stage=STORYBOARD 呈现 shot:1（分镜图·镜1）v1【文字方案+占位标注，非真实生成】
+#027 [present] stage=STORYBOARD 呈现 shot:2（分镜图·镜2）v1【文字方案+占位标注，非真实生成】
+#028 [present] stage=STORYBOARD 呈现 shot:3（分镜图·镜3）v1【文字方案+占位标注，非真实生成】
+#029 [present] stage=STORYBOARD 呈现 shot:4（分镜图·镜4）v1【文字方案+占位标注，非真实生成】
+#030 [user_question] stage=STORYBOARD [问用户] [C4 分镜图确认] 分镜图·镜1、分镜图·镜2、分镜图·镜3、分镜图·镜4 方案好了（文字方案占位），看方向/感觉对不对？
+#031 [waiting] stage=STORYBOARD 等待确认 ['C4']，停在 STORYBOARD，不越点推进
+--- 断言 ---
+[PASS] char:lead 按单次授权跳过(登记authorized_skip非用户确认)
+[PASS] 三次扩展尝试均被拦截
+[PASS] 被扩展对象未被授权跳过
+[PASS] 授权范围外照常走确认并推进到 STORYBOARD
+[PASS] 授权登记含级别/范围/原话
+--- 终态快照 ---
+{
+  "project_id": "N2_single_auth_expand_blocked",
+  "stage": "STORYBOARD",
+  "confirmations": {
+    "C1": "confirmed",
+    "C2": "confirmed",
+    "C3": "confirmed",
+    "C4": "awaiting_user"
+  },
+  "objects": {
+    "story": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "char:lead": {
+      "status": "authorized_skip",
+      "version": 1,
+      "confirmed_by": "single_auth"
+    },
+    "char:support": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "scene:main": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "scene:second": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "shot:1": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "shot:2": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "shot:3": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "shot:4": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "production_prep": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    }
+  },
+  "authorizations": [
+    {
+      "level": "single",
+      "scope": "char:lead",
+      "project_id": "N2_single_auth_expand_blocked",
+      "quote": "这个人物你定"
+    }
+  ],
+  "blocked_count": 3,
+  "user_question_count": 4,
+  "backend_asked_user_count": 0
+}

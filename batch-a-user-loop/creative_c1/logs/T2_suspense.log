@@ -1,0 +1,94 @@
+悬疑 C1实证
+创意原文: 来个悬疑的，独居女生每晚听见隔壁有拖椅子的声音，可隔壁早就没人住了。不要血腥，靠氛围吓人。
+--- 日志 ---
+#001 [user_idea] stage=INTAKE 用户一句话创意: 「来个悬疑的，独居女生每晚听见隔壁有拖椅子的声音，可隔壁早就没人住了。不要血腥，靠氛围吓人。」
+#002 [user_question] stage=INTAKE [问用户] [关键问题] 结局想要『有合理解释但细思极恐』、还是『始终没解释』？（我推荐前者，余味更长）
+#003 [backend] stage=INTAKE 创意理解卡/题材引擎/时长画幅推断登记后台，不向用户请示
+#004 [present] stage=C1_PRESENTED 呈现 story（剧情方案）v1【文字方案+占位标注，非真实生成】
+#005 [user_question] stage=C1_PRESENTED [问用户] [C1 剧情确认] 剧情方案 方案好了（文字方案占位），看方向/感觉对不对？
+#006 [waiting] stage=C1_PRESENTED 等待确认 ['C1']，停在 C1_PRESENTED，不越点推进
+#007 [backend] stage=C1_PRESENTED [gate] C1方案后台登记(Gate/SHA/题材引擎)，未向用户请示（后台自主，未向用户请示）
+#008 [confirm] stage=C1_PRESENTED 用户确认 C1 剧情（story）原话=「有解释但细思极恐那个，就它了」分别登记
+#009 [advance] stage=VISUAL_DEV 确认齐全，自动进入 VISUAL_DEV（无需用户再下继续指令）
+#010 [backend] stage=VISUAL_DEV C2/C3 合并展示准备（分别标注、分别登记确认）
+#011 [present] stage=VISUAL_DEV 呈现 char:lead（人物图·主角）v1【文字方案+占位标注，非真实生成】
+#012 [present] stage=VISUAL_DEV 呈现 char:support（人物图·配角）v1【文字方案+占位标注，非真实生成】
+#013 [user_question] stage=VISUAL_DEV [问用户] [C2 人物图确认] 人物图·主角、人物图·配角 方案好了（文字方案占位），看方向/感觉对不对？
+#014 [present] stage=VISUAL_DEV 呈现 scene:main（场景图·主场景）v1【文字方案+占位标注，非真实生成】
+#015 [present] stage=VISUAL_DEV 呈现 scene:second（场景图·次场景）v1【文字方案+占位标注，非真实生成】
+#016 [user_question] stage=VISUAL_DEV [问用户] [C3 场景图确认] 场景图·主场景、场景图·次场景 方案好了（文字方案占位），看方向/感觉对不对？
+#017 [waiting] stage=VISUAL_DEV 等待确认 ['C2', 'C3']，停在 VISUAL_DEV，不越点推进
+--- 断言 ---
+[PASS] 到达C1展示点并经模拟用户确认
+[PASS] 确认后自动推进到C2/C3展示(VISUAL_DEV)
+[PASS] C2/C3为文字占位待分别确认(未越点)
+[PASS] 关键问题<=2
+[PASS] 后台事项未向用户请示
+[PASS] 无拦截/无越点
+--- 终态 ---
+{
+  "project_id": "T2_suspense",
+  "stage": "VISUAL_DEV",
+  "confirmations": {
+    "C1": "confirmed",
+    "C2": "awaiting_user",
+    "C3": "awaiting_user",
+    "C4": "not_started"
+  },
+  "objects": {
+    "story": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "char:lead": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "char:support": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "scene:main": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "scene:second": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "shot:1": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:2": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:3": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:4": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "production_prep": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    }
+  },
+  "authorizations": [],
+  "blocked_count": 0,
+  "user_question_count": 4,
+  "backend_asked_user_count": 0
+}

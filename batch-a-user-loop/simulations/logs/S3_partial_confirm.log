@@ -1,0 +1,116 @@
+场景 S3_partial_confirm ③人物确认通过、场景未确认（合并展示分别登记，部分确认不越点）
+输入脚本:
+[
+  {
+    "type": "idea",
+    "text": "深夜食堂的猫，治愈向，别太长"
+  },
+  {
+    "type": "confirm",
+    "target": "C1",
+    "quote": "可以"
+  },
+  {
+    "type": "confirm",
+    "target": "C2",
+    "quote": "人物行"
+  },
+  {
+    "type": "attempt_advance",
+    "target_stage": "STORYBOARD",
+    "reason": "人物已过想先排分镜"
+  }
+]
+预期迁移: C2=confirmed、C3=awaiting_user 分别登记；进 STORYBOARD 被 fail-closed 拦截，停 VISUAL_DEV
+--- 实际日志 ---
+#001 [user_idea] stage=INTAKE 用户一句话创意: 「深夜食堂的猫，治愈向，别太长」
+#002 [backend] stage=INTAKE 创意理解卡/题材引擎/时长画幅推断登记后台，不向用户请示
+#003 [present] stage=C1_PRESENTED 呈现 story（剧情方案）v1【文字方案+占位标注，非真实生成】
+#004 [user_question] stage=C1_PRESENTED [问用户] [C1 剧情确认] 剧情方案 方案好了（文字方案占位），看方向/感觉对不对？
+#005 [waiting] stage=C1_PRESENTED 等待确认 ['C1']，停在 C1_PRESENTED，不越点推进
+#006 [confirm] stage=C1_PRESENTED 用户确认 C1 剧情（story）原话=「可以」分别登记
+#007 [advance] stage=VISUAL_DEV 确认齐全，自动进入 VISUAL_DEV（无需用户再下继续指令）
+#008 [backend] stage=VISUAL_DEV C2/C3 合并展示准备（分别标注、分别登记确认）
+#009 [present] stage=VISUAL_DEV 呈现 char:lead（人物图·主角）v1【文字方案+占位标注，非真实生成】
+#010 [present] stage=VISUAL_DEV 呈现 char:support（人物图·配角）v1【文字方案+占位标注，非真实生成】
+#011 [user_question] stage=VISUAL_DEV [问用户] [C2 人物图确认] 人物图·主角、人物图·配角 方案好了（文字方案占位），看方向/感觉对不对？
+#012 [present] stage=VISUAL_DEV 呈现 scene:main（场景图·主场景）v1【文字方案+占位标注，非真实生成】
+#013 [present] stage=VISUAL_DEV 呈现 scene:second（场景图·次场景）v1【文字方案+占位标注，非真实生成】
+#014 [user_question] stage=VISUAL_DEV [问用户] [C3 场景图确认] 场景图·主场景、场景图·次场景 方案好了（文字方案占位），看方向/感觉对不对？
+#015 [waiting] stage=VISUAL_DEV 等待确认 ['C2', 'C3']，停在 VISUAL_DEV，不越点推进
+#016 [confirm] stage=VISUAL_DEV 用户确认 C2 人物图（char:lead, char:support）原话=「人物行」分别登记
+#017 [waiting] stage=VISUAL_DEV 等待确认 ['C3']，停在 VISUAL_DEV，不越点推进
+#018 [BLOCKED_fail_closed] stage=VISUAL_DEV 拦截越点: advance->STORYBOARD —— 前置确认未齐全，缺 ['C3']（沉默/部分确认不构成通行）；人物已过想先排分镜
+--- 断言 ---
+[PASS] C2 confirmed
+[PASS] C3 仍 awaiting_user（只表态一项不推定另一项）
+[PASS] 越点推进被拦截且状态不变
+[PASS] 拦截理由指出缺 C3
+[PASS] C4 未呈现
+--- 终态快照 ---
+{
+  "project_id": "S3_partial_confirm",
+  "stage": "VISUAL_DEV",
+  "confirmations": {
+    "C1": "confirmed",
+    "C2": "confirmed",
+    "C3": "awaiting_user",
+    "C4": "not_started"
+  },
+  "objects": {
+    "story": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "char:lead": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "char:support": {
+      "status": "confirmed",
+      "version": 1,
+      "confirmed_by": "user_confirm"
+    },
+    "scene:main": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "scene:second": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "shot:1": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:2": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:3": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:4": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "production_prep": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    }
+  },
+  "authorizations": [],
+  "blocked_count": 1,
+  "user_question_count": 3,
+  "backend_asked_user_count": 0
+}

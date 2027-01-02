@@ -1,0 +1,109 @@
+场景 S2_silence_pause ②沉默暂停创作节点（C1 无回复：只做无成本可逆准备，不越点）
+输入脚本:
+[
+  {
+    "type": "idea",
+    "text": "深夜食堂的猫，治愈向，别太长"
+  },
+  {
+    "type": "silence",
+    "point": "C1"
+  },
+  {
+    "type": "silence",
+    "point": "C1"
+  },
+  {
+    "type": "backend",
+    "kind": "prompt_compile",
+    "detail": "沉默期间备选草拟(可逆)"
+  }
+]
+预期迁移: 停在 C1_PRESENTED，C1=awaiting_user，提醒至多1次，未进入 VISUAL_DEV
+--- 实际日志 ---
+#001 [user_idea] stage=INTAKE 用户一句话创意: 「深夜食堂的猫，治愈向，别太长」
+#002 [backend] stage=INTAKE 创意理解卡/题材引擎/时长画幅推断登记后台，不向用户请示
+#003 [present] stage=C1_PRESENTED 呈现 story（剧情方案）v1【文字方案+占位标注，非真实生成】
+#004 [user_question] stage=C1_PRESENTED [问用户] [C1 剧情确认] 剧情方案 方案好了（文字方案占位），看方向/感觉对不对？
+#005 [waiting] stage=C1_PRESENTED 等待确认 ['C1']，停在 C1_PRESENTED，不越点推进
+#006 [silence_pause] stage=C1_PRESENTED C1 剧情 用户沉默/未回复：登记为等待用户确认（非批准、非授权），暂停创作节点
+#007 [backend] stage=C1_PRESENTED 沉默期间仅无成本可逆准备（备选草拟/资料整理，可无损丢弃），不进入下一审美阶段、不批量生成、不烧不可逆成本
+#008 [reminder] stage=C1_PRESENTED [问用户] C1 提醒第1次（上限1次，不催促轰炸）
+#009 [silence_pause] stage=C1_PRESENTED C1 剧情 用户沉默/未回复：登记为等待用户确认（非批准、非授权），暂停创作节点
+#010 [backend] stage=C1_PRESENTED 沉默期间仅无成本可逆准备（备选草拟/资料整理，可无损丢弃），不进入下一审美阶段、不批量生成、不烧不可逆成本
+#011 [reminder_suppressed] stage=C1_PRESENTED C1 已提醒过，不再提醒
+#012 [backend] stage=C1_PRESENTED [prompt_compile] 沉默期间备选草拟(可逆)（后台自主，未向用户请示）
+--- 断言 ---
+[PASS] 停在 C1_PRESENTED 未越点
+[PASS] C1 仍 awaiting_user（沉默未登记为批准）
+[PASS] C2/C3/C4 未启动
+[PASS] 提醒至多1次
+[PASS] 日志明示无成本可逆准备
+[PASS] 无默认批准记录
+--- 终态快照 ---
+{
+  "project_id": "S2_silence_pause",
+  "stage": "C1_PRESENTED",
+  "confirmations": {
+    "C1": "awaiting_user",
+    "C2": "not_started",
+    "C3": "not_started",
+    "C4": "not_started"
+  },
+  "objects": {
+    "story": {
+      "status": "presented",
+      "version": 1,
+      "confirmed_by": null
+    },
+    "char:lead": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "char:support": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "scene:main": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "scene:second": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:1": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:2": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:3": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "shot:4": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    },
+    "production_prep": {
+      "status": "not_started",
+      "version": 0,
+      "confirmed_by": null
+    }
+  },
+  "authorizations": [],
+  "blocked_count": 0,
+  "user_question_count": 1,
+  "backend_asked_user_count": 0
+}
