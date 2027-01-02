@@ -1,0 +1,356 @@
+D:\muse-3d\blender-demo\suspense-previz\scene_suspense_previz.py:79: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+D:\muse-3d\blender-demo\suspense-previz\scene_suspense_previz.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True
+Info: Saved as "suspense_previz.blend"
+SAVED blend
+00:07.453  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\S1_key.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\S1_key.png frame=22 6.8s
+00:14.359  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\S2_key.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\S2_key.png frame=62 6.9s
+00:21.437  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\S3_key.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\S3_key.png frame=102 7.1s
+00:28.359  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\S4_key.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\S4_key.png frame=132 6.9s
+00:35.265  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\S5_key.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\S5_key.png frame=152 6.9s
+00:36.640  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0001.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0001.png frame=1 1.4s
+00:37.984  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0002.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0002.png frame=2 1.3s
+00:39.328  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0003.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0003.png frame=3 1.3s
+00:40.703  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0004.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0004.png frame=4 1.4s
+00:42.031  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0005.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0005.png frame=5 1.3s
+00:43.390  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0006.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0006.png frame=6 1.4s
+00:44.781  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0007.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0007.png frame=7 1.4s
+00:46.187  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0008.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0008.png frame=8 1.4s
+00:47.531  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0009.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0009.png frame=9 1.3s
+00:48.890  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0010.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0010.png frame=10 1.4s
+00:50.250  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0011.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0011.png frame=11 1.4s
+00:51.609  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0012.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0012.png frame=12 1.4s
+00:52.984  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0013.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0013.png frame=13 1.4s
+00:54.343  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0014.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0014.png frame=14 1.3s
+00:55.703  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0015.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0015.png frame=15 1.4s
+00:57.062  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0016.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0016.png frame=16 1.4s
+00:58.406  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0017.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0017.png frame=17 1.3s
+00:59.734  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0018.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0018.png frame=18 1.3s
+01:01.093  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0019.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0019.png frame=19 1.4s
+01:02.422  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0020.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0020.png frame=20 1.3s
+01:03.765  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0021.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0021.png frame=21 1.3s
+01:05.125  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0022.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0022.png frame=22 1.4s
+01:06.484  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0023.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0023.png frame=23 1.4s
+01:07.828  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0024.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0024.png frame=24 1.3s
+01:09.156  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0025.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0025.png frame=25 1.3s
+01:10.500  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0026.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0026.png frame=26 1.3s
+01:11.875  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0027.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0027.png frame=27 1.4s
+01:13.234  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0028.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0028.png frame=28 1.4s
+01:14.593  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0029.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0029.png frame=29 1.3s
+01:15.953  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0030.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0030.png frame=30 1.4s
+01:17.312  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0031.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0031.png frame=31 1.4s
+01:18.687  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0032.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0032.png frame=32 1.4s
+01:20.062  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0033.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0033.png frame=33 1.4s
+01:21.437  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0034.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0034.png frame=34 1.4s
+01:22.828  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0035.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0035.png frame=35 1.4s
+01:24.218  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0036.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0036.png frame=36 1.4s
+01:25.593  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0037.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0037.png frame=37 1.4s
+01:27.000  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0038.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0038.png frame=38 1.4s
+01:28.359  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0039.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0039.png frame=39 1.4s
+01:29.718  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0040.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0040.png frame=40 1.4s
+01:31.078  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0041.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0041.png frame=41 1.4s
+01:32.437  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0042.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0042.png frame=42 1.4s
+01:33.812  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0043.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0043.png frame=43 1.4s
+01:35.187  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0044.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0044.png frame=44 1.4s
+01:36.578  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0045.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0045.png frame=45 1.4s
+01:37.953  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0046.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0046.png frame=46 1.4s
+01:39.281  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0047.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0047.png frame=47 1.3s
+01:40.625  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0048.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0048.png frame=48 1.3s
+01:41.984  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0049.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0049.png frame=49 1.4s
+01:43.343  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0050.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0050.png frame=50 1.4s
+01:44.687  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0051.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0051.png frame=51 1.3s
+01:46.062  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0052.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0052.png frame=52 1.4s
+01:47.422  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0053.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0053.png frame=53 1.4s
+01:48.765  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0054.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0054.png frame=54 1.3s
+01:50.109  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0055.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0055.png frame=55 1.3s
+01:51.453  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0056.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0056.png frame=56 1.3s
+01:52.828  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0057.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0057.png frame=57 1.4s
+01:54.156  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0058.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0058.png frame=58 1.3s
+01:55.515  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0059.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0059.png frame=59 1.4s
+01:56.875  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0060.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0060.png frame=60 1.4s
+01:58.218  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0061.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0061.png frame=61 1.3s
+01:59.562  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0062.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0062.png frame=62 1.3s
+02:00.906  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0063.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0063.png frame=63 1.3s
+02:02.234  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0064.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0064.png frame=64 1.3s
+02:03.578  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0065.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0065.png frame=65 1.3s
+02:04.922  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0066.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0066.png frame=66 1.3s
+02:06.297  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0067.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0067.png frame=67 1.4s
+02:07.640  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0068.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0068.png frame=68 1.3s
+02:09.000  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0069.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0069.png frame=69 1.3s
+02:10.328  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0070.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0070.png frame=70 1.3s
+02:11.656  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0071.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0071.png frame=71 1.3s
+02:13.015  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0072.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0072.png frame=72 1.3s
+02:14.375  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0073.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0073.png frame=73 1.4s
+02:15.718  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0074.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0074.png frame=74 1.3s
+02:17.062  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0075.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0075.png frame=75 1.3s
+02:18.422  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0076.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0076.png frame=76 1.3s
+02:19.750  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0077.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0077.png frame=77 1.3s
+02:21.093  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0078.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0078.png frame=78 1.3s
+02:22.437  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0079.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0079.png frame=79 1.3s
+02:23.828  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0080.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0080.png frame=80 1.4s
+02:25.187  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0081.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0081.png frame=81 1.3s
+02:26.547  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0082.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0082.png frame=82 1.4s
+02:27.922  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0083.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0083.png frame=83 1.4s
+02:29.297  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0084.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0084.png frame=84 1.4s
+02:30.672  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0085.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0085.png frame=85 1.4s
+02:32.031  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0086.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0086.png frame=86 1.4s
+02:33.406  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0087.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0087.png frame=87 1.4s
+02:34.797  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0088.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0088.png frame=88 1.4s
+02:36.187  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0089.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0089.png frame=89 1.4s
+02:37.547  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0090.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0090.png frame=90 1.4s
+02:38.922  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0091.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0091.png frame=91 1.4s
+02:40.281  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0092.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0092.png frame=92 1.3s
+02:41.656  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0093.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0093.png frame=93 1.4s
+02:43.031  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0094.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0094.png frame=94 1.4s
+02:44.453  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0095.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0095.png frame=95 1.4s
+02:45.843  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0096.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0096.png frame=96 1.4s
+02:47.234  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0097.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0097.png frame=97 1.4s
+02:48.609  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0098.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0098.png frame=98 1.4s
+02:49.984  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0099.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0099.png frame=99 1.4s
+02:51.343  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0100.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0100.png frame=100 1.4s
+02:52.703  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0101.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0101.png frame=101 1.4s
+02:54.109  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0102.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0102.png frame=102 1.4s
+02:55.468  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0103.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0103.png frame=103 1.4s
+02:56.843  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0104.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0104.png frame=104 1.4s
+02:58.234  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0105.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0105.png frame=105 1.4s
+02:59.609  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0106.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0106.png frame=106 1.4s
+03:00.968  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0107.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0107.png frame=107 1.4s
+03:02.328  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0108.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0108.png frame=108 1.4s
+03:03.687  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0109.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0109.png frame=109 1.4s
+03:05.078  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0110.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0110.png frame=110 1.4s
+03:06.468  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0111.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0111.png frame=111 1.4s
+03:07.843  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0112.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0112.png frame=112 1.4s
+03:09.218  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0113.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0113.png frame=113 1.4s
+03:10.578  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0114.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0114.png frame=114 1.4s
+03:11.953  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0115.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0115.png frame=115 1.4s
+03:13.328  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0116.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0116.png frame=116 1.4s
+03:14.734  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0117.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0117.png frame=117 1.4s
+03:16.125  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0118.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0118.png frame=118 1.4s
+03:17.500  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0119.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0119.png frame=119 1.4s
+03:18.859  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0120.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0120.png frame=120 1.4s
+03:20.234  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0121.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0121.png frame=121 1.4s
+03:21.609  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0122.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0122.png frame=122 1.4s
+03:22.953  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0123.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0123.png frame=123 1.4s
+03:24.328  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0124.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0124.png frame=124 1.4s
+03:25.718  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0125.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0125.png frame=125 1.4s
+03:27.093  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0126.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0126.png frame=126 1.4s
+03:28.453  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0127.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0127.png frame=127 1.4s
+03:29.828  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0128.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0128.png frame=128 1.4s
+03:31.187  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0129.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0129.png frame=129 1.4s
+03:32.547  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0130.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0130.png frame=130 1.4s
+03:33.922  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0131.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0131.png frame=131 1.4s
+03:35.297  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0132.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0132.png frame=132 1.4s
+03:36.718  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0133.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0133.png frame=133 1.4s
+03:38.125  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0134.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0134.png frame=134 1.4s
+03:39.547  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0135.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0135.png frame=135 1.4s
+03:40.953  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0136.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0136.png frame=136 1.4s
+03:42.359  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0137.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0137.png frame=137 1.4s
+03:43.750  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0138.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0138.png frame=138 1.4s
+03:45.156  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0139.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0139.png frame=139 1.4s
+03:46.562  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0140.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0140.png frame=140 1.4s
+03:47.937  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0141.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0141.png frame=141 1.4s
+03:49.297  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0142.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0142.png frame=142 1.4s
+03:50.656  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0143.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0143.png frame=143 1.4s
+03:52.031  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0144.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0144.png frame=144 1.4s
+03:53.422  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0145.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0145.png frame=145 1.4s
+03:54.781  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0146.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0146.png frame=146 1.4s
+03:56.172  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0147.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0147.png frame=147 1.4s
+03:57.531  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0148.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0148.png frame=148 1.4s
+03:58.906  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0149.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0149.png frame=149 1.4s
+04:00.265  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0150.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0150.png frame=150 1.4s
+04:01.640  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0151.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0151.png frame=151 1.4s
+04:03.000  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0152.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0152.png frame=152 1.4s
+04:04.359  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0153.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0153.png frame=153 1.3s
+04:05.734  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0154.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0154.png frame=154 1.4s
+04:07.109  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0155.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0155.png frame=155 1.4s
+04:08.468  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0156.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0156.png frame=156 1.4s
+04:09.828  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0157.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0157.png frame=157 1.4s
+04:11.203  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0158.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0158.png frame=158 1.4s
+04:12.562  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0159.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0159.png frame=159 1.4s
+04:13.937  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0160.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0160.png frame=160 1.4s
+04:15.328  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0161.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0161.png frame=161 1.4s
+04:16.750  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0162.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0162.png frame=162 1.4s
+04:18.125  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0163.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0163.png frame=163 1.4s
+04:19.500  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0164.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0164.png frame=164 1.4s
+04:20.906  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0165.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0165.png frame=165 1.4s
+04:22.265  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0166.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0166.png frame=166 1.4s
+04:23.640  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0167.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0167.png frame=167 1.4s
+04:25.000  render           | Saved: 'D:\muse-3d\blender-demo\suspense-previz\output\frames\f0168.png'
+RENDERED D:\muse-3d\blender-demo\suspense-previz\output\frames\f0168.png frame=168 1.4s
+ALL_DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit
