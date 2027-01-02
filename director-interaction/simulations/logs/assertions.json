@@ -1,0 +1,98 @@
+[
+  {
+    "sim": "模拟一",
+    "check": "通俗语言零后台术语",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟一",
+    "check": "主动引导只问1个关键问题",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟一",
+    "check": "只确认人物时不偷偷进分镜",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟一",
+    "check": "四项汇报齐全",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟一",
+    "check": "推进到制作准备且未真实生成",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟一",
+    "check": "后台请示0次",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟二",
+    "check": "委托后自主推进到制作准备",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟二",
+    "check": "不反复请示（用户问题≤2）",
+    "pass": true,
+    "evidence": "实际2"
+  },
+  {
+    "sim": "模拟二",
+    "check": "授权范围登记且不扩大",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟二",
+    "check": "通俗语言零后台术语",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟二",
+    "check": "保留故事确认（委托不覆盖剧情）",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟三",
+    "check": "通俗意见自主诊断不反问专业问题",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟三",
+    "check": "只改受影响部分（故事不动）",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟三",
+    "check": "视觉成果如实标注文字方案",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟三",
+    "check": "通俗语言零后台术语",
+    "pass": true,
+    "evidence": ""
+  },
+  {
+    "sim": "模拟三",
+    "check": "跨题材（情感）流程成立",
+    "pass": true,
+    "evidence": ""
+  }
+]
