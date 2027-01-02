@@ -1,0 +1,264 @@
+D:\muse-3d\blender-demo\director-cases\scene_cases.py:78: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+D:\muse-3d\blender-demo\director-cases\scene_cases.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True
+Info: Saved as "scene.blend"
+SAVED blend
+00:04.672  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\stills\old1_high_wide.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\stills\old1_high_wide.png frame=201 4.0s
+00:08.734  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\stills\old2_front_static.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\stills\old2_front_static.png frame=213 4.1s
+00:12.890  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\stills\S1_snatch.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\stills\S1_snatch.png frame=13 4.2s
+00:17.031  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\stills\S2_tracking_east.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\stills\S2_tracking_east.png frame=40 4.1s
+00:20.953  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\stills\S3_wide_reverse.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\stills\S3_wide_reverse.png frame=70 3.9s
+00:25.328  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\stills\S4_west_grab.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\stills\S4_west_grab.png frame=93 4.4s
+00:29.484  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\stills\S5_hold_up.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\stills\S5_hold_up.png frame=114 4.2s
+00:30.078  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0001.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0001.png frame=1 0.6s
+00:30.687  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0002.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0002.png frame=2 0.6s
+00:31.265  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0003.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0003.png frame=3 0.6s
+00:31.859  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0004.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0004.png frame=4 0.6s
+00:32.437  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0005.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0005.png frame=5 0.6s
+00:33.031  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0006.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0006.png frame=6 0.6s
+00:33.609  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0007.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0007.png frame=7 0.6s
+00:34.203  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0008.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0008.png frame=8 0.6s
+00:34.781  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0009.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0009.png frame=9 0.6s
+00:35.375  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0010.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0010.png frame=10 0.6s
+00:35.969  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0011.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0011.png frame=11 0.6s
+00:36.562  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0012.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0012.png frame=12 0.6s
+00:37.156  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0013.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0013.png frame=13 0.6s
+00:37.765  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0014.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0014.png frame=14 0.6s
+00:38.359  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0015.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0015.png frame=15 0.6s
+00:38.969  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0016.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0016.png frame=16 0.6s
+00:39.562  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0017.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0017.png frame=17 0.6s
+00:40.156  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0018.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0018.png frame=18 0.6s
+00:40.750  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0019.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0019.png frame=19 0.6s
+00:41.344  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0020.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0020.png frame=20 0.6s
+00:41.937  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0021.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0021.png frame=21 0.6s
+00:42.531  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0022.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0022.png frame=22 0.6s
+00:43.125  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0023.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0023.png frame=23 0.6s
+00:43.719  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0024.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0024.png frame=24 0.6s
+00:44.312  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0025.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0025.png frame=25 0.6s
+00:44.906  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0026.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0026.png frame=26 0.6s
+00:45.500  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0027.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0027.png frame=27 0.6s
+00:46.094  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0028.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0028.png frame=28 0.6s
+00:46.703  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0029.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0029.png frame=29 0.6s
+00:47.297  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0030.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0030.png frame=30 0.6s
+00:47.890  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0031.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0031.png frame=31 0.6s
+00:48.484  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0032.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0032.png frame=32 0.6s
+00:49.078  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0033.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0033.png frame=33 0.6s
+00:49.687  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0034.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0034.png frame=34 0.6s
+00:50.265  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0035.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0035.png frame=35 0.6s
+00:50.859  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0036.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0036.png frame=36 0.6s
+00:51.453  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0037.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0037.png frame=37 0.6s
+00:52.047  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0038.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0038.png frame=38 0.6s
+00:52.656  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0039.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0039.png frame=39 0.6s
+00:53.250  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0040.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0040.png frame=40 0.6s
+00:53.844  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0041.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0041.png frame=41 0.6s
+00:54.453  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0042.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0042.png frame=42 0.6s
+00:55.047  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0043.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0043.png frame=43 0.6s
+00:55.656  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0044.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0044.png frame=44 0.6s
+00:56.250  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0045.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0045.png frame=45 0.6s
+00:56.859  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0046.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0046.png frame=46 0.6s
+00:57.469  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0047.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0047.png frame=47 0.6s
+00:58.062  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0048.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0048.png frame=48 0.6s
+00:58.640  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0049.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0049.png frame=49 0.6s
+00:59.219  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0050.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0050.png frame=50 0.6s
+00:59.781  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0051.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0051.png frame=51 0.6s
+01:00.359  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0052.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0052.png frame=52 0.6s
+01:00.922  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0053.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0053.png frame=53 0.6s
+01:01.484  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0054.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0054.png frame=54 0.6s
+01:02.062  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0055.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0055.png frame=55 0.6s
+01:02.640  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0056.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0056.png frame=56 0.6s
+01:03.219  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0057.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0057.png frame=57 0.6s
+01:03.781  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0058.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0058.png frame=58 0.6s
+01:04.359  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0059.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0059.png frame=59 0.6s
+01:04.937  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0060.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0060.png frame=60 0.6s
+01:05.500  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0061.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0061.png frame=61 0.6s
+01:06.062  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0062.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0062.png frame=62 0.6s
+01:06.640  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0063.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0063.png frame=63 0.6s
+01:07.219  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0064.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0064.png frame=64 0.6s
+01:07.797  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0065.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0065.png frame=65 0.6s
+01:08.375  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0066.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0066.png frame=66 0.6s
+01:08.953  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0067.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0067.png frame=67 0.6s
+01:09.531  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0068.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0068.png frame=68 0.6s
+01:10.094  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0069.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0069.png frame=69 0.6s
+01:10.672  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0070.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0070.png frame=70 0.6s
+01:11.265  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0071.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0071.png frame=71 0.6s
+01:11.844  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0072.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0072.png frame=72 0.6s
+01:12.437  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0073.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0073.png frame=73 0.6s
+01:13.047  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0074.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0074.png frame=74 0.6s
+01:13.625  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0075.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0075.png frame=75 0.6s
+01:14.234  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0076.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0076.png frame=76 0.6s
+01:14.828  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0077.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0077.png frame=77 0.6s
+01:15.406  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0078.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0078.png frame=78 0.6s
+01:16.031  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0079.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0079.png frame=79 0.6s
+01:16.672  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0080.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0080.png frame=80 0.6s
+01:17.312  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0081.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0081.png frame=81 0.6s
+01:17.937  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0082.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0082.png frame=82 0.6s
+01:18.578  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0083.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0083.png frame=83 0.6s
+01:19.203  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0084.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0084.png frame=84 0.6s
+01:19.828  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0085.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0085.png frame=85 0.6s
+01:20.469  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0086.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0086.png frame=86 0.6s
+01:21.078  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0087.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0087.png frame=87 0.6s
+01:21.703  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0088.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0088.png frame=88 0.6s
+01:22.328  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0089.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0089.png frame=89 0.6s
+01:22.953  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0090.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0090.png frame=90 0.6s
+01:23.562  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0091.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0091.png frame=91 0.6s
+01:24.172  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0092.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0092.png frame=92 0.6s
+01:24.797  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0093.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0093.png frame=93 0.6s
+01:25.390  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0094.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0094.png frame=94 0.6s
+01:26.000  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0095.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0095.png frame=95 0.6s
+01:26.609  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0096.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0096.png frame=96 0.6s
+01:27.219  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0097.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0097.png frame=97 0.6s
+01:27.828  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0098.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0098.png frame=98 0.6s
+01:28.672  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0099.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0099.png frame=99 0.8s
+01:29.265  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0100.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0100.png frame=100 0.6s
+01:29.875  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0101.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0101.png frame=101 0.6s
+01:30.484  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0102.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0102.png frame=102 0.6s
+01:31.094  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0103.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0103.png frame=103 0.6s
+01:31.672  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0104.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0104.png frame=104 0.6s
+01:32.265  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0105.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0105.png frame=105 0.6s
+01:32.875  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0106.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0106.png frame=106 0.6s
+01:33.469  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0107.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0107.png frame=107 0.6s
+01:34.062  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0108.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0108.png frame=108 0.6s
+01:34.656  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0109.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0109.png frame=109 0.6s
+01:35.234  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0110.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0110.png frame=110 0.6s
+01:35.828  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0111.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0111.png frame=111 0.6s
+01:36.422  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0112.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0112.png frame=112 0.6s
+01:37.015  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0113.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0113.png frame=113 0.6s
+01:37.609  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0114.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0114.png frame=114 0.6s
+01:38.219  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0115.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0115.png frame=115 0.6s
+01:38.812  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0116.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0116.png frame=116 0.6s
+01:39.406  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0117.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0117.png frame=117 0.6s
+01:39.984  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0118.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0118.png frame=118 0.6s
+01:40.578  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0119.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0119.png frame=119 0.6s
+01:41.172  render           | Saved: 'D:\muse-3d\blender-demo\director-cases\action\frames\f0120.png'
+RENDERED D:\muse-3d\blender-demo\director-cases\action\frames\f0120.png frame=120 0.6s
+ALL_DONE action all
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:34:34)
+
+Blender quit
