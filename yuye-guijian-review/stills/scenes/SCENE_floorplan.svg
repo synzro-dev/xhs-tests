@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="1280" height="800" fill="#faf6ee"/>
+<text x="640" y="48" font-size="30" font-weight="bold" text-anchor="middle" fill="#3a2a18">《雨夜归剑》场景平面轴线图（TOP0 重做）</text>
+<text x="640" y="80" font-size="17" text-anchor="middle" fill="#6b5636">沈恒左 · 老周恒右 · 不越轴 ｜ 暖主光＝桌上陶油灯（无玻璃罩）｜ 冷辅光＝左墙窗＋门外雨夜</text>
+
+<!-- room -->
+<rect x="240" y="130" width="800" height="520" fill="#fffdf7" stroke="#4a3820" stroke-width="5"/>
+<text x="640" y="122" font-size="16" text-anchor="middle" fill="#6b5636">后墙</text>
+
+<!-- door back-left -->
+<rect x="300" y="122" width="150" height="16" fill="#7fb3d9"/>
+<line x1="300" y1="130" x2="380" y2="210" stroke="#5b3a1a" stroke-width="7"/>
+<text x="375" y="112" font-size="18" font-weight="bold" text-anchor="middle" fill="#2c5f7c">门（左后·半开）</text>
+<text x="375" y="238" font-size="14" text-anchor="middle" fill="#6b5636">门框刻痕 · 歪斜空白招牌 · 灯笼 · 石阶</text>
+<text x="375" y="168" font-size="14" text-anchor="middle" fill="#2c5f7c">雨幕冷光入</text>
+
+<!-- counter back-right -->
+<rect x="740" y="140" width="290" height="70" fill="#c99a5b" stroke="#5b3a1a" stroke-width="3"/>
+<text x="885" y="172" font-size="19" font-weight="bold" text-anchor="middle" fill="#3a2a18">柜台（右后）</text>
+<text x="885" y="198" font-size="14" text-anchor="middle" fill="#5b3a1a">算盘 · 倒扣酒杯 · 酒坛架</text>
+
+<!-- window left wall -->
+<rect x="232" y="330" width="16" height="150" fill="#7fb3d9"/>
+<text x="150" y="398" font-size="18" font-weight="bold" text-anchor="middle" fill="#2c5f7c">窗（左墙）</text>
+<text x="150" y="424" font-size="14" text-anchor="middle" fill="#2c5f7c">冷辅光 →</text>
+<g stroke="#4a90c2" stroke-width="3" opacity="0.65">
+  <line x1="255" y1="355" x2="420" y2="390"/><line x1="255" y1="405" x2="430" y2="420"/><line x1="255" y1="455" x2="420" y2="450"/>
+</g>
+
+<!-- beam scar overhead -->
+<line x1="250" y1="285" x2="1030" y2="285" stroke="#8a6a3b" stroke-width="10" stroke-dasharray="26 10" opacity="0.55"/>
+<text x="640" y="272" font-size="15" text-anchor="middle" fill="#7a5a28">主梁（头顶）· 梁上剑痕</text>
+
+<!-- central table -->
+<rect x="540" y="330" width="200" height="110" fill="#e8cfa3" stroke="#5b3a1a" stroke-width="3"/>
+<rect x="540" y="312" width="200" height="14" fill="#b98a52"/><rect x="540" y="444" width="200" height="14" fill="#b98a52"/>
+<text x="640" y="368" font-size="18" font-weight="bold" text-anchor="middle" fill="#3a2a18">中央桌</text>
+<text x="640" y="392" font-size="13.5" text-anchor="middle" fill="#5b3a1a">两副碗筷（一副落灰）· 倒扣酒杯</text>
+<circle cx="640" cy="418" r="11" fill="#f5a623" stroke="#b96a00" stroke-width="2"/>
+<text x="640" y="476" font-size="14" font-weight="bold" text-anchor="middle" fill="#b96a00">陶油灯·暖主光（逆光）</text>
+<g stroke="#f5a623" stroke-width="3" opacity="0.55">
+  <line x1="640" y1="418" x2="500" y2="330"/><line x1="640" y1="418" x2="790" y2="330"/>
+  <line x1="640" y1="418" x2="480" y2="520"/><line x1="640" y1="418" x2="800" y2="520"/>
+</g>
+
+<!-- copper basin -->
+<circle cx="790" cy="470" r="20" fill="#d98c4a" stroke="#8a4d16" stroke-width="3"/>
+<text x="790" y="512" font-size="14" text-anchor="middle" fill="#8a4d16">铜盆接漏雨</text>
+
+<!-- fighting open space -->
+<rect x="420" y="500" width="440" height="130" fill="#eaf3e2" stroke="#5a8a3c" stroke-width="3" stroke-dasharray="12 7"/>
+<text x="640" y="558" font-size="19" font-weight="bold" text-anchor="middle" fill="#3c6423">中央打斗空地（活动空间·不摆家具）</text>
+<text x="640" y="586" font-size="14" text-anchor="middle" fill="#5a8a3c">前景中央保持清空</text>
+
+<!-- axis line door-table-counter -->
+<line x1="375" y1="150" x2="885" y2="235" stroke="#c0392b" stroke-width="3.5" stroke-dasharray="16 8"/>
+<text x="640" y="178" font-size="16" font-weight="bold" text-anchor="middle" fill="#c0392b">轴线：门 — 中央桌 — 柜台（不越轴）</text>
+
+<!-- character sides -->
+<circle cx="470" cy="560" r="24" fill="#2c5f7c"/>
+<text x="470" y="567" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">沈</text>
+<text x="470" y="606" font-size="15" font-weight="bold" text-anchor="middle" fill="#2c5f7c">沈恒左</text>
+<circle cx="815" cy="300" r="24" fill="#8a4d16"/>
+<text x="815" y="307" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">周</text>
+<text x="815" y="266" font-size="15" font-weight="bold" text-anchor="middle" fill="#8a4d16">老周恒右（柜台侧）</text>
+
+<!-- cameras -->
+<g font-size="15" font-weight="bold">
+  <path d="M640 712 L612 672 L668 672 Z" fill="#3a2a18"/>
+  <text x="640" y="742" text-anchor="middle" fill="#3a2a18">机位① 内景全景母版 SCENE_interior_master（正中向后墙）</text>
+  <path d="M975 128 L945 158 L1005 158 Z" fill="#3a2a18"/>
+  <text x="1108" y="150" text-anchor="middle" fill="#3a2a18">机位② 柜台后反打</text>
+  <text x="1108" y="174" font-size="13" text-anchor="middle" fill="#6b5636">SCENE_interior_reverse</text>
+  <text x="1108" y="196" font-size="13" text-anchor="middle" fill="#6b5636">看门＋桌轴线对位</text>
+  <path d="M375 96 L350 66 L400 66 Z" fill="#2c5f7c" transform="translate(-190,10)"/>
+  <text x="150" y="150" text-anchor="middle" fill="#2c5f7c">机位③ 门口近景（门外）</text>
+  <text x="150" y="174" font-size="13" text-anchor="middle" fill="#6b5636">SCENE_exterior_door</text>
+</g>
+
+<text x="640" y="782" font-size="14.5" text-anchor="middle" fill="#6b5636">锚点全组一致：梁上剑痕／门框刻痕／两副碗筷一副落灰／倒扣酒杯／算盘／铜盆接漏雨／陶油灯无玻璃罩／歪斜空白招牌 · 无人物无文字水印 · 雨夜通透不灰蒙</text>
+</svg>
