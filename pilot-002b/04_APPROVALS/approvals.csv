@@ -1,0 +1,6 @@
+gate,scene,file,version,sha256,approver,decision,time_cst,reject_reason
+G1,ALL,G1_APPROVAL_PACKAGE.md,v1,,甲方爸爸,PENDING,,
+G2,ALL,,,,,NOT_STARTED,,
+G3,ALL,,,,,NOT_STARTED,,
+G4,ALL,,,,,NOT_STARTED,,
+G5,ALL,,,,,NOT_STARTED,,

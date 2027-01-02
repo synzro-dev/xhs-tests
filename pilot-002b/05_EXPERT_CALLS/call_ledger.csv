@@ -1,0 +1,3 @@
+call_id,time_cst,provider,model_id,role,input_sha256,prompt_file,output_file,usage_tokens,elapsed_s,status,adopted
+002B-W1,2027-01-02 02:38,volcengine-ark,deepseek-v4-pro-ga-260813,writer_review,96c376556711a09fae355514137ac318e990638508dfb740316c8f44c41d50af,05_EXPERT_CALLS/raw_calls/writer_review_prompt.txt,05_EXPERT_CALLS/raw_outputs/writer_deepseek.md,12633,203,SUCCESS,PARTIAL
+002B-W2,2027-01-02 02:38,volcengine-ark,glm-5-2-260617,writer_review,96c376556711a09fae355514137ac318e990638508dfb740316c8f44c41d50af,05_EXPERT_CALLS/raw_calls/writer_review_prompt.txt,05_EXPERT_CALLS/raw_outputs/writer_glm.md,4880,46,SUCCESS,PARTIAL
